@@ -1,0 +1,26 @@
+$NetBSD$
+
+Add Haiku pthread support.
+
+--- nspr/pr/include/md/_pth.h.orig
++++ nspr/pr/include/md/_pth.h
+@@ -60,5 +60,5 @@
+ #if defined(AIX) || defined(SOLARIS) \
+     || defined(LINUX) || defined(__GNU__) || defined(__GLIBC__) \
+     || defined(FREEBSD) || defined(NETBSD) || defined(OPENBSD) \
+-    || defined(NTO) || defined(DARWIN) \
++    || defined(NTO) || defined(DARWIN) || defined(HAIKU) \
+     || defined(RISCOS)
+@@ -99,4 +99,4 @@
+ #elif defined(LINUX) || defined(__GNU__) || defined(__GLIBC__) \
+-    || defined(FREEBSD)
++    || defined(FREEBSD) || defined(HAIKU)
+ #define PT_PRIO_MIN            sched_get_priority_min(SCHED_OTHER)
+ #define PT_PRIO_MAX            sched_get_priority_max(SCHED_OTHER)
+@@ -139,5 +139,5 @@
+ #elif defined(SOLARIS) \
+     || defined(LINUX) || defined(__GNU__) || defined(__GLIBC__) \
+     || defined(FREEBSD) || defined(NETBSD) || defined(OPENBSD) \
+     || defined(NTO) || defined(DARWIN) \
+-    || defined(RISCOS)
++    || defined(RISCOS) || defined(HAIKU)

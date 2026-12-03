@@ -1,0 +1,29 @@
+$NetBSD$
+
+Haiku provides pthread functions through libroot, not libpthread.
+
+--- nspr/configure.in.orig
++++ nspr/configure.in
+@@ -2063,6 +2063,10 @@
+ esac
+ 
+ case "$target_os" in
++haiku*|*-haiku*)
++    dnl Haiku provides pthread functions through libroot.
++    _HAVE_PTHREADS=1
++    ;;
+ darwin*)
+     _HAVE_PTHREADS=1
+     ;;
+--- nspr/configure.orig
++++ nspr/configure
+@@ -8342,6 +8342,9 @@
+ esac
+ 
+ case "$target_os" in
++haiku*|*-haiku*)
++    _HAVE_PTHREADS=1
++    ;;
+ darwin*)
+     _HAVE_PTHREADS=1
+     ;;
