@@ -1,0 +1,9 @@
+$NetBSD$
+
+--- configure.orig
++++ configure
+@@ -14325 +14325,3 @@
+-LDFLAGS="$LDFLAGS -Wl,--unresolved-symbols=report-all"
++if test "$host_os" != haiku; then
++  LDFLAGS="$LDFLAGS -Wl,--unresolved-symbols=report-all"
++fi
