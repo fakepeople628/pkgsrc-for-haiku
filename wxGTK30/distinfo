@@ -1,0 +1,16 @@
+$NetBSD: distinfo,v 1.26 2022/07/31 12:07:23 wiz Exp $
+
+BLAKE2s (wxWidgets-3.0.5.1.tar.bz2) = 739cad22bf2306c7f30bf3256eaa124c32e240a0c75723267c86fc78f7621264
+SHA512 (wxWidgets-3.0.5.1.tar.bz2) = 0a789fc5e71d414e43f75b5c16076fe8b1bcd7671be0770e4269dcef66d830c1bc74e183f49db270b928862f13472666c283fe2aa98b9006681722e06100725d
+Size (wxWidgets-3.0.5.1.tar.bz2) = 19739206 bytes
+SHA1 (patch-build_aclocal_bakefile.m4) = 6aa5e634514acfbed57c070140c1f93f45f0176b
+SHA1 (patch-configure) = 613dc40988d54d2f1d60a9119f87ea1a9f098f1d
+SHA1 (patch-configure-soname) = 97c41cccb4a5349ee2856166b5bc6695c2ba4f31
+SHA1 (patch-configure.in) = 60800152f9cdfa3a6fad1eff6796777bbbf00429
+SHA1 (patch-misc_scripts_makeosxtags.sh) = a18e1c44f1cbc0e81cb75ae9df1eedd3643446c4
+SHA1 (patch-src_gtk_display.cpp) = 76cbe774eeb28ddc54a77de22e67fea1e5f75905
+SHA1 (patch-src_gtk_window.cpp) = 5dc2fc09cb06d8e5b15657e35c2fedc364bfd771
+SHA1 (patch-src_unix_fswatcher__kqueue.cpp) = fe34102b241f84f8add08ed69d8c9c1c9c2df771
+SHA1 (patch-src_unix_mediactrl.cpp) = 2fa0a52b4fdf0850453a5f8c688247a99b17f8c3
+SHA1 (patch-src_unix_mediactrl2.cpp) = 1649a47dfe2f6d01d3a07307f56e360f638fd751
+SHA1 (patch-src_unix_utilsx11.cpp) = 0cfa5e809f0b6d30af5fdf424fb48fb23a90104f
