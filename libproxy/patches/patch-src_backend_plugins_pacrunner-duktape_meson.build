@@ -1,0 +1,18 @@
+$NetBSD$
+
+Add Haiku libnetwork support.
+
+--- src/backend/plugins/pacrunner-duktape/meson.build.orig
++++ src/backend/plugins/pacrunner-duktape/meson.build
+@@ -5,3 +5,4 @@
+ duktape_dep = dependency('duktape')
+ m_dep = cc.find_library('m', required : false)
+ socket_dep = cc.find_library('socket', required: false)
++network_dep = cc.find_library('network', required: false)
+@@ -14,4 +15,5 @@
+   duktape_dep,
+   m_dep,
+-  socket_dep
++  socket_dep,
++  network_dep
+ ]
