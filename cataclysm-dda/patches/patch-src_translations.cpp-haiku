@@ -1,0 +1,27 @@
+$NetBSD$
+
+Restore pgettext implementations for Haiku.
+
+--- src/translations.cpp.orig
++++ src/translations.cpp
+@@ -72,1 +72,20 @@
++#if defined(__HAIKU__)
++const char *pgettext( const char *context, const char *msgid )
++{
++    std::string context_id( context );
++    context_id += '\004';
++    context_id += msgid;
++    const char *msg_ctxt_id = context_id.c_str();
++    const char *translation = dcgettext( nullptr, msg_ctxt_id, LC_MESSAGES );
++    return translation == msg_ctxt_id ? msgid : translation;
++}
++const char *npgettext( const char *const context, const char *const msgid,
++                       const char *const msgid_plural, const unsigned long long n )
++{
++    const std::string context_id = std::string( context ) + '\004' + msgid;
++    const char *const msg_ctxt_id = context_id.c_str();
++    const char *const translation = dcngettext( nullptr, msg_ctxt_id, msgid_plural, n, LC_MESSAGES );
++    return translation == msg_ctxt_id ? ( n == 1 ? msgid : msgid_plural ) : translation;
++}
++#endif
+ void select_language()

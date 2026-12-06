@@ -1,0 +1,13 @@
+$NetBSD$
+
+Restore pgettext declarations for Haiku.
+
+--- src/translations.h.orig
++++ src/translations.h
+@@ -153,1 +153,6 @@
++#if defined(__HAIKU__)
++const char *pgettext( const char *context, const char *msgid ) ATTRIBUTE_FORMAT_ARG( 2 );
++const char *npgettext( const char *context, const char *msgid, const char *msgid_plural,
++                       unsigned long long n ) ATTRIBUTE_FORMAT_ARG( 2 );
++#endif
+ #else // !LOCALIZE
