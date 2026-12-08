@@ -36,7 +36,7 @@ Please note that this list is currently under construction and is not complete.
 - aubio-0.4.9nb21     
 - autoconf-2.73       
 - automake-1.19       
-- bash-5.3.20         
+- bash-5.3.20         △
 - bison-3.8.2nb1      ◎
 - bitcoin-31.1nb7     △
 - blas-3.12.1         
