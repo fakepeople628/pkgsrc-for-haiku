@@ -558,57 +558,57 @@ Please note that this list is currently under construction and is not complete.
 - tex-tex-ini-files-2026 
 - tex-texlive-scripts-2026 
 - tex-texlive-scripts-doc-2026 
-tex-texlive.infra-2026 
-tex-times-2021      
-tex-tools-20251101  
-tex-underscore-2010 
-tex-unicode-data-1.19 
-tex-updmap-map-2020 
-tex-xcolor-3.02     
-tex-xkeyval-2.10    
-tex-zapfchan-2021   
-tex-zapfding-2021   
-tidy-5.8.0          
-tiff-4.7.2          
-tinyxml-2.6.2nb2    
-tradcpp-0.5.3       
-txt2man-1.5.6       
-unknown-horizons-2019.1nb5 
-urw-fonts-2.0nb1    
-utf8-cpp-4.2.1      
-vala-0.56.19nb3     
-valyriatear-1.1.0nb18 
-vamp-plugin-sdk-2.10.0nb5 
-violetland-0.5nb28  ※The installation was successful, but it does not work properly, so we are creating an additional patch.
-vulkan-headers-1.4.363.0 
-wavpack-5.9.0      
-web2c-2026nb3       
-wxGTK30-3.0.5.1nb27 ○
-x264-20250608      
-x265-4.2nb1         
-xcb-proto-1.17.0nb6 
-xcb-util-0.4.1      
-xcb-util-cursor-0.1.6 
-xcb-util-image-0.4.1 
-xcb-util-keysyms-0.4.1 
-xcb-util-renderutil-0.3.10 
-xcb-util-wm-0.4.2nb1 
-xkbcomp-1.5.0       
-xkeyboard-config-2.49 
-xmlcatmgr-2.2nb1    
-xmlstarlet-1.6.1nb14 
-xmlto-0.0.29nb3    
-xorg-util-macros-1.20.2 
-xorgproto-2026.1    
-xtrans-1.6.0        
-xvidcore-1.3.7nb1   
-xxhash-0.8.4        
-xz-5.8.4            
-yasm-1.3.0          
-yyjson-0.13.0       
-zeromq-4.3.5nb1     
-zig-0.17.1          ○
-zip-3.0nb3          
-zix-0.8.2nb3        □
-zstd-1.5.7nb1       
-zziplib-0.13.80     
+- tex-texlive.infra-2026 
+- tex-times-2021      
+- tex-tools-20251101  
+- tex-underscore-2010 
+- tex-unicode-data-1.19 
+- tex-updmap-map-2020 
+- tex-xcolor-3.02     
+- tex-xkeyval-2.10    
+- tex-zapfchan-2021   
+- tex-zapfding-2021   
+- tidy-5.8.0          
+- tiff-4.7.2          
+- tinyxml-2.6.2nb2    
+- tradcpp-0.5.3       
+- txt2man-1.5.6       
+- unknown-horizons-2019.1nb5 △
+- urw-fonts-2.0nb1    
+- utf8-cpp-4.2.1      
+- vala-0.56.19nb3     
+- valyriatear-1.1.0nb18 △
+- vamp-plugin-sdk-2.10.0nb5 
+- violetland-0.5nb28  ※The installation was successful, but it does not work properly, so we are creating an additional patch.
+- vulkan-headers-1.4.363.0 
+- wavpack-5.9.0      
+- web2c-2026nb3       
+- wxGTK30-3.0.5.1nb27 ○
+- x264-20250608      
+- x265-4.2nb1         
+- xcb-proto-1.17.0nb6 
+- xcb-util-0.4.1      
+- xcb-util-cursor-0.1.6 
+- xcb-util-image-0.4.1 
+- xcb-util-keysyms-0.4.1 
+- xcb-util-renderutil-0.3.10 
+- xcb-util-wm-0.4.2nb1 
+- xkbcomp-1.5.0       
+- xkeyboard-config-2.49 
+- xmlcatmgr-2.2nb1    
+- xmlstarlet-1.6.1nb14 
+- xmlto-0.0.29nb3    
+- xorg-util-macros-1.20.2 
+- xorgproto-2026.1    
+- xtrans-1.6.0        
+- xvidcore-1.3.7nb1   
+- xxhash-0.8.4        
+- xz-5.8.4            
+- yasm-1.3.0          
+- yyjson-0.13.0       
+- zeromq-4.3.5nb1     
+- zig-0.17.1          ○
+- zip-3.0nb3          
+- zix-0.8.2nb3        □
+- zstd-1.5.7nb1       
+- zziplib-0.13.80     
