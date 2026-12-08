@@ -83,7 +83,7 @@ Please note that this list is currently under construction and is not complete.
 - file-5.42           
 - flac-1.5.0nb1       
 - flex-2.6.4          
-- fluidsynth-2.6.2    
+- fluidsynth-2.6.2    △
 - fmtlib-12.2.1      
 - fontconfig-2.18.3   
 - freecol-0.11.6      ◎
@@ -134,7 +134,7 @@ Please note that this list is currently under construction and is not complete.
 - gsettings-desktop-schemas-50.1nb3 
 - gsl-2.8             
 - gst-plugins1-base-1.28.9 
-- gst-plugins1-good-1.28.9 
+- gst-plugins1-good-1.28.9 △
 - gst-plugins1-libav-1.28.9 
 - gstreamer1-1.28.9  
 - gtar-1.35           
