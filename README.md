@@ -162,7 +162,7 @@ Please note that this list is currently under construction and is not complete.
 - jbigkit-2.1nb1      
 - jose-14            □
 - json-c-0.18        
-- kotlin-2.2.0        ※By default, it is set so that it cannot be built on Haiku, but it can be installed. For instructions, see https://discuss.haiku-os.org/t/new-pkgsrc-ports-announcements/20443/42.
+- kotlin-2.2.0        ※By default, it is set so that it cannot be built on Haiku, but it can be installed. For instructions, see https://discuss.haiku-os.org/t/pkgsrc-ports-for-haiku/20443/42.
 - kpathsea-6.4.2      
 - ladspa-1.17nb6      
 - lame-4.0nb1         
