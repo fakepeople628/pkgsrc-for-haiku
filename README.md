@@ -113,7 +113,7 @@ Please note that this list is currently under construction and is not complete.
 - glib2-2.90.1        
 - glib2-introspection-2.90.1nb2 
 - glib2-tools-2.90.1  
-- glibmm-2.66.10nb2   
+- glibmm-2.66.10nb2   △
 - glpk-5.0            
 - glu-9.0.3           
 - gmp-6.3.0           
@@ -161,7 +161,7 @@ Please note that this list is currently under construction and is not complete.
 - jbig2dec-0.20       
 - jbigkit-2.1nb1      
 - jose-14            □
-- json-c-0.18        
+- json-c-0.18        △
 - kotlin-2.2.0        ※By default, it is set so that it cannot be built on Haiku, but it can be installed. For instructions, see https://discuss.haiku-os.org/t/pkgsrc-ports-for-haiku/20443/42.
 - kpathsea-6.4.2      
 - ladspa-1.17nb6      
@@ -463,7 +463,7 @@ Please note that this list is currently under construction and is not complete.
 - python314-3.14.10   
 - qrencode-4.1.1      
 - qt6-qtbase-6.11.3   
-- qt6-qtdeclarative-6.11.3nb1 
+- qt6-qtdeclarative-6.11.3nb1 △
 - qt6-qtimageformats-6.11.3nb1 
 - qt6-qtlanguageserver-6.11.3nb1 
 - qt6-qtshadertools-6.11.3nb1 
