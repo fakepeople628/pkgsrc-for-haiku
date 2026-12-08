@@ -56,7 +56,7 @@ Please note that this list is currently under construction and is not complete.
 - cglm-0.9.4          □
 - check-0.15.2        
 - clang-22.1.8nb2     ◎
-- cmake-4.4.5         ○
+- cmake-4.4.5         ◎
 - cmark-0.31.2        
 - coreutils-9.12nb2   ◎
 - curl-8.23.0         ◎
