@@ -137,9 +137,9 @@ Please note that this list is currently under construction and is not complete.
 - gst-plugins1-good-1.28.9 △
 - gst-plugins1-libav-1.28.9 
 - gstreamer1-1.28.9  
-- gtar-1.35           
-- gtar-base-1.35      
-- gtar-info-1.35      
+- gtar-1.35           ◎
+- gtar-base-1.35      △
+- gtar-info-1.35      ◎
 - gtk2+-2.24.33nb41   
 - gtk3+-3.24.52nb5    
 - gtkmm-2.24.5nb32    □
