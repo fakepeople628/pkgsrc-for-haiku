@@ -28,7 +28,7 @@ Please note that this list is currently under construction and is not complete.
 - SDL_ttf-2.0.11nb7   
 - alsa-lib-1.2.16.1  
 - ardour-8.10.0nb19   ※The installation was successful, but it does not work properly, so we are creating an additional patch.
-- asc-2.6.1.0nb44     
+- asc-2.6.1.0nb44     △
 - asciidoc-10.2.1nb6  
 - assimp-6.0.5        
 - at-spi2-core-2.62.1 
