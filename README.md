@@ -129,7 +129,7 @@ Please note that this list is currently under construction and is not complete.
 - gpgmepp-2.1.0       
 - graphite2-1.3.15    
 - graphviz-16.1.0     
-- grep-3.12nb4        
+- grep-3.12nb4        ◎
 - groff-1.24.1nb4     
 - gsettings-desktop-schemas-50.1nb3 
 - gsl-2.8             
@@ -268,9 +268,9 @@ Please note that this list is currently under construction and is not complete.
 - lld-22.1.8nb1       
 - llvm-22.1.8         ◎
 - lmdb-1.0.3          
-- lua51-5.1.5nb3      
-- lua52-5.2.4nb1      
-- lua54-5.4.9         
+- lua51-5.1.5nb3      ◎
+- lua52-5.2.4nb1      ◎
+- lua54-5.4.9         ◎
 - luatex-1.24.0nb3    
 - lv2-1.18.10nb19     
 - lz4-1.11.0          
