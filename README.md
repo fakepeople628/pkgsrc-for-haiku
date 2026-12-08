@@ -29,7 +29,7 @@ Please note that this list is currently under construction and is not complete.
 - alsa-lib-1.2.16.1  
 - ardour-8.10.0nb19   ※The installation was successful, but it does not work properly, so we are creating an additional patch.
 - asc-2.6.1.0nb44     △
-- asciidoc-10.2.1nb6  
+- asciidoc-10.2.1nb6  ◎
 - assimp-6.0.5        
 - at-spi2-core-2.62.1 
 - atkmm-2.28.5nb3     □
@@ -257,7 +257,7 @@ Please note that this list is currently under construction and is not complete.
 - libxcb-1.17.0       
 - libxkbcommon-1.13.2 
 - libxkbfile-1.2.0    
-- libxml2-2.15.4     
+- libxml2-2.15.4     ◎
 - libxmp-4.7.0        
 - libxshmfence-1.3.3  
 - libxslt-1.1.45      
@@ -408,7 +408,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-jsonpointer-3.6 
 - py314-legacy-cgi-2.6.4 
 - py314-libxml2-2.15.4 
-- py314-lxml-6.1.3    
+- py314-lxml-6.1.3    ◎
 - py314-mako-1.4.3    
 - py314-markdown-3.11.3 
 - py314-markupsafe-3.0.4 
