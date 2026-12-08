@@ -1,0 +1,6 @@
+--- /dev/null
++++ libgcc/config/t-haiku
+@@ -0,0 +1,3 @@
++# Use unwind-dw2-fde
++LIB2ADDEH = $(srcdir)/unwind-dw2.c $(srcdir)/unwind-dw2-fde.c \
++  $(srcdir)/unwind-sjlj.c $(srcdir)/unwind-c.c

@@ -1,0 +1,42 @@
+--- gcc/config.gcc.orig
++++ gcc/config.gcc
+@@ -854,6 +854,19 @@
+     "" | yes | posix) thread_file='posix' ;;
+   esac
+   ;;
++*-*-haiku*)
++  # Haiku OS
++  gas=yes
++  gnu_ld=yes
++  tmake_file="t-slibgcc"
++  case ${enable_threads} in
++    "" | yes | posix) thread_file='posix' ;;
++  esac
++  default_use_cxa_atexit=yes
++  tm_p_file="${tm_p_file} haiku-protos.h"
++  extra_objs="${extra_objs} haiku.o"
++  extra_options="${extra_options} haiku.opt"
++  ;;
+ *-*-dragonfly*)
+   gas=yes
+   gnu_ld=yes
+@@ -2025,6 +2038,10 @@
+     tm_file="${tm_file} i386/unix.h i386/att.h elfos.h newlib-stdint.h i386/i386elf.h i386/x86-64.h i386/rdos.h i386/rdos64.h"
+     tmake_file="i386/t-i386elf t-svr4"
+     ;;
++x86_64-*-haiku*)
++  tmake_file="${tmake_file} t-haiku i386/t-haiku64"
++  tm_file="${tm_file} i386/unix.h i386/att.h elfos.h haiku.h i386/haiku64.h haiku-stdint.h"
++  ;;
+ i[34567]86-*-dragonfly*)
+ 	tm_file="${tm_file} i386/unix.h i386/att.h elfos.h dragonfly.h dragonfly-stdint.h i386/dragonfly.h"
+ 	tmake_file="${tmake_file} i386/t-crtstuff"
+@@ -3709,6 +3726,8 @@
+ 	c_target_objs="m32c-pragma.o"
+ 	cxx_target_objs="m32c-pragma.o"
+  	;;
++x86_64-*-haiku*)
++        ;;
+ *)
+ 	echo "*** Configuration ${target} not supported" 1>&2
+ 	exit 1
