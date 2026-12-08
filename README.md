@@ -429,7 +429,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-python-socks-3.2.1 
 - py314-qrcode-8.2nb1 
 - py314-rdflib-7.6.0  
-- py314-renpy-8.5.3nb3 
+- py314-renpy-8.5.3nb3 △
 - py314-requests-2.34.2 
 - py314-roman_numerals-4.1.0 
 - py314-rsa-4.9.1nb1  
@@ -467,7 +467,7 @@ Please note that this list is currently under construction and is not complete.
 - qt6-qtimageformats-6.11.3nb1 
 - qt6-qtlanguageserver-6.11.3nb1 
 - qt6-qtshadertools-6.11.3nb1 
-- qt6-qtsvg-6.11.3nb1 
+- qt6-qtsvg-6.11.3nb1 △
 - qt6-qttools-6.11.3nb1 
 - qt6-qttranslations-6.11.3nb1 
 - raptor2-2.0.16nb18  
