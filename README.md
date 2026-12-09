@@ -144,7 +144,7 @@ Please note that this list is currently under construction and is not complete.
 - gtar-1.35           ◎
 - gtar-base-1.35      △
 - gtar-info-1.35      ◎
-- gtk2+-2.24.33nb41   
+- gtk2+-2.24.33nb41   △
 - gtk3+-3.24.52nb5    
 - gtkmm-2.24.5nb32    □
 - gts-0.7.6nb10       
@@ -168,7 +168,7 @@ Please note that this list is currently under construction and is not complete.
 - json-c-0.18        △
 - kotlin-2.2.0        ※By default, it is set so that it cannot be built on Haiku, but it can be installed. For instructions, see https://discuss.haiku-os.org/t/pkgsrc-ports-for-haiku/20443/42.
 - kpathsea-6.4.2      
-- ladspa-1.17nb6      
+- ladspa-1.17nb6      △
 - lame-4.0nb1         
 - lapack-3.12.1       
 - lcms2-2.19.1nb1     
@@ -201,14 +201,14 @@ Please note that this list is currently under construction and is not complete.
 - libatomic_ops-7.10.0　◎
 - libavif-1.4.2nb3    
 - libb2-0.98.1nb1     
-- libbind-6.0nb1      
+- libbind-6.0nb1      △
 - libbluray-1.5.0     □
 - libcares-1.34.9     
 - libcups-2.4.20      
 - libde265-1.1.3nb2   
 - libduktape-2.7.0    
 - libepoxy-1.5.10nb2  
-- libevent-2.1.13     
+- libevent-2.1.13     △
 - libexecinfo-1.1nb1  
 - libextractor-1.19nb4 
 - libfetch-2.40nb6    
@@ -225,7 +225,7 @@ Please note that this list is currently under construction and is not complete.
 - libimagequant-2.18.0 
 - libjpeg-turbo-3.2.1 
 - libksba-1.8.1      
-- liblo-0.31nb1       
+- liblo-0.31nb1       △
 - liblqr-0.4.3nb4     
 - liblrdf-0.6.1nb25   
 - libltc-1.3.1        
@@ -239,7 +239,7 @@ Please note that this list is currently under construction and is not complete.
 - libopus-1.6.1nb1    
 - libopusenc-0.3      
 - libpaper-2.2.8      
-- libproxy-0.5.12nb6  
+- libproxy-0.5.12nb6  △
 - libsamplerate-0.2.2nb6 
 - libsigc++-2.10.8nb1 
 - libsmf-1.3nb10      
@@ -260,8 +260,8 @@ Please note that this list is currently under construction and is not complete.
 - libvpx-1.17.0       
 - libwebp-1.6.0nb3   
 - libxcb-1.17.0       
-- libxkbcommon-1.13.2 
-- libxkbfile-1.2.0    
+- libxkbcommon-1.13.2 △
+- libxkbfile-1.2.0    △
 - libxml2-2.15.4     ◎
 - libxmp-4.7.0        
 - libxshmfence-1.3.3  
@@ -269,7 +269,7 @@ Please note that this list is currently under construction and is not complete.
 - libyaml-0.2.5       
 - libzip-1.12.1nb1    
 - lilv-0.28.0nb2      □
-- litehtml-0.9nb2     
+- litehtml-0.9nb2     △
 - lld-22.1.8nb1       
 - llvm-22.1.8         ◎
 - lmdb-1.0.3          
@@ -468,15 +468,15 @@ Please note that this list is currently under construction and is not complete.
 - python27-2.7.18nb22　△
 - python314-3.14.10   
 - qrencode-4.1.1      
-- qt6-qtbase-6.11.3   
+- qt6-qtbase-6.11.3   △
 - qt6-qtdeclarative-6.11.3nb1 △
-- qt6-qtimageformats-6.11.3nb1 
-- qt6-qtlanguageserver-6.11.3nb1 
+- qt6-qtimageformats-6.11.3nb1 △
+- qt6-qtlanguageserver-6.11.3nb1 ◎
 - qt6-qtshadertools-6.11.3nb1 
 - qt6-qtsvg-6.11.3nb1 △
 - qt6-qttools-6.11.3nb1 
-- qt6-qttranslations-6.11.3nb1 
-- raptor2-2.0.16nb18  
+- qt6-qttranslations-6.11.3nb1 ◎
+- raptor2-2.0.16nb18  △
 - raqm-0.11.0nb3      
 - re2c-4.6            
 - readline-8.3nb1     
