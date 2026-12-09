@@ -15,12 +15,12 @@ Please note that this list is currently under construction and is not complete.
 - CUnit-2.1.3nb1     
 - ImageMagick-7.1.2.21nb9 
 - LuaJIT2-2.1.1713773202nb1 
-- MesaLib-21.3.9nb5   
-- SDL-1.2.15nb51     
-- SDL2-2.32.10nb6     
+- MesaLib-21.3.9nb5   △
+- SDL-1.2.15nb51     △
+- SDL2-2.32.10nb6     △
 - SDL2_gfx-1.0.4nb16  
 - SDL2_image-2.6.3nb11 
-- SDL2_mixer-2.8.2nb4 
+- SDL2_mixer-2.8.2nb4 △
 - SDL2_ttf-2.24.0nb4  
 - SDL_image-1.2.12nb16 
 - SDL_mixer-1.2.12nb9 
@@ -40,12 +40,12 @@ Please note that this list is currently under construction and is not complete.
 - binutils-2.47　◎
 - bison-3.8.2nb1      ◎
 - bitcoin-31.1nb7     △
-- blas-3.12.1         
+- blas-3.12.1         △
 - bmake-20240909      ◎
 - boehm-gc-8.2.12　◎
 - boost-headers-1.92.0 
 - boost-jam-1.92.0    
-- boost-libs-1.92.0   
+- boost-libs-1.92.0   ○
 - bootstrap-extra-files-20250308 
 - bootstrap-mk-files-20250601 
 - brotli-1.2.1        
@@ -55,7 +55,7 @@ Please note that this list is currently under construction and is not complete.
 - cairomm-1.14.6nb3   □
 - capnproto-1.5.0    
 - cataclysm-dda-sdl-0.F.2nb17 △
-- cglm-0.9.4          □
+- cglm-0.9.4          △□
 - check-0.15.2        
 - clang-22.1.8nb2     ◎
 - clojure-1.12.5.1664　◎
@@ -75,11 +75,11 @@ Please note that this list is currently under construction and is not complete.
 - doxygen-1.18.0nb3   
 - enca-1.22           
 - enet-1.3.18        
-- exiv2-0.28.9        
+- exiv2-0.28.9        △
 - expat-2.10.0       
 - fastfetch-2.67.1nb5 
 - ffmpeg4-4.4.8nb5    
-- ffmpeg8-8.1.3nb2    
+- ffmpeg8-8.1.3nb2    △
 - fftw-3.3.11        
 - fifechan-0.1.5nb16 
 - fifengine-0.4.2nb38 △
@@ -108,7 +108,7 @@ Please note that this list is currently under construction and is not complete.
 - gettext-tools-1.0
 - gforth-0.7.3nb10　※Attempting a build carries the risk of corrupting BFS data. For details, please see https://discuss.haiku-os.org/t/pkgsrc-ports-for-haiku/20443/51.
 - ghostscript-9.05nb51 
-- ghostscript-agpl-10.08.0nb2 
+- ghostscript-agpl-10.08.0nb2 △
 - ghostscript-fonts-8.11nb3 
 - giflib-6.1.3        
 - gklib-0.0.1         
@@ -124,15 +124,15 @@ Please note that this list is currently under construction and is not complete.
 - gnucobol-3.2nb8     △
 - gnunet-0.21.1nb19   ○
 - gnunet-gtk-0.21.0nb26 ※Although the installation was successful, it does not work standalone due to compatibility between Haiku's HaiWay and pkgsrc version of Wayland. Can be activated via Broadway.
-- gnupg2-2.5.24nb1    
-- gnutls-3.8.13nb1    
+- gnupg2-2.5.24nb1    △
+- gnutls-3.8.13nb1    △
 - gobject-introspection-1.86.0nb6 
 - googletest-1.18.0   
 - gperf-3.3           
 - gpgme-2.2.0         
 - gpgmepp-2.1.0       
 - graphite2-1.3.15    
-- graphviz-16.1.0     
+- graphviz-16.1.0     △
 - grep-3.12nb4        ◎
 - groff-1.24.1nb4     
 - gsettings-desktop-schemas-50.1nb3 
@@ -145,7 +145,7 @@ Please note that this list is currently under construction and is not complete.
 - gtar-base-1.35      △
 - gtar-info-1.35      ◎
 - gtk2+-2.24.33nb41   △
-- gtk3+-3.24.52nb5    
+- gtk3+-3.24.52nb5    △
 - gtkmm-2.24.5nb32    □
 - gts-0.7.6nb10       
 - gumbo-parser-0.14.1 
@@ -164,7 +164,7 @@ Please note that this list is currently under construction and is not complete.
 - jasper-4.2.9        
 - jbig2dec-0.20       
 - jbigkit-2.1nb1      
-- jose-14            □
+- jose-14            △□
 - json-c-0.18        △
 - kotlin-2.2.0        ※By default, it is set so that it cannot be built on Haiku, but it can be installed. For instructions, see https://discuss.haiku-os.org/t/pkgsrc-ports-for-haiku/20443/42.
 - kpathsea-6.4.2      
@@ -197,27 +197,27 @@ Please note that this list is currently under construction and is not complete.
 - libaom-3.15.3       
 - libarchive-3.8.11  
 - libass-0.17.5nb3    
-- libassuan-3.0.2
+- libassuan-3.0.2　△
 - libatomic_ops-7.10.0　◎
 - libavif-1.4.2nb3    
 - libb2-0.98.1nb1     
 - libbind-6.0nb1      △
 - libbluray-1.5.0     □
 - libcares-1.34.9     
-- libcups-2.4.20      
-- libde265-1.1.3nb2   
+- libcups-2.4.20      △
+- libde265-1.1.3nb2   △
 - libduktape-2.7.0    
-- libepoxy-1.5.10nb2  
+- libepoxy-1.5.10nb2  △
 - libevent-2.1.13     △
 - libexecinfo-1.1nb1  
-- libextractor-1.19nb4 
+- libextractor-1.19nb4 △
 - libfetch-2.40nb6    
 - libffcall-2.5      
 - libffi-3.8.0        
 - libgcrypt-1.12.4    
 - libgpg-error-1.61   
 - libgsf-1.14.60      
-- libheif-1.23.7      
+- libheif-1.23.7      △
 - libhidapi-0.15.0   
 - libiconv-1.19       
 - libidn-1.44         
@@ -230,7 +230,7 @@ Please note that this list is currently under construction and is not complete.
 - liblrdf-0.6.1nb25   
 - libltc-1.3.1        
 - libltdl-2.4.7       
-- libmicrohttpd-1.0.3 
+- libmicrohttpd-1.0.3 △
 - libmikmod-3.3.16    
 - libmpeg2-0.5.1     
 - libmysofa-1.3.5     
@@ -252,7 +252,7 @@ Please note that this list is currently under construction and is not complete.
 - libunibreak-6.1     
 - libunistring-1.5    
 - libunwind-22.1.8nb1 
-- libusb1-1.0.30nb1   
+- libusb1-1.0.30nb1   △
 - libuuid-2.42.3      
 - libuv-1.53.0nb1     
 - libvdpau-1.4nb1     
@@ -267,7 +267,7 @@ Please note that this list is currently under construction and is not complete.
 - libxshmfence-1.3.3  
 - libxslt-1.1.45      
 - libyaml-0.2.5       
-- libzip-1.12.1nb1    
+- libzip-1.12.1nb1    △
 - lilv-0.28.0nb2      □
 - litehtml-0.9nb2     △
 - lld-22.1.8nb1       
@@ -276,11 +276,11 @@ Please note that this list is currently under construction and is not complete.
 - lua51-5.1.5nb3      ◎
 - lua52-5.2.4nb1      ◎
 - lua54-5.4.9         ◎
-- luatex-1.24.0nb3    
+- luatex-1.24.0nb3    △
 - lv2-1.18.10nb19     
 - lz4-1.11.0          
 - lzo-2.10            
-- mDNSResponder-2559.1.1nb1 
+- mDNSResponder-2559.1.1nb1 △
 - mandoc-1.14.6nb3    
 - md4c-0.5.3         
 - megaglest-3.13.0nb58 ○
@@ -303,17 +303,17 @@ Please note that this list is currently under construction and is not complete.
 - nativefiledialog-extended-1.4.1 
 - nbpatch-20151107    
 - ncurses-6.6         ◎
-- netpbm-11.02.09nb8  
+- netpbm-11.02.09nb8  △
 - nettle-4.0          
 - nghttp2-1.71.0     
 - ninja-build-1.13.2  
 - noto-cjk-fonts-20240508 ◎
 - npth-1.8            
-- nspr-4.39           
-- nss-3.132           
+- nspr-4.39           △
+- nss-3.132           △
 - openal-soft-1.25.2nb4 
-- openblas-0.3.31nb1  
-- openh264-2.7.0      
+- openblas-0.3.31nb1  △
+- openh264-2.7.0      △
 - openjpeg-2.5.4      
 - openssl-3.6.5       
 - opusfile-0.12nb3    
@@ -352,7 +352,7 @@ Please note that this list is currently under construction and is not complete.
 - p5-XML-Parser-2.59nb1 
 - p5-gettext-1.07nb11 
 - p5-libwww-6.83nb1   
-- pango-1.58.2nb3     
+- pango-1.58.2nb3     △
 - pangomm-2.46.5nb3   □
 - pax-20210219        
 - pcre-8.45           
@@ -360,13 +360,13 @@ Please note that this list is currently under construction and is not complete.
 - perl-5.44.0nb2      
 - pforth-27           ◎
 - physfs-3.2.0        
-- pinentry-1.3.3      
+- pinentry-1.3.3      △
 - pioneer-20220203    △
 - pixman-0.46.4       □
 - pkg_install-20260227 ◎
 - pkgconf-3.0.10      ◎
 - png-1.6.59         ◎
-- poppler-26.06.0nb5  
+- poppler-26.06.0nb5  △
 - poppler-cpp-26.06.0nb4 
 - ptexenc-1.5.2       
 - py314-Pillow-13.0.0 
@@ -477,7 +477,7 @@ Please note that this list is currently under construction and is not complete.
 - qt6-qttools-6.11.3nb1 
 - qt6-qttranslations-6.11.3nb1 ◎
 - raptor2-2.0.16nb18  △
-- raqm-0.11.0nb3      
+- raqm-0.11.0nb3      △
 - re2c-4.6            
 - readline-8.3nb1     
 - rhash-1.4.6
@@ -490,12 +490,12 @@ Please note that this list is currently under construction and is not complete.
 - smpeg-0.4.5nb1      
 - sord-0.16.22nb3     □
 - soundtouch-2.3.1    
-- spdlog-1.17.0       
+- spdlog-1.17.0       △
 - speex-1.2.1         
 - sqlite3-3.54.1     
 - sratom-0.6.22nb2    □
 - suil-0.10.26nb5     □
-- suitesparse-7.14.1  
+- suitesparse-7.14.1  △
 - swig-1.3.38nb4      
 - swig3-3.0.12nb5    
 - taglib-2.3.2        
@@ -593,7 +593,7 @@ Please note that this list is currently under construction and is not complete.
 - violetland-0.5nb28  ※The installation was successful, but it does not work properly, so we are creating an additional patch.
 - vlang-0.4.8　○
 - vulkan-headers-1.4.363.0 
-- wavpack-5.9.0      
+- wavpack-5.9.0      △
 - web2c-2026nb3       
 - wxGTK30-3.0.5.1nb27 ○
 - x264-20250608      
@@ -609,18 +609,18 @@ Please note that this list is currently under construction and is not complete.
 - xkeyboard-config-2.49 
 - xmlcatmgr-2.2nb1    
 - xmlstarlet-1.6.1nb14 
-- xmlto-0.0.29nb3    
+- xmlto-0.0.29nb3    △
 - xorg-util-macros-1.20.2 
 - xorgproto-2026.1    
 - xtrans-1.6.0        
-- xvidcore-1.3.7nb1   
+- xvidcore-1.3.7nb1   △
 - xxhash-0.8.4        
 - xz-5.8.4            
 - yasm-1.3.0          
 - yyjson-0.13.0       
-- zeromq-4.3.5nb1     
+- zeromq-4.3.5nb1     △
 - zig-0.17.1          ○
-- zip-3.0nb3          
+- zip-3.0nb3          △
 - zix-0.8.2nb3        □
 - zstd-1.5.7nb1       
 - zziplib-0.13.80     
