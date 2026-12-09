@@ -37,6 +37,7 @@ Please note that this list is currently under construction and is not complete.
 - autoconf-2.73       
 - automake-1.19       
 - bash-5.3.20         △
+- binutils-2.47　◎
 - bison-3.8.2nb1      ◎
 - bitcoin-31.1nb7     △
 - blas-3.12.1         
@@ -483,6 +484,7 @@ Please note that this list is currently under construction and is not complete.
 - rlwrap-0.48　◎
 - rubberband-4.0.0nb1 △□
 - scala-2.13.10　※Although it is configured to be unbuildable by default, it can be built using the same approach as that used for Kotlin builds.
+- scdoc-1.11.5　◎
 - serd-0.32.10        □
 - shared-mime-info-2.4nb10 
 - smpeg-0.4.5nb1      
