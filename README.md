@@ -61,7 +61,7 @@ Please note that this list is currently under construction and is not complete.
 - clojure-1.12.5.1664　◎
 - cmake-4.4.5         ◎
 - cmark-0.31.2        
-- coreutils-9.12nb2   ◎
+- coreutils-9.12nb2   △
 - curl-8.23.0         ◎
 - cwrappers-20220403  
 - dav1d-1.5.4         
