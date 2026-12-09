@@ -477,7 +477,8 @@ Please note that this list is currently under construction and is not complete.
 - raqm-0.11.0nb3      
 - re2c-4.6            
 - readline-8.3nb1     
-- rhash-1.4.6         
+- rhash-1.4.6
+- rlwrap-0.48　◎
 - rubberband-4.0.0nb1 △□
 - scala-2.13.10　※Although it is configured to be unbuildable by default, it can be built using the same approach as that used for Kotlin builds.
 - serd-0.32.10        □
