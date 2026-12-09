@@ -584,6 +584,7 @@ Please note that this list is currently under construction and is not complete.
 - valyriatear-1.1.0nb18 △
 - vamp-plugin-sdk-2.10.0nb5 
 - violetland-0.5nb28  ※The installation was successful, but it does not work properly, so we are creating an additional patch.
+- vlang-0.4.8　○
 - vulkan-headers-1.4.363.0 
 - wavpack-5.9.0      
 - web2c-2026nb3       
