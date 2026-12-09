@@ -57,6 +57,7 @@ Please note that this list is currently under construction and is not complete.
 - cglm-0.9.4          □
 - check-0.15.2        
 - clang-22.1.8nb2     ◎
+- clojure-1.12.5.1664　◎
 - cmake-4.4.5         ◎
 - cmark-0.31.2        
 - coreutils-9.12nb2   ◎
@@ -478,6 +479,7 @@ Please note that this list is currently under construction and is not complete.
 - readline-8.3nb1     
 - rhash-1.4.6         
 - rubberband-4.0.0nb1 △□
+- scala-2.13.10　※Although it is configured to be unbuildable by default, it can be built using the same approach as that used for Kotlin builds.
 - serd-0.32.10        □
 - shared-mime-info-2.4nb10 
 - smpeg-0.4.5nb1      
