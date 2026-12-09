@@ -104,7 +104,8 @@ Please note that this list is currently under construction and is not complete.
 - gdk-pixbuf2-2.44.8nb3 
 - getopt-1.1.6nb1     
 - gettext-lib-1.0     
-- gettext-tools-1.0   
+- gettext-tools-1.0
+- gforth-0.7.3nb10　※Attempting a build carries the risk of corrupting BFS data. For details, please see https://discuss.haiku-os.org/t/pkgsrc-ports-for-haiku/20443/51.
 - ghostscript-9.05nb51 
 - ghostscript-agpl-10.08.0nb2 
 - ghostscript-fonts-8.11nb3 
