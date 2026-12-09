@@ -41,6 +41,7 @@ Please note that this list is currently under construction and is not complete.
 - bitcoin-31.1nb7     △
 - blas-3.12.1         
 - bmake-20240909      ◎
+- boehm-gc-8.2.12　◎
 - boost-headers-1.92.0 
 - boost-jam-1.92.0    
 - boost-libs-1.92.0   
@@ -193,7 +194,8 @@ Please note that this list is currently under construction and is not complete.
 - libaom-3.15.3       
 - libarchive-3.8.11  
 - libass-0.17.5nb3    
-- libassuan-3.0.2     
+- libassuan-3.0.2
+- libatomic_ops-7.10.0　◎
 - libavif-1.4.2nb3    
 - libb2-0.98.1nb1     
 - libbind-6.0nb1      
