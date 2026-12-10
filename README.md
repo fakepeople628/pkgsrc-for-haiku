@@ -39,7 +39,7 @@ Please note that this list is currently under construction and is not complete.
 - bash-5.3.20         △
 - binutils-2.47　◎
 - bison-3.8.2nb1      ◎
-- bitcoin-31.1nb7     △
+- bitcoin-31.1nb7     ○
 - blas-3.12.1         △
 - bmake-20240909      ◎
 - boehm-gc-8.2.12　◎
