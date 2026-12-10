@@ -1,0 +1,38 @@
+--- src/wallet/rpc/coins.cpp
++++ src/wallet/rpc/coins.cpp
+@@ -352,9 +352,9 @@
+                 "See the lockunspent call to lock and unlock transactions for spending.\n",
+                 {},
+                 RPCResult{
+-                    RPCResult::Type::ARR, "", "",
++                    RPCResult::Type::ARR, "", std::string{},
+                     {
+-                        {RPCResult::Type::OBJ, "", "",
++                        {RPCResult::Type::OBJ, "", std::string{},
+                         {
+                             {RPCResult::Type::STR_HEX, "txid", "The transaction id locked"},
+                             {RPCResult::Type::NUM, "vout", "The vout value"},
+@@ -405,9 +405,9 @@
+         "Returns an object with all balances in " + CURRENCY_UNIT + ".\n",
+         {},
+         RPCResult{
+-            RPCResult::Type::OBJ, "", "",
++            RPCResult::Type::OBJ, "", std::string{},
+             {
+-                {RPCResult::Type::OBJ, "mine", "balances from outputs that the wallet can sign",
++                {RPCResult::Type::OBJ, "mine", std::string{"balances from outputs that the wallet can sign"},
+                 {
+                     {RPCResult::Type::STR_AMOUNT, "trusted", "trusted balance (outputs created by the wallet or confirmed outputs)"},
+                     {RPCResult::Type::STR_AMOUNT, "untrusted_pending", "untrusted pending balance (outputs created by others that are in the mempool)"},
+@@ -481,9 +481,9 @@
+                         RPCArgOptions{.oneline_description="query_options"}},
+                 },
+                 RPCResult{
+-                    RPCResult::Type::ARR, "", "",
++                    RPCResult::Type::ARR, "", std::string{},
+                     {
+-                        {RPCResult::Type::OBJ, "", "",
++                        {RPCResult::Type::OBJ, "", std::string{},
+                         {
+                             {RPCResult::Type::STR_HEX, "txid", "the transaction id"},
+                             {RPCResult::Type::NUM, "vout", "the vout value"},

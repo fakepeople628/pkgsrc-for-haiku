@@ -1,0 +1,28 @@
+--- src/randomenv.cpp
++++ src/randomenv.cpp
+@@ -3,6 +3,12 @@
+ // Distributed under the MIT software license, see the accompanying
+ // file COPYING or http://www.opensource.org/licenses/mit-license.php.
+ 
++#ifdef __HAIKU__
++#ifndef _DEFAULT_SOURCE
++#define _DEFAULT_SOURCE 1
++#endif
++#endif
++
+ #include <bitcoin-build-config.h> // IWYU pragma: keep
+ 
+ #include <randomenv.h>
+@@ -39,8 +45,12 @@
+ #include <unistd.h>
+ #endif
+ #ifdef HAVE_IFADDRS
++#ifdef __HAIKU__
++#include <bsd/ifaddrs.h>
++#else
+ #include <ifaddrs.h>
+ #endif
++#endif
+ #ifdef HAVE_SYSCTL
+ #include <sys/sysctl.h>
+ #if __has_include(<vm/vm_param.h>)

@@ -1,0 +1,28 @@
+--- src/common/netif.cpp
++++ src/common/netif.cpp
+@@ -2,6 +2,12 @@
+ // Distributed under the MIT software license, see the accompanying
+ // file COPYING or https://www.opensource.org/licenses/mit-license.php.
+ 
++#ifdef __HAIKU__
++#ifndef _DEFAULT_SOURCE
++#define _DEFAULT_SOURCE 1
++#endif
++#endif
++
+ #include <bitcoin-build-config.h> // IWYU pragma: keep
+ 
+ #include <common/netif.h>
+@@ -31,8 +37,12 @@
+ 
+ #ifdef HAVE_IFADDRS
+ #include <sys/types.h>
++#ifdef __HAIKU__
++#include <bsd/ifaddrs.h>
++#else
+ #include <ifaddrs.h>
+ #endif
++#endif
+ 
+ #include <type_traits>
+ 

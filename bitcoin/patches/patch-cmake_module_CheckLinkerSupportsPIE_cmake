@@ -1,0 +1,13 @@
+--- cmake/module/CheckLinkerSupportsPIE.cmake
++++ cmake/module/CheckLinkerSupportsPIE.cmake
+@@ -17,7 +17,9 @@
+ 
+   include(CheckPIESupported)
+   check_pie_supported(OUTPUT_VARIABLE output LANGUAGES CXX)
+-  if(CMAKE_CXX_LINK_PIE_SUPPORTED)
++  if(CMAKE_SYSTEM_NAME STREQUAL "Haiku")
++    set(CMAKE_POSITION_INDEPENDENT_CODE OFF PARENT_SCOPE)
++  elseif(CMAKE_CXX_LINK_PIE_SUPPORTED)
+     set(CMAKE_POSITION_INDEPENDENT_CODE ON PARENT_SCOPE)
+   elseif(NOT WIN32)
+     # The warning is superfluous for Windows.
