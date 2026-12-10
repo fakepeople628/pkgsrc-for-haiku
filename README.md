@@ -605,19 +605,19 @@ Please note that this list is currently under construction and is not complete.
 - xcb-util-keysyms-0.4.1 
 - xcb-util-renderutil-0.3.10 
 - xcb-util-wm-0.4.2nb1 
-- xkbcomp-1.5.0       
+- xkbcomp-1.5.0       ◎
 - xkeyboard-config-2.49 △
 - xmlcatmgr-2.2nb1    △
-- xmlstarlet-1.6.1nb14 
+- xmlstarlet-1.6.1nb14 △
 - xmlto-0.0.29nb3    △
-- xorg-util-macros-1.20.2 
+- xorg-util-macros-1.20.2 ◎
 - xorgproto-2026.1    △
-- xtrans-1.6.0        
+- xtrans-1.6.0        ◎
 - xvidcore-1.3.7nb1   △
-- xxhash-0.8.4        
+- xxhash-0.8.4        ◎
 - xz-5.8.4            ◎
-- yasm-1.3.0          
-- yyjson-0.13.0       
+- yasm-1.3.0          ◎
+- yyjson-0.13.0       ◎
 - zeromq-4.3.5nb1     △
 - zig-0.17.1          ○
 - zip-3.0nb3          △
