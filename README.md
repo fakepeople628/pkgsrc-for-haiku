@@ -32,9 +32,9 @@ Please note that this list is currently under construction and is not complete.
 - asc-2.6.1.0nb44     △
 - asciidoc-10.2.1nb6  ◎
 - assimp-6.0.5        
-- at-spi2-core-2.62.1 
+- at-spi2-core-2.62.1 ◎
 - atkmm-2.28.5nb3     □
-- aubio-0.4.9nb21     
+- aubio-0.4.9nb21     ◎
 - autoconf-2.73       
 - automake-1.19       
 - bash-5.3.20         △
