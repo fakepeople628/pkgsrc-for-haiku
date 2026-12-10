@@ -28,7 +28,7 @@ Please note that this list is currently under construction and is not complete.
 - SDL_sound-1.0.3nb9  ◎
 - SDL_ttf-2.0.11nb7   ◎
 - alsa-lib-1.2.16.1  △
-- ardour-8.10.0nb19   ※The installation was successful, but it does not work properly, so we are creating an additional patch.
+- ardour-8.10.0nb19   ※The installation was successful, but it does not work properly, so I am creating an additional patch.
 - asc-2.6.1.0nb44     △
 - asciidoc-10.2.1nb6  ◎
 - assimp-6.0.5        ◎
@@ -85,7 +85,7 @@ Please note that this list is currently under construction and is not complete.
 - fifechan-0.1.5nb16 ◎
 - fifengine-0.4.2nb38 △
 - file-5.42           ◎
-- flac-1.5.0nb1       
+- flac-1.5.0nb1       ◎
 - flex-2.6.4          
 - fluidsynth-2.6.2    △
 - fmtlib-12.2.1      
