@@ -596,8 +596,8 @@ Please note that this list is currently under construction and is not complete.
 - wavpack-5.9.0      △
 - web2c-2026nb3       
 - wxGTK30-3.0.5.1nb27 ○
-- x264-20250608      
-- x265-4.2nb1         
+- x264-20250608      ◎
+- x265-4.2nb1         ◎
 - xcb-proto-1.17.0nb6 
 - xcb-util-0.4.1      
 - xcb-util-cursor-0.1.6 
