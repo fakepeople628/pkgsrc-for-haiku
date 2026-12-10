@@ -12,19 +12,19 @@ Please note that this list is currently under construction and is not complete.
 
 ### Package List
 
-- CUnit-2.1.3nb1     
-- ImageMagick-7.1.2.21nb9 
-- LuaJIT2-2.1.1713773202nb1 
+- CUnit-2.1.3nb1     ○
+- ImageMagick-7.1.2.21nb9 ◎
+- LuaJIT2-2.1.1713773202nb1 ◎
 - MesaLib-21.3.9nb5   △
 - SDL-1.2.15nb51     △
 - SDL2-2.32.10nb6     △
-- SDL2_gfx-1.0.4nb16  
-- SDL2_image-2.6.3nb11 
+- SDL2_gfx-1.0.4nb16  ◎
+- SDL2_image-2.6.3nb11 ◎
 - SDL2_mixer-2.8.2nb4 △
-- SDL2_ttf-2.24.0nb4  
-- SDL_image-1.2.12nb16 
-- SDL_mixer-1.2.12nb9 
-- SDL_sound-1.0.3nb9  
+- SDL2_ttf-2.24.0nb4  ◎
+- SDL_image-1.2.12nb16 ◎
+- SDL_mixer-1.2.12nb9 △
+- SDL_sound-1.0.3nb9  ◎
 - SDL_ttf-2.0.11nb7   
 - alsa-lib-1.2.16.1  △
 - ardour-8.10.0nb19   ※The installation was successful, but it does not work properly, so we are creating an additional patch.
