@@ -26,7 +26,7 @@ Please note that this list is currently under construction and is not complete.
 - SDL_mixer-1.2.12nb9 
 - SDL_sound-1.0.3nb9  
 - SDL_ttf-2.0.11nb7   
-- alsa-lib-1.2.16.1  
+- alsa-lib-1.2.16.1  △
 - ardour-8.10.0nb19   ※The installation was successful, but it does not work properly, so we are creating an additional patch.
 - asc-2.6.1.0nb44     △
 - asciidoc-10.2.1nb6  ◎
@@ -78,7 +78,7 @@ Please note that this list is currently under construction and is not complete.
 - exiv2-0.28.9        △
 - expat-2.10.0       
 - fastfetch-2.67.1nb5 △
-- ffmpeg4-4.4.8nb5    
+- ffmpeg4-4.4.8nb5    △
 - ffmpeg8-8.1.3nb2    △
 - fftw-3.3.11        
 - fifechan-0.1.5nb16 
@@ -112,7 +112,7 @@ Please note that this list is currently under construction and is not complete.
 - ghostscript-fonts-8.11nb3 
 - giflib-6.1.3        
 - gklib-0.0.1         
-- glade-3.40.0nb28    
+- glade-3.40.0nb28    △
 - glew-2.3.1          
 - glib2-2.90.1        △
 - glib2-introspection-2.90.1nb2 
@@ -135,7 +135,7 @@ Please note that this list is currently under construction and is not complete.
 - graphviz-16.1.0     △
 - grep-3.12nb4        ◎
 - groff-1.24.1nb4     
-- gsettings-desktop-schemas-50.1nb3 
+- gsettings-desktop-schemas-50.1nb3 △
 - gsl-2.8             
 - gst-plugins1-base-1.28.9 
 - gst-plugins1-good-1.28.9 △
@@ -154,7 +154,7 @@ Please note that this list is currently under construction and is not complete.
 - hicolor-icon-theme-0.18 ◎
 - hwdata-0.413        
 - icoutils-0.32.3nb5  
-- icu-78.3            
+- icu-78.3            △
 - inih-63             
 - intltool-0.51.0nb7  
 - iso-codes-4.16.0   
@@ -277,7 +277,7 @@ Please note that this list is currently under construction and is not complete.
 - lua52-5.2.4nb1      ◎
 - lua54-5.4.9         ◎
 - luatex-1.24.0nb3    △
-- lv2-1.18.10nb19     
+- lv2-1.18.10nb19     △
 - lz4-1.11.0          
 - lzo-2.10            
 - mDNSResponder-2559.1.1nb1 △
@@ -317,7 +317,7 @@ Please note that this list is currently under construction and is not complete.
 - openjpeg-2.5.4      
 - openssl-3.6.5       
 - opusfile-0.12nb3    
-- orc-0.4.44          □
+- orc-0.4.44          △□
 - p11-kit-0.26.5     
 - p5-CPAN-Meta-Requirements-2.145nb1 
 - p5-CPAN-Requirements-Dynamic-0.003 
@@ -487,7 +487,7 @@ Please note that this list is currently under construction and is not complete.
 - scdoc-1.11.5　◎
 - serd-0.32.10        □
 - shared-mime-info-2.4nb10 
-- smpeg-0.4.5nb1      
+- smpeg-0.4.5nb1      △
 - sord-0.16.22nb3     □
 - soundtouch-2.3.1    
 - spdlog-1.17.0       △
@@ -606,7 +606,7 @@ Please note that this list is currently under construction and is not complete.
 - xcb-util-renderutil-0.3.10 
 - xcb-util-wm-0.4.2nb1 
 - xkbcomp-1.5.0       
-- xkeyboard-config-2.49 
+- xkeyboard-config-2.49 △
 - xmlcatmgr-2.2nb1    △
 - xmlstarlet-1.6.1nb14 
 - xmlto-0.0.29nb3    △
