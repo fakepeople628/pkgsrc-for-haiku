@@ -128,19 +128,19 @@ Please note that this list is currently under construction and is not complete.
 - gnupg2-2.5.24nb1    △
 - gnutls-3.8.13nb1    △
 - gobject-introspection-1.86.0nb6 △
-- googletest-1.18.0   
-- gperf-3.3           
-- gpgme-2.2.0         
-- gpgmepp-2.1.0       
-- graphite2-1.3.15    
+- googletest-1.18.0   ◎
+- gperf-3.3           ◎
+- gpgme-2.2.0         ◎
+- gpgmepp-2.1.0       ◎
+- graphite2-1.3.15    ◎
 - graphviz-16.1.0     △
 - grep-3.12nb4        ◎
-- groff-1.24.1nb4     
+- groff-1.24.1nb4     ◎
 - gsettings-desktop-schemas-50.1nb3 △
-- gsl-2.8             
-- gst-plugins1-base-1.28.9 
+- gsl-2.8             ◎
+- gst-plugins1-base-1.28.9 △
 - gst-plugins1-good-1.28.9 △
-- gst-plugins1-libav-1.28.9 
+- gst-plugins1-libav-1.28.9 ◎
 - gstreamer1-1.28.9  
 - gtar-1.35           ◎
 - gtar-base-1.35      △
