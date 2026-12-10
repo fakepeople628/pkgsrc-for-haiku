@@ -615,12 +615,12 @@ Please note that this list is currently under construction and is not complete.
 - xtrans-1.6.0        
 - xvidcore-1.3.7nb1   △
 - xxhash-0.8.4        
-- xz-5.8.4            
+- xz-5.8.4            ◎
 - yasm-1.3.0          
 - yyjson-0.13.0       
 - zeromq-4.3.5nb1     △
 - zig-0.17.1          ○
 - zip-3.0nb3          △
 - zix-0.8.2nb3        □
-- zstd-1.5.7nb1       
-- zziplib-0.13.80     
+- zstd-1.5.7nb1       ◎
+- zziplib-0.13.80     ◎
