@@ -49,25 +49,25 @@ Please note that this list is currently under construction and is not complete.
 - boost-libs-1.92.0   ○
 - bootstrap-extra-files-20250308 ◎
 - bootstrap-mk-files-20250601 ◎
-- brotli-1.2.1        
+- brotli-1.2.1        ◎
 - bsdtar-3.8.11       △
 - bzip2-1.0.8         ◎
 - cairo-1.18.6nb2     △□
 - cairomm-1.14.6nb3   □
-- capnproto-1.5.0    
+- capnproto-1.5.0    ◎
 - cataclysm-dda-sdl-0.F.2nb17 △
 - cglm-0.9.4          △□
-- check-0.15.2        
+- check-0.15.2        ◎
 - clang-22.1.8nb2     ◎
 - clojure-1.12.5.1664　◎
 - cmake-4.4.5         △
-- cmark-0.31.2        
+- cmark-0.31.2        ◎
 - coreutils-9.12nb2   △
 - curl-8.23.0         ◎
-- cwrappers-20220403  
-- dav1d-1.5.4         
-- db4-4.8.30nb1       
-- dbus-1.16.2nb5      
+- cwrappers-20220403  △
+- dav1d-1.5.4         ◎
+- db4-4.8.30nb1       ◎
+- dbus-1.16.2nb5      ◎
 - digest-20220214     
 - docbook-xml-4.5    
 - docbook-xsl-1.79.2nb7 
