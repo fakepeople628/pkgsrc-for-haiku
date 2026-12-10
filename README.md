@@ -49,7 +49,7 @@ Please note that this list is currently under construction and is not complete.
 - bootstrap-extra-files-20250308 
 - bootstrap-mk-files-20250601 
 - brotli-1.2.1        
-- bsdtar-3.8.11       
+- bsdtar-3.8.11       △
 - bzip2-1.0.8         
 - cairo-1.18.6nb2     △□
 - cairomm-1.14.6nb3   □
@@ -59,7 +59,7 @@ Please note that this list is currently under construction and is not complete.
 - check-0.15.2        
 - clang-22.1.8nb2     ◎
 - clojure-1.12.5.1664　◎
-- cmake-4.4.5         ◎
+- cmake-4.4.5         △
 - cmark-0.31.2        
 - coreutils-9.12nb2   △
 - curl-8.23.0         ◎
@@ -114,7 +114,7 @@ Please note that this list is currently under construction and is not complete.
 - gklib-0.0.1         
 - glade-3.40.0nb28    
 - glew-2.3.1          
-- glib2-2.90.1        
+- glib2-2.90.1        △
 - glib2-introspection-2.90.1nb2 
 - glib2-tools-2.90.1  
 - glibmm-2.66.10nb2   △
@@ -175,14 +175,14 @@ Please note that this list is currently under construction and is not complete.
 - lerc-4.3.0          
 - libICE-1.1.2        
 - libSM-1.2.6         
-- libX11-1.8.14       
+- libX11-1.8.14       △
 - libXScrnSaver-1.2.5nb1 
 - libXau-1.0.12       
 - libXaw-1.0.16       
 - libXcomposite-0.4.7 
 - libXcursor-1.2.3    
 - libXdamage-1.1.7    
-- libXdmcp-1.1.5      
+- libXdmcp-1.1.5      △
 - libXext-1.3.7      
 - libXfixes-6.0.2    
 - libXft-2.3.9        
@@ -190,12 +190,12 @@ Please note that this list is currently under construction and is not complete.
 - libXinerama-1.1.6nb1 
 - libXmu-1.3.1        
 - libXpm-3.5.20       
-- libXrandr-1.5.5     
-- libXrender-0.9.13   
+- libXrandr-1.5.5     △
+- libXrender-0.9.13   □
 - libXt-1.3.1         
 - libXxf86vm-1.1.7nb1 
 - libaom-3.15.3       
-- libarchive-3.8.11  
+- libarchive-3.8.11  △
 - libass-0.17.5nb3    
 - libassuan-3.0.2　△
 - libatomic_ops-7.10.0　◎
@@ -215,7 +215,7 @@ Please note that this list is currently under construction and is not complete.
 - libffcall-2.5      
 - libffi-3.8.0        
 - libgcrypt-1.12.4    
-- libgpg-error-1.61   
+- libgpg-error-1.61   △
 - libgsf-1.14.60      
 - libheif-1.23.7      △
 - libhidapi-0.15.0   
@@ -253,13 +253,13 @@ Please note that this list is currently under construction and is not complete.
 - libunistring-1.5    
 - libunwind-22.1.8nb1 
 - libusb1-1.0.30nb1   △
-- libuuid-2.42.3      
+- libuuid-2.42.3      △
 - libuv-1.53.0nb1     
 - libvdpau-1.4nb1     
 - libvorbis-1.3.7    
 - libvpx-1.17.0       
 - libwebp-1.6.0nb3   
-- libxcb-1.17.0       
+- libxcb-1.17.0       △
 - libxkbcommon-1.13.2 △
 - libxkbfile-1.2.0    △
 - libxml2-2.15.4     ◎
@@ -357,7 +357,7 @@ Please note that this list is currently under construction and is not complete.
 - pax-20210219        
 - pcre-8.45           
 - pcre2-10.49         
-- perl-5.44.0nb2      
+- perl-5.44.0nb2      △
 - pforth-27           ◎
 - physfs-3.2.0        
 - pinentry-1.3.3      △
@@ -466,7 +466,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-yarl-1.25.1   
 - py314-zstandard-0.25.0
 - python27-2.7.18nb22　△
-- python314-3.14.10   
+- python314-3.14.10   △
 - qrencode-4.1.1      
 - qt6-qtbase-6.11.3   △
 - qt6-qtdeclarative-6.11.3nb1 △
@@ -607,11 +607,11 @@ Please note that this list is currently under construction and is not complete.
 - xcb-util-wm-0.4.2nb1 
 - xkbcomp-1.5.0       
 - xkeyboard-config-2.49 
-- xmlcatmgr-2.2nb1    
+- xmlcatmgr-2.2nb1    △
 - xmlstarlet-1.6.1nb14 
 - xmlto-0.0.29nb3    △
 - xorg-util-macros-1.20.2 
-- xorgproto-2026.1    
+- xorgproto-2026.1    △
 - xtrans-1.6.0        
 - xvidcore-1.3.7nb1   △
 - xxhash-0.8.4        
