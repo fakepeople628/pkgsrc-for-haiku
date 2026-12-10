@@ -141,7 +141,7 @@ Please note that this list is currently under construction and is not complete.
 - gst-plugins1-base-1.28.9 △
 - gst-plugins1-good-1.28.9 △
 - gst-plugins1-libav-1.28.9 ◎
-- gstreamer1-1.28.9  
+- gstreamer1-1.28.9  ◎
 - gtar-1.35           ◎
 - gtar-base-1.35      △
 - gtar-info-1.35      ◎
@@ -150,7 +150,7 @@ Please note that this list is currently under construction and is not complete.
 - gtkmm-2.24.5nb32    □
 - gts-0.7.6nb10       
 - gumbo-parser-0.14.1 
-- harfbuzz-15.1.0     
+- harfbuzz-15.1.0     ◎
 - help2man-1.49.3     
 - hicolor-icon-theme-0.18 ◎
 - hwdata-0.413        
@@ -356,8 +356,8 @@ Please note that this list is currently under construction and is not complete.
 - pango-1.58.2nb3     △
 - pangomm-2.46.5nb3   □
 - pax-20210219        
-- pcre-8.45           
-- pcre2-10.49         
+- pcre-8.45           ◎
+- pcre2-10.49         ◎
 - perl-5.44.0nb2      △
 - pforth-27           ◎
 - physfs-3.2.0        
