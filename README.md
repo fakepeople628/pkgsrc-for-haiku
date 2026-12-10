@@ -105,8 +105,8 @@ Please note that this list is currently under construction and is not complete.
 - gdbus-codegen-2.90.1 ◎
 - gdk-pixbuf2-2.44.8nb3 □
 - getopt-1.1.6nb1     ◎
-- gettext-lib-1.0     
-- gettext-tools-1.0
+- gettext-lib-1.0     ◎
+- gettext-tools-1.0　◎
 - gforth-0.7.3nb10　×　※Attempting a build carries the risk of corrupting BFS data. For details, please see https://discuss.haiku-os.org/t/pkgsrc-ports-for-haiku/20443/51.
 - ghostscript-9.05nb51 ◎
 - ghostscript-agpl-10.08.0nb2 △
@@ -114,20 +114,20 @@ Please note that this list is currently under construction and is not complete.
 - giflib-6.1.3        ◎
 - gklib-0.0.1         ◎
 - glade-3.40.0nb28    △
-- glew-2.3.1          
+- glew-2.3.1          △
 - glib2-2.90.1        △
-- glib2-introspection-2.90.1nb2 
-- glib2-tools-2.90.1  
+- glib2-introspection-2.90.1nb2 △
+- glib2-tools-2.90.1  ◎
 - glibmm-2.66.10nb2   △
-- glpk-5.0            
-- glu-9.0.3           
-- gmp-6.3.0           
+- glpk-5.0            ◎
+- glu-9.0.3           △
+- gmp-6.3.0           ◎
 - gnucobol-3.2nb8     △
 - gnunet-0.21.1nb19   ○
 - gnunet-gtk-0.21.0nb26 ※Although the installation was successful, it does not work standalone due to compatibility between Haiku's HaiWay and pkgsrc version of Wayland. Can be activated via Broadway.
 - gnupg2-2.5.24nb1    △
 - gnutls-3.8.13nb1    △
-- gobject-introspection-1.86.0nb6 
+- gobject-introspection-1.86.0nb6 △
 - googletest-1.18.0   
 - gperf-3.3           
 - gpgme-2.2.0         
