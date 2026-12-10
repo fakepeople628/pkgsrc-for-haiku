@@ -68,23 +68,23 @@ Please note that this list is currently under construction and is not complete.
 - dav1d-1.5.4         ◎
 - db4-4.8.30nb1       ◎
 - dbus-1.16.2nb5      ◎
-- digest-20220214     
-- docbook-xml-4.5    
-- docbook-xsl-1.79.2nb7 
-- dos2unix-7.5.7      
-- double-conversion-3.4.0 
-- doxygen-1.18.0nb3   
-- enca-1.22           
-- enet-1.3.18        
+- digest-20220214     ◎
+- docbook-xml-4.5    ◎
+- docbook-xsl-1.79.2nb7 ◎
+- dos2unix-7.5.7      ◎
+- double-conversion-3.4.0 ◎
+- doxygen-1.18.0nb3   ◎
+- enca-1.22           ◎
+- enet-1.3.18        ◎
 - exiv2-0.28.9        △
-- expat-2.10.0       
+- expat-2.10.0       ◎
 - fastfetch-2.67.1nb5 △
 - ffmpeg4-4.4.8nb5    △
 - ffmpeg8-8.1.3nb2    △
-- fftw-3.3.11        
-- fifechan-0.1.5nb16 
+- fftw-3.3.11        ◎
+- fifechan-0.1.5nb16 ◎
 - fifengine-0.4.2nb38 △
-- file-5.42           
+- file-5.42           ◎
 - flac-1.5.0nb1       
 - flex-2.6.4          
 - fluidsynth-2.6.2    △
