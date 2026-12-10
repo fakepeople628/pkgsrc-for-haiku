@@ -77,7 +77,7 @@ Please note that this list is currently under construction and is not complete.
 - enet-1.3.18        
 - exiv2-0.28.9        △
 - expat-2.10.0       
-- fastfetch-2.67.1nb5 
+- fastfetch-2.67.1nb5 △
 - ffmpeg4-4.4.8nb5    
 - ffmpeg8-8.1.3nb2    △
 - fftw-3.3.11        
