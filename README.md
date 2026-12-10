@@ -86,33 +86,33 @@ Please note that this list is currently under construction and is not complete.
 - fifengine-0.4.2nb38 △
 - file-5.42           ◎
 - flac-1.5.0nb1       ◎
-- flex-2.6.4          
+- flex-2.6.4          ◎
 - fluidsynth-2.6.2    △
-- fmtlib-12.2.1      
-- fontconfig-2.18.3   
+- fmtlib-12.2.1      ◎
+- fontconfig-2.18.3   ◎
 - freecol-0.11.6      ◎
-- freetype2-2.15.0    
-- fribidi-1.0.18      
-- ftgl-2.1.3rc5nb2    
-- game-music-emu-0.6.5 
+- freetype2-2.15.0    ◎
+- fribidi-1.0.18      ◎
+- ftgl-2.1.3rc5nb2    ◎
+- game-music-emu-0.6.5 ◎
 - gcc14-14.3.0nb3     △
 - gcc15-15.3.0nb2     △
 - gcc16-16.2.0        ○
-- gcem-1.18.0         
-- gd-2.3.3nb20        
-- gdbm-1.26           
-- gdbm_compat-1.26   
-- gdbus-codegen-2.90.1 
-- gdk-pixbuf2-2.44.8nb3 
-- getopt-1.1.6nb1     
+- gcem-1.18.0         ◎
+- gd-2.3.3nb20        ◎
+- gdbm-1.26           ◎
+- gdbm_compat-1.26   ◎
+- gdbus-codegen-2.90.1 ◎
+- gdk-pixbuf2-2.44.8nb3 □
+- getopt-1.1.6nb1     ◎
 - gettext-lib-1.0     
 - gettext-tools-1.0
 - gforth-0.7.3nb10　×　※Attempting a build carries the risk of corrupting BFS data. For details, please see https://discuss.haiku-os.org/t/pkgsrc-ports-for-haiku/20443/51.
-- ghostscript-9.05nb51 
+- ghostscript-9.05nb51 ◎
 - ghostscript-agpl-10.08.0nb2 △
-- ghostscript-fonts-8.11nb3 
-- giflib-6.1.3        
-- gklib-0.0.1         
+- ghostscript-fonts-8.11nb3 ◎
+- giflib-6.1.3        ◎
+- gklib-0.0.1         ◎
 - glade-3.40.0nb28    △
 - glew-2.3.1          
 - glib2-2.90.1        △
