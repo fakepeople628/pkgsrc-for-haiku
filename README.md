@@ -35,8 +35,8 @@ Please note that this list is currently under construction and is not complete.
 - at-spi2-core-2.62.1 ◎
 - atkmm-2.28.5nb3     □
 - aubio-0.4.9nb21     ◎
-- autoconf-2.73       
-- automake-1.19       
+- autoconf-2.73       ◎
+- automake-1.19       ◎
 - bash-5.3.20         △
 - binutils-2.47　◎
 - bison-3.8.2nb1      ◎
@@ -47,8 +47,8 @@ Please note that this list is currently under construction and is not complete.
 - boost-headers-1.92.0 ◎
 - boost-jam-1.92.0    ◎
 - boost-libs-1.92.0   ○
-- bootstrap-extra-files-20250308 
-- bootstrap-mk-files-20250601 
+- bootstrap-extra-files-20250308 ◎
+- bootstrap-mk-files-20250601 ◎
 - brotli-1.2.1        
 - bsdtar-3.8.11       △
 - bzip2-1.0.8         ◎
