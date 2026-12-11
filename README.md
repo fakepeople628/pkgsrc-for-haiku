@@ -418,6 +418,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-mako-1.4.3    ◎
 - py314-markdown-3.11.3 ◎
 - py314-markupsafe-3.0.4 ◎
+- py314-maturin-1.16.0 ◎
 - py314-multidict-7.2.1 ◎
 - py314-packaging-26.3 ◎
 - py314-pathspec-1.1.1 ◎
@@ -459,7 +460,8 @@ Please note that this list is currently under construction and is not complete.
 - py314-tomlkit-0.15.2 
 - py314-trove-classifiers-2026.9.21.13 
 - py314-typogrify-2.1.0 
-- py314-urllib3-2.8.0 
+- py314-urllib3-2.8.0
+- py314-uv-build-0.13.6　◎
 - py314-vcs-versioning-2.6.0 
 - py314-websockets-17.4 ◎
 - py314-xcbgen-1.17.0 ◎
@@ -484,6 +486,7 @@ Please note that this list is currently under construction and is not complete.
 - rhash-1.4.6　◎
 - rlwrap-0.48　◎
 - rubberband-4.0.0nb1 △□
+- ruby34-3.4.12　◎
 - rust-1.98.1nb1　※The version of Rust currently available in HaikuDepot is 1.94.1, whereas the version in pkgsrc is 1.98.1. Since pkgsrc does not provide a bootstrap environment for Haiku, it is not possible to build the pkgsrc version of Rust on Haiku as-is. I have prepared pre-built binaries for Rust version 1.97.1. For instructions, see https://discuss.haiku-os.org/t/pkgsrc-ports-for-haiku/20443/59.
 - scala-2.13.10　※Although it is configured to be unbuildable by default, it can be built using the same approach as that used for Kotlin builds.
 - scdoc-1.11.5　◎
