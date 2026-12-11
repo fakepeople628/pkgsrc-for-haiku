@@ -399,12 +399,12 @@ Please note that this list is currently under construction and is not complete.
 - py314-electrum_aionostr-0.1.0 
 - py314-electrum_ecc-0.0.7 
 - py314-expandvars-1.1.2 ◎
-- py314-flit_core-4.2.0 
-- py314-frozenlist-1.8.0 
-- py314-future-1.0.0  
-- py314-gi-docgen-2026.1 
-- py314-hatch-fancy-pypi-readme-25.1.0 
-- py314-hatch-vcs-0.5.0 
+- py314-flit_core-4.2.0 ◎
+- py314-frozenlist-1.8.0 ◎
+- py314-future-1.0.0  ◎
+- py314-gi-docgen-2026.1 ◎
+- py314-hatch-fancy-pypi-readme-25.1.0 ◎
+- py314-hatch-vcs-0.5.0 ◎
 - py314-hatchling-1.33.0 
 - py314-idna-3.20    
 - py314-imagesize-2.0.1 
