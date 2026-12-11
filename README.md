@@ -405,17 +405,17 @@ Please note that this list is currently under construction and is not complete.
 - py314-gi-docgen-2026.1 ◎
 - py314-hatch-fancy-pypi-readme-25.1.0 ◎
 - py314-hatch-vcs-0.5.0 ◎
-- py314-hatchling-1.33.0 
-- py314-idna-3.20    
-- py314-imagesize-2.0.1 
-- py314-installer-1.1.0 
-- py314-jinja2-3.1.6  
-- py314-jsonpatch-1.38 
-- py314-jsonpointer-3.6 
-- py314-legacy-cgi-2.6.4 
+- py314-hatchling-1.33.0 ◎
+- py314-idna-3.20    ◎
+- py314-imagesize-2.0.1 ◎
+- py314-installer-1.1.0 ◎
+- py314-jinja2-3.1.6  ◎
+- py314-jsonpatch-1.38 ◎
+- py314-jsonpointer-3.6 ◎
+- py314-legacy-cgi-2.6.4 ◎
 - py314-libxml2-2.15.4 
 - py314-lxml-6.1.3    ◎
-- py314-mako-1.4.3    
+- py314-mako-1.4.3    ◎
 - py314-markdown-3.11.3 
 - py314-markupsafe-3.0.4 
 - py314-multidict-7.2.1 
