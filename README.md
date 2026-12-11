@@ -279,22 +279,22 @@ Please note that this list is currently under construction and is not complete.
 - lua54-5.4.9         ◎
 - luatex-1.24.0nb3    △
 - lv2-1.18.10nb19     △
-- lz4-1.11.0          
-- lzo-2.10            
-- mDNSResponder-2559.1.1nb1 △
-- mandoc-1.14.6nb3    
-- md4c-0.5.3         
+- lz4-1.11.0          ◎
+- lzo-2.10            ◎
+- mDNSResponder-2559.1.1nb1 ◎
+- mandoc-1.14.6nb3    ◎
+- md4c-0.5.3         ◎
 - megaglest-3.13.0nb58 ○
 - megaglest-data-3.13.0 ◎
-- meson-1.12.1nb1     
-- metis-5.2.1         
+- meson-1.12.1nb1     ◎
+- metis-5.2.1         ◎
 - miniupnpc-2.2.4     △
 - mit-krb5-1.22.2     ○
 - mktexlsr-2020       
 - mm-common-1.0.8     
 - mng-2.0.3nb1        
 - mozilla-rootcerts-1.1.20260908nb2 ◎
-- mp4v2-5.0.1nb1      
+- mp4v2-5.0.1nb1      ◎
 - mpdecimal-4.0.1     
 - mpfi-1.5.4          
 - mpfr-4.2.1          
@@ -312,7 +312,7 @@ Please note that this list is currently under construction and is not complete.
 - npth-1.8            
 - nspr-4.39           △
 - nss-3.132           △
-- openal-soft-1.25.2nb4 
+- openal-soft-1.25.2nb4 ◎
 - openblas-0.3.31nb1  △
 - openh264-2.7.0      △
 - openjpeg-2.5.4      
