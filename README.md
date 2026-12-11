@@ -148,10 +148,10 @@ Please note that this list is currently under construction and is not complete.
 - gtk2+-2.24.33nb41   △
 - gtk3+-3.24.52nb5    △
 - gtkmm-2.24.5nb32    □
-- gts-0.7.6nb10       
-- gumbo-parser-0.14.1 
+- gts-0.7.6nb10       ◎
+- gumbo-parser-0.14.1 ◎
 - harfbuzz-15.1.0     ◎
-- help2man-1.49.3     
+- help2man-1.49.3     ◎
 - hicolor-icon-theme-0.18 ◎
 - hwdata-0.413        
 - icoutils-0.32.3nb5  
