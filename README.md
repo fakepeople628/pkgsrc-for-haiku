@@ -153,10 +153,10 @@ Please note that this list is currently under construction and is not complete.
 - harfbuzz-15.1.0     ◎
 - help2man-1.49.3     ◎
 - hicolor-icon-theme-0.18 ◎
-- hwdata-0.413        
-- icoutils-0.32.3nb5  
+- hwdata-0.413        ◎
+- icoutils-0.32.3nb5  ◎
 - icu-78.3            △
-- inih-63             
+- inih-63             ◎
 - intltool-0.51.0nb7  
 - iso-codes-4.16.0   
 - itstool-2.0.7nb5    
