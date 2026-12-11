@@ -413,17 +413,17 @@ Please note that this list is currently under construction and is not complete.
 - py314-jsonpatch-1.38 ◎
 - py314-jsonpointer-3.6 ◎
 - py314-legacy-cgi-2.6.4 ◎
-- py314-libxml2-2.15.4 
+- py314-libxml2-2.15.4 ◎
 - py314-lxml-6.1.3    ◎
 - py314-mako-1.4.3    ◎
-- py314-markdown-3.11.3 
-- py314-markupsafe-3.0.4 
-- py314-multidict-7.2.1 
-- py314-packaging-26.3 
-- py314-pathspec-1.1.1 
-- py314-pefile-2024.8.26nb1 
-- py314-pkgconfig-1.6.0 
-- py314-pluggy-1.7.0  
+- py314-markdown-3.11.3 ◎
+- py314-markupsafe-3.0.4 ◎
+- py314-multidict-7.2.1 ◎
+- py314-packaging-26.3 ◎
+- py314-pathspec-1.1.1 ◎
+- py314-pefile-2024.8.26nb1 ◎
+- py314-pkgconfig-1.6.0 ◎
+- py314-pluggy-1.7.0  ◎
 - py314-poetry-core-2.5.0 
 - py314-propcache-0.5.4 
 - py314-protobuf-7.36.2 
