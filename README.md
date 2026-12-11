@@ -234,7 +234,7 @@ Please note that this list is currently under construction and is not complete.
 - libmicrohttpd-1.0.3 △
 - libmikmod-3.3.16    
 - libmpeg2-0.5.1     
-- libmysofa-1.3.5     
+- libmysofa-1.3.5     △
 - libnbcompat-20251029 
 - libogg-1.3.6       
 - libopus-1.6.1nb1    
@@ -288,7 +288,7 @@ Please note that this list is currently under construction and is not complete.
 - megaglest-data-3.13.0 ◎
 - meson-1.12.1nb1     
 - metis-5.2.1         
-- miniupnpc-2.2.4     
+- miniupnpc-2.2.4     △
 - mit-krb5-1.22.2     ○
 - mktexlsr-2020       
 - mm-common-1.0.8     
