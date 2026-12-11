@@ -13,7 +13,7 @@ Please note that this list is currently under construction and is not complete.
 
 ### Package List
 
-- CUnit-2.1.3nb1     ○
+- CUnit-2.1.3nb1     ◎
 - ImageMagick-7.1.2.21nb9 ◎
 - LuaJIT2-2.1.1713773202nb1 ◎
 - MesaLib-21.3.9nb5   △
