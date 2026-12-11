@@ -473,15 +473,15 @@ Please note that this list is currently under construction and is not complete.
 - qt6-qtdeclarative-6.11.3nb1 △
 - qt6-qtimageformats-6.11.3nb1 △
 - qt6-qtlanguageserver-6.11.3nb1 ◎
-- qt6-qtshadertools-6.11.3nb1 
+- qt6-qtshadertools-6.11.3nb1 ◎
 - qt6-qtsvg-6.11.3nb1 △
-- qt6-qttools-6.11.3nb1 
+- qt6-qttools-6.11.3nb1 △
 - qt6-qttranslations-6.11.3nb1 ◎
 - raptor2-2.0.16nb18  △
 - raqm-0.11.0nb3      △
 - re2c-4.6            
 - readline-8.3nb1     
-- rhash-1.4.6
+- rhash-1.4.6　◎
 - rlwrap-0.48　◎
 - rubberband-4.0.0nb1 △□
 - scala-2.13.10　※Although it is configured to be unbuildable by default, it can be built using the same approach as that used for Kotlin builds.
@@ -490,21 +490,21 @@ Please note that this list is currently under construction and is not complete.
 - shared-mime-info-2.4nb10 
 - smpeg-0.4.5nb1      △
 - sord-0.16.22nb3     □
-- soundtouch-2.3.1    
+- soundtouch-2.3.1    ◎
 - spdlog-1.17.0       △
 - speex-1.2.1         
-- sqlite3-3.54.1     
+- sqlite3-3.54.1     ◎
 - sratom-0.6.22nb2    □
 - suil-0.10.26nb5     □
 - suitesparse-7.14.1  △
-- swig-1.3.38nb4      
-- swig3-3.0.12nb5    
-- taglib-2.3.2        
+- swig-1.3.38nb4      ◎
+- swig3-3.0.12nb5    ◎
+- taglib-2.3.2        ◎
 - taisei-1.4.2nb10    ○
-- tex-amsfonts-3.04nb1 
-- tex-amsmath-2.17z   
-- tex-atveryend-1.12  
-- tex-auxhook-1.6     
+- tex-amsfonts-3.04nb1 ◎
+- tex-amsmath-2.17z   ◎
+- tex-atveryend-1.12  ◎
+- tex-auxhook-1.6     ◎
 - tex-avantgar-2021   
 - tex-babel-26.5      
 - tex-bookman-2021    
@@ -586,7 +586,7 @@ Please note that this list is currently under construction and is not complete.
 - tradcpp-0.5.3       
 - txt2man-1.5.6       
 - unknown-horizons-2019.1nb5 △
-- urw-fonts-2.0nb1    
+- urw-fonts-2.0nb1    ◎
 - utf8-cpp-4.2.1      
 - vala-0.56.19nb3     
 - valyriatear-1.1.0nb18 △
@@ -595,7 +595,7 @@ Please note that this list is currently under construction and is not complete.
 - vlang-0.4.8　○
 - vulkan-headers-1.4.363.0 
 - wavpack-5.9.0      △
-- web2c-2026nb3       
+- web2c-2026nb3       ◎
 - wxGTK30-3.0.5.1nb27 ○
 - x264-20250608      ◎
 - x265-4.2nb1         ◎
