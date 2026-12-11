@@ -461,14 +461,14 @@ Please note that this list is currently under construction and is not complete.
 - py314-typogrify-2.1.0 
 - py314-urllib3-2.8.0 
 - py314-vcs-versioning-2.6.0 
-- py314-websockets-17.4 
-- py314-xcbgen-1.17.0 
-- py314-yaml-6.0.3    
-- py314-yarl-1.25.1   
-- py314-zstandard-0.25.0
+- py314-websockets-17.4 ◎
+- py314-xcbgen-1.17.0 ◎
+- py314-yaml-6.0.3    ◎
+- py314-yarl-1.25.1   ◎
+- py314-zstandard-0.25.0　◎
 - python27-2.7.18nb22　△
 - python314-3.14.10   △
-- qrencode-4.1.1      
+- qrencode-4.1.1      ◎
 - qt6-qtbase-6.11.3   △
 - qt6-qtdeclarative-6.11.3nb1 △
 - qt6-qtimageformats-6.11.3nb1 △
@@ -479,20 +479,20 @@ Please note that this list is currently under construction and is not complete.
 - qt6-qttranslations-6.11.3nb1 ◎
 - raptor2-2.0.16nb18  △
 - raqm-0.11.0nb3      △
-- re2c-4.6            
-- readline-8.3nb1     
+- re2c-4.6            ◎
+- readline-8.3nb1     ◎
 - rhash-1.4.6　◎
 - rlwrap-0.48　◎
 - rubberband-4.0.0nb1 △□
 - scala-2.13.10　※Although it is configured to be unbuildable by default, it can be built using the same approach as that used for Kotlin builds.
 - scdoc-1.11.5　◎
 - serd-0.32.10        □
-- shared-mime-info-2.4nb10 
+- shared-mime-info-2.4nb10 ◎
 - smpeg-0.4.5nb1      △
 - sord-0.16.22nb3     □
 - soundtouch-2.3.1    ◎
 - spdlog-1.17.0       △
-- speex-1.2.1         
+- speex-1.2.1         ◎
 - sqlite3-3.54.1     ◎
 - sratom-0.6.22nb2    □
 - suil-0.10.26nb5     □
