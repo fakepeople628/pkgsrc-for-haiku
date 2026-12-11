@@ -174,7 +174,7 @@ Please note that this list is currently under construction and is not complete.
 - lapack-3.12.1       
 - lcms2-2.19.1nb1     
 - lerc-4.3.0          
-- libICE-1.1.2        
+- libICE-1.1.2        △
 - libSM-1.2.6         
 - libX11-1.8.14       △
 - libXScrnSaver-1.2.5nb1 
@@ -185,7 +185,7 @@ Please note that this list is currently under construction and is not complete.
 - libXdamage-1.1.7    
 - libXdmcp-1.1.5      △
 - libXext-1.3.7      
-- libXfixes-6.0.2    
+- libXfixes-6.0.2    △
 - libXft-2.3.9        
 - libXi-1.8.4        
 - libXinerama-1.1.6nb1 
@@ -242,7 +242,7 @@ Please note that this list is currently under construction and is not complete.
 - libpaper-2.2.8      
 - libproxy-0.5.12nb6  △
 - libsamplerate-0.2.2nb6 
-- libsigc++-2.10.8nb1 
+- libsigc++-2.10.8nb1 △
 - libsmf-1.3nb10      
 - libsndfile-1.2.2nb3 
 - libsodium-1.0.22    
