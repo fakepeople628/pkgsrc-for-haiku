@@ -370,35 +370,35 @@ Please note that this list is currently under construction and is not complete.
 - poppler-26.06.0nb5  △
 - poppler-cpp-26.06.0nb4 
 - ptexenc-1.5.2       
-- py314-Pillow-13.0.0 
-- py314-Socks-1.7.1nb2 
-- py314-aiodns-4.0.4  
-- py314-aiohappyeyeballs-2.7.1 
-- py314-aiohttp-3.14.5 
-- py314-aiohttp-socks-0.12.0 
-- py314-aiorpcX-0.25.0 
-- py314-aiosignal-1.4.0 
-- py314-alabaster-1.0.0nb1 
-- py314-asn1-0.6.5    
-- py314-attrs-26.1.0  
-- py314-babel-2.18.0  
-- py314-brotli-1.2.1  
-- py314-brotlicffi-1.2.1.0nb1 
-- py314-build-1.6.1   
-- py314-calver-2025.10.20 
-- py314-cares-5.2.1nb1 
-- py314-certifi-2026.10.23 
-- py314-cffi-2.1.1    
-- py314-charset-normalizer-3.5.2 
-- py314-click-8.5.1   
-- py314-cparser-3.12  
+- py314-Pillow-13.0.0 ◎
+- py314-Socks-1.7.1nb2 ◎
+- py314-aiodns-4.0.4  ◎
+- py314-aiohappyeyeballs-2.7.1 ◎
+- py314-aiohttp-3.14.5 ◎
+- py314-aiohttp-socks-0.12.0 ◎
+- py314-aiorpcX-0.25.0 ◎
+- py314-aiosignal-1.4.0 ◎
+- py314-alabaster-1.0.0nb1 ◎
+- py314-asn1-0.6.5    ◎
+- py314-attrs-26.1.0  ◎
+- py314-babel-2.18.0  ◎
+- py314-brotli-1.2.1  ◎
+- py314-brotlicffi-1.2.1.0nb1 ◎
+- py314-build-1.6.1   ◎
+- py314-calver-2025.10.20 ◎
+- py314-cares-5.2.1nb1 ◎
+- py314-certifi-2026.10.23 ◎
+- py314-cffi-2.1.1    ◎
+- py314-charset-normalizer-3.5.2 ◎
+- py314-click-8.5.1   ◎
+- py314-cparser-3.12  ◎
 - py314-cryptography-3.3.2nb8 
-- py314-cython-3.3.1  
-- py314-docutils-0.23 
-- py314-ecdsa-0.19.2  
+- py314-cython-3.3.1  ◎
+- py314-docutils-0.23 ◎
+- py314-ecdsa-0.19.2  ◎
 - py314-electrum_aionostr-0.1.0 
 - py314-electrum_ecc-0.0.7 
-- py314-expandvars-1.1.2 
+- py314-expandvars-1.1.2 ◎
 - py314-flit_core-4.2.0 
 - py314-frozenlist-1.8.0 
 - py314-future-1.0.0  
