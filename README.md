@@ -122,6 +122,7 @@ Please note that this list is currently under construction and is not complete.
 - glib2-2.90.1        △
 - glib2-introspection-2.90.1nb2 △
 - glib2-tools-2.90.1  ◎
+- glib-networking-2.90.1 △
 - glibmm-2.66.10nb2   △
 - glpk-5.0            ◎
 - glu-9.0.3           △
