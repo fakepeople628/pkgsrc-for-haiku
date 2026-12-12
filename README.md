@@ -77,6 +77,7 @@ Please note that this list is currently under construction and is not complete.
 - double-conversion-3.4.0 ◎
 - doxygen-1.18.0nb3   ◎
 - enca-1.22           ◎
+- enchant2-2.8.21nb3 ◎
 - enet-1.3.18        ◎
 - exiv2-0.28.9        △
 - expat-2.10.0       ◎
@@ -155,8 +156,11 @@ Please note that this list is currently under construction and is not complete.
 - gts-0.7.6nb10       ◎
 - gumbo-parser-0.14.1 ◎
 - harfbuzz-15.1.0     ◎
+- harfbuzz-icu-15.1.0     ◎
 - help2man-1.49.3     ◎
 - hicolor-icon-theme-0.18 ◎
+- hunspell-1.7.6 ◎
+- hunspell-en_US-20060207 ◎
 - hwdata-0.413        ◎
 - icoutils-0.32.3nb5  ◎
 - icu-78.3            △
@@ -240,7 +244,8 @@ Please note that this list is currently under construction and is not complete.
 - libmikmod-3.3.16    
 - libmpeg2-0.5.1     
 - libmysofa-1.3.5     △
-- libnbcompat-20251029 
+- libnbcompat-20251029
+- libnotify-0.8.4nb9    □
 - libogg-1.3.6       
 - libopus-1.6.1nb1    
 - libopusenc-0.3      
@@ -599,7 +604,8 @@ Please note that this list is currently under construction and is not complete.
 - tiff-4.7.2          
 - tinyxml-2.6.2nb2    
 - tradcpp-0.5.3       
-- txt2man-1.5.6       
+- txt2man-1.5.6
+- unittest-cpp-2.0.0    ◎
 - unknown-horizons-2019.1nb5 △
 - urw-fonts-2.0nb1    ◎
 - utf8-cpp-4.2.1      
