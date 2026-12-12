@@ -1,0 +1,29 @@
+--- avahi-core/Makefile.am.orig	2026-12-12 04:23:25.372768768 +0000
++++ avahi-core/Makefile.am	2026-12-12 04:24:40.572260352 +0000
+@@ -85,17 +85,22 @@
+ 	domain-util.h domain-util.c \
+ 	dns-srv-rr.h
+ 
++if HAVE_HAIKU
++libavahi_core_la_SOURCES += \
++        iface-haiku.c
++else
+ if HAVE_NETLINK
+ libavahi_core_la_SOURCES += \
+-       iface-linux.c iface-linux.h \
+-       netlink.c netlink.h
++        iface-linux.c iface-linux.h \
++        netlink.c netlink.h
+ else
+ if HAVE_PF_ROUTE
+ libavahi_core_la_SOURCES += \
+-	iface-pfroute.c iface-pfroute.h
++        iface-pfroute.c iface-pfroute.h
+ else
+ libavahi_core_la_SOURCES += \
+-	iface-none.c
++        iface-none.c
++endif
+ endif
+ endif
+ 

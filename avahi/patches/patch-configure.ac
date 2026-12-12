@@ -1,0 +1,21 @@
+--- configure.ac.orig	2026-12-12 04:22:52.098828288 +0000
++++ configure.ac	2026-12-12 04:22:58.322961408 +0000
+@@ -156,6 +156,18 @@
+ ACX_PTHREAD(,AC_MSG_ERROR([Missing POSIX Threads support]))
+ 
+ #
++# Check for Haiku
++#
++HAVE_HAIKU=no
++case "$host_os" in
++    *haiku*)
++        HAVE_HAIKU=yes
++        ;;
++esac
++
++AM_CONDITIONAL(HAVE_HAIKU, [test "x$HAVE_HAIKU" = xyes])
++
++#
+ # Check for netlink.h
+ #
+ AC_CHECK_HEADER(linux/netlink.h,

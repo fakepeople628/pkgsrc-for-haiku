@@ -1,0 +1,70 @@
+$NetBSD: patch-configure,v 1.1 2020/09/29 10:56:56 prlw1 Exp $
+
+Haiku conditional and runtime directory.
+
+--- configure.orig	2020-02-18 07:03:14.638582784 +0000
++++ configure	2026-12-12 06:08:03.073400320 +0000
+@@ -862,6 +862,8 @@
+ HAVE_SYS_FILIO_H_TRUE
+ HAVE_PF_ROUTE_FALSE
+ HAVE_PF_ROUTE_TRUE
++HAVE_HAIKU_FALSE
++HAVE_HAIKU_TRUE
+ HAVE_NETLINK_FALSE
+ HAVE_NETLINK_TRUE
+ PTHREAD_CFLAGS
+@@ -17756,6 +17758,25 @@
+ 
+ 
+ #
++# Check for Haiku
++#
++HAVE_HAIKU=no
++case "$host_os" in
++    *haiku*)
++        HAVE_HAIKU=yes
++        ;;
++esac
++
++ if test "x$HAVE_HAIKU" = xyes; then
++  HAVE_HAIKU_TRUE=
++  HAVE_HAIKU_FALSE='#'
++else
++  HAVE_HAIKU_TRUE='#'
++  HAVE_HAIKU_FALSE=
++fi
++
++
++#
+ # Check for netlink.h
+ #
+ ac_fn_c_check_header_compile "$LINENO" "linux/netlink.h" "ac_cv_header_linux_netlink_h" "
+@@ -24638,7 +24659,7 @@
+ #
+ # Avahi runtime dir
+ #
+-avahi_runtime_dir="/run"
++avahi_runtime_dir="${localstatedir}/run"
+ avahi_socket="${avahi_runtime_dir}/avahi-daemon/socket"
+ 
+ 
+@@ -26936,6 +26957,10 @@
+   as_fn_error $? "conditional \"am__fastdepCXX\" was never defined.
+ Usually this means the macro was only invoked conditionally." "$LINENO" 5
+ fi
++if test -z "${HAVE_HAIKU_TRUE}" && test -z "${HAVE_HAIKU_FALSE}"; then
++  as_fn_error $? "conditional \"HAVE_HAIKU\" was never defined.
++Usually this means the macro was only invoked conditionally." "$LINENO" 5
++fi
+ if test -z "${HAVE_NETLINK_TRUE}" && test -z "${HAVE_NETLINK_FALSE}"; then
+   as_fn_error $? "conditional \"HAVE_NETLINK\" was never defined.
+ Usually this means the macro was only invoked conditionally." "$LINENO" 5
+@@ -27717,6 +27742,8 @@
+   case $ac_option in
+   # Handling of the options.
+   -recheck | --recheck | --rechec | --reche | --rech | --rec | --re | --r)
++	: Avoid regenerating within pkgsrc
++	exit 0
+     ac_cs_recheck=: ;;
+   --version | --versio | --versi | --vers | --ver | --ve | --v | -V )
+     $as_echo "$ac_cs_version"; exit ;;
