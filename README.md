@@ -396,6 +396,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-cparser-3.12  ◎
 - py314-cryptography-3.3.2nb8 
 - py314-cython-3.3.1  ◎
+- py314-dbus-1.5.0  △
 - py314-dns-2.9.2  ◎
 - py314-docutils-0.23 ◎
 - py314-ecdsa-0.19.2  ◎
@@ -450,7 +451,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-setuptools-rust-1.13.0 
 - py314-setuptools_scm-10.3.4
 - py314-sip6-6.15.3 ◎
-- py314-sip-qt6-13.11.1
+- py314-sip-qt6-13.11.1 ◎
 - py314-six-1.17.0    
 - py314-smartypants-2.0.2 
 - py314-snowballstemmer-3.1.1 
