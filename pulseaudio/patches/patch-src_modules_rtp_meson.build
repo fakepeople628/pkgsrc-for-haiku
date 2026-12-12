@@ -1,0 +1,11 @@
+--- src/modules/rtp/meson.build.orig	2026-12-12 10:37:33.622329856 +0000
++++ src/modules/rtp/meson.build	2026-12-12 10:38:05.055836672 +0000
+@@ -26,7 +26,7 @@
+   c_args : [pa_c_args, server_c_args],
+   link_args : [nodelete_link_args],
+   include_directories : [configinc, topinc],
+-  dependencies : [libpulse_dep, libpulsecommon_dep, libpulsecore_dep, libatomic_ops_dep, gst_dep, gstapp_dep, gstrtp_dep, gio_dep],
++  dependencies : [libpulse_dep, libpulsecommon_dep, libpulsecore_dep, libatomic_ops_dep, gst_dep, gstapp_dep, gstrtp_dep, gio_dep, platform_socket_dep],
+   install : true,
+   install_rpath : privlibdir,
+   install_dir : modlibexecdir,

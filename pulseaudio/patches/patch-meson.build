@@ -1,0 +1,25 @@
+$NetBSD: patch-meson.build,v 1.4 2024/01/30 13:54:32 ryoon Exp $
+
+* Non-MS Windows case uses libintl for dgettext.
+  Fix build under NetBSD.
+
+--- meson.build.orig	2022-05-28 15:18:37.000000000 +0000
++++ meson.build
+@@ -209,6 +209,8 @@
+   pcreposix_dep = meson.get_compiler('c').find_library('pcreposix')
+   platform_socket_dep = [ws2_32_dep, winsock_dep]
+   platform_dep = [ole32_dep, ssp_dep, pcreposix_dep]
++elif host_machine.system() == 'haiku'
++  platform_socket_dep = [meson.get_compiler('c').find_library('network')]
+ elif host_machine.system() == 'freebsd'
+   cdata.set('OS_IS_FREEBSD', 1)
+ #elif host_machine.system() == 'solaris'
+@@ -375,7 +377,7 @@
+ endif
+ 
+ if cc.has_function('dgettext')
+-  if host_machine.system() != 'windows'
++  if host_machine.system() == 'windows'
+     libintl_dep = []
+   else
+     libintl_dep = cc.find_library('intl')

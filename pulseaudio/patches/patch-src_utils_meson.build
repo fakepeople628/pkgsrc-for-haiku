@@ -1,0 +1,11 @@
+--- src/utils/meson.build.orig	2026-12-12 11:05:11.372244480 +0000
++++ src/utils/meson.build	2026-12-12 11:06:23.931397632 +0000
+@@ -68,7 +68,7 @@
+       install: true,
+       install_rpath : privlibdir,
+       include_directories : [configinc, topinc],
+-      dependencies: [libintl_dep, libpulsecommon_dep, libpulse_dep],
++      dependencies: [libintl_dep, libpulsecommon_dep, libpulse_dep, platform_socket_dep],
+       c_args : pa_c_args,
+     )
+   endif

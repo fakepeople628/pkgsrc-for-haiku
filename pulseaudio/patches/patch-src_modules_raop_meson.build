@@ -1,0 +1,11 @@
+--- src/modules/raop/meson.build.orig	2026-12-12 10:45:25.836501504 +0000
++++ src/modules/raop/meson.build	2026-12-12 10:46:07.069468160 +0000
+@@ -23,7 +23,7 @@
+   c_args : [pa_c_args, server_c_args],
+   link_args : [nodelete_link_args],
+   include_directories : [configinc, topinc],
+-  dependencies : [libpulse_dep, libpulsecommon_dep, libpulsecore_dep, librtp_dep, libm_dep, openssl_dep, libintl_dep],
++  dependencies : [libpulse_dep, libpulsecommon_dep, libpulsecore_dep, librtp_dep, libm_dep, openssl_dep, libintl_dep, platform_socket_dep],
+   install : true,
+   install_rpath : rpath_dirs,
+   install_dir : modlibexecdir,
