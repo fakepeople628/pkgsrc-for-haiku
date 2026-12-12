@@ -201,7 +201,8 @@ Please note that this list is currently under construction and is not complete.
 - libXpm-3.5.20       
 - libXrandr-1.5.5     △
 - libXrender-0.9.13   □
-- libXt-1.3.1         
+- libXt-1.3.1
+- libXtst-1.2.6　◎
 - libXxf86vm-1.1.7nb1 
 - libaom-3.15.3       
 - libarchive-3.8.11  △
@@ -514,6 +515,7 @@ Please note that this list is currently under construction and is not complete.
 - soundtouch-2.3.1    ◎
 - spdlog-1.17.0       △
 - speex-1.2.1         ◎
+- speexdsp-1.2.1         ◎
 - sqlite3-3.54.1     ◎
 - sratom-0.6.22nb2    □
 - suil-0.10.26nb5     □
@@ -522,6 +524,7 @@ Please note that this list is currently under construction and is not complete.
 - swig3-3.0.12nb5    ◎
 - taglib-2.3.2        ◎
 - taisei-1.4.2nb10    ○
+- tdb-1.4.15 △
 - tex-amsfonts-3.04nb1 ◎
 - tex-amsmath-2.17z   ◎
 - tex-atveryend-1.12  ◎
