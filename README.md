@@ -68,6 +68,7 @@ Please note that this list is currently under construction and is not complete.
 - dav1d-1.5.4         ◎
 - db4-4.8.30nb1       ◎
 - dbus-1.16.2nb5      ◎
+- dbus-python-common-1.5.0  ◎
 - digest-20220214     ◎
 - docbook-xml-4.5    ◎
 - docbook-xsl-1.79.2nb7 ◎
@@ -91,6 +92,7 @@ Please note that this list is currently under construction and is not complete.
 - fmtlib-12.2.1      ◎
 - fontconfig-2.18.3   ◎
 - freecol-0.11.6      ◎
+- freeglut-3.6.0nb1  
 - freetype2-2.15.0    ◎
 - fribidi-1.0.18      ◎
 - ftgl-2.1.3rc5nb2    ◎
@@ -394,6 +396,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-cparser-3.12  ◎
 - py314-cryptography-3.3.2nb8 
 - py314-cython-3.3.1  ◎
+- py314-dns-2.9.2  ◎
 - py314-docutils-0.23 ◎
 - py314-ecdsa-0.19.2  ◎
 - py314-electrum_aionostr-0.1.0 
@@ -434,7 +437,8 @@ Please note that this list is currently under construction and is not complete.
 - py314-pypng-0.20220715.0nb1
 - py314-pyproject_hooks-1.3.3 
 - py314-python-socks-3.2.1 
-- py314-qrcode-8.2nb1 
+- py314-qrcode-8.2nb1
+- py314-qt-builder-1.19.1 ◎
 - py314-rdflib-7.6.0  
 - py314-renpy-8.5.3nb3 △
 - py314-requests-2.34.2 
@@ -444,7 +448,9 @@ Please note that this list is currently under construction and is not complete.
 - py314-semantic_version-2.10.0nb1 
 - py314-setuptools-84.2.1 
 - py314-setuptools-rust-1.13.0 
-- py314-setuptools_scm-10.3.4 
+- py314-setuptools_scm-10.3.4
+- py314-sip6-6.15.3 ◎
+- py314-sip-qt6-13.11.1
 - py314-six-1.17.0    
 - py314-smartypants-2.0.2 
 - py314-snowballstemmer-3.1.1 
@@ -461,7 +467,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-trove-classifiers-2026.9.21.13 
 - py314-typogrify-2.1.0 
 - py314-urllib3-2.8.0
-- py314-uv-build-0.13.6　◎
+- py314-uv-build-0.13.6　△
 - py314-vcs-versioning-2.6.0 
 - py314-websockets-17.4 ◎
 - py314-xcbgen-1.17.0 ◎
