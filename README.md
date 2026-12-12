@@ -92,7 +92,7 @@ Please note that this list is currently under construction and is not complete.
 - fmtlib-12.2.1      ◎
 - fontconfig-2.18.3   ◎
 - freecol-0.11.6      ◎
-- freeglut-3.6.0nb1  
+- freeglut-3.6.0nb1  ○
 - freetype2-2.15.0    ◎
 - fribidi-1.0.18      ◎
 - ftgl-2.1.3rc5nb2    ◎
@@ -140,6 +140,7 @@ Please note that this list is currently under construction and is not complete.
 - groff-1.24.1nb4     ◎
 - gsettings-desktop-schemas-50.1nb3 △
 - gsl-2.8             ◎
+- gst-plugins1-bad-1.28.9　□△
 - gst-plugins1-base-1.28.9 △
 - gst-plugins1-good-1.28.9 △
 - gst-plugins1-libav-1.28.9 ◎
@@ -439,6 +440,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-pyproject_hooks-1.3.3 
 - py314-python-socks-3.2.1 
 - py314-qrcode-8.2nb1
+- py314-qt6-6.11.0nb6
 - py314-qt-builder-1.19.1 ◎
 - py314-rdflib-7.6.0  
 - py314-renpy-8.5.3nb3 △
