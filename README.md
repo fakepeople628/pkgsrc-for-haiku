@@ -37,6 +37,7 @@ Please note that this list is currently under construction and is not complete.
 - aubio-0.4.9nb21     ◎
 - autoconf-2.73       ◎
 - automake-1.19       ◎
+- avahi-0.8nb11　△
 - bash-5.3.20         △
 - binutils-2.47　◎
 - bison-3.8.2nb1      ◎
@@ -209,6 +210,7 @@ Please note that this list is currently under construction and is not complete.
 - libbluray-1.5.0     □
 - libcares-1.34.9     
 - libcups-2.4.20      △
+- libdaemon-0.14nb2　◎
 - libde265-1.1.3nb2   △
 - libduktape-2.7.0    
 - libepoxy-1.5.10nb2  △
