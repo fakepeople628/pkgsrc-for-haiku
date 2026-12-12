@@ -497,7 +497,7 @@ Please note that this list is currently under construction and is not complete.
 - rhash-1.4.6　◎
 - rlwrap-0.48　◎
 - rubberband-4.0.0nb1 △□
-- ruby34-3.4.12　◎
+- ruby34-3.4.12　△
 - rust-1.98.1nb1　※The version of Rust currently available in HaikuDepot is 1.94.1, whereas the version in pkgsrc is 1.98.1. Since pkgsrc does not provide a bootstrap environment for Haiku, it is not possible to build the pkgsrc version of Rust on Haiku as-is. I have prepared pre-built binaries for Rust version 1.97.1. For instructions, see https://discuss.haiku-os.org/t/pkgsrc-ports-for-haiku/20443/59.
 - scala-2.13.10　※Although it is configured to be unbuildable by default, it can be built using the same approach as that used for Kotlin builds.
 - scdoc-1.11.5　◎
