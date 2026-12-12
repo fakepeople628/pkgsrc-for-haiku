@@ -382,7 +382,7 @@ Please note that this list is currently under construction and is not complete.
 - poppler-26.06.0nb5  △
 - poppler-cpp-26.06.0nb4 
 - ptexenc-1.5.2
-- pulseaudio-17.0nb9  △
+- pulseaudio-17.0nb9  △□
 - py314-Pillow-13.0.0 ◎
 - py314-Socks-1.7.1nb2 ◎
 - py314-aiodns-4.0.4  ◎
