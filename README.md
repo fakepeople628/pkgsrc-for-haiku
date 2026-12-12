@@ -382,7 +382,7 @@ Please note that this list is currently under construction and is not complete.
 - poppler-26.06.0nb5  △
 - poppler-cpp-26.06.0nb4 
 - ptexenc-1.5.2
-- pulseaudio-17.0nb9  △□
+- pulseaudio-17.0nb9  ○□
 - py314-Pillow-13.0.0 ◎
 - py314-Socks-1.7.1nb2 ◎
 - py314-aiodns-4.0.4  ◎
@@ -494,6 +494,8 @@ Please note that this list is currently under construction and is not complete.
 - qt6-qtdeclarative-6.11.3nb1 △
 - qt6-qtimageformats-6.11.3nb1 △
 - qt6-qtlanguageserver-6.11.3nb1 ◎
+- qt6-qtquick3d-6.11.3nb1
+- qt6-qtquicktimeline-6.11.3nb1 ◎
 - qt6-qtshadertools-6.11.3nb1 ◎
 - qt6-qtsvg-6.11.3nb1 △
 - qt6-qttools-6.11.3nb1 △
