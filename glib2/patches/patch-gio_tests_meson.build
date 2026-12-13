@@ -1,0 +1,112 @@
+$NetBSD: patch-gio_tests_meson.build,v 1.11 2025/06/30 18:21:29 schmonz Exp $
+
+Work around PR pkg/57399. + DYLD_LIBRARY_PATH for macOS
+
+--- gio/tests/meson.build.orig	2025-06-13 11:55:59.000000000 +0000
++++ gio/tests/meson.build
+@@ -5,6 +5,9 @@
+   libgio_dep,
+ ]
+ 
++# Haiku requires libnetwork for socket() and socketpair().
++common_gio_tests_deps += network_libs
++
+ test_c_args = [
+   '-DG_LOG_DOMAIN="GLib-GIO"',
+   '-DGLIB_MKENUMS="@0@"'.format(glib_mkenums.full_path()),
+@@ -780,6 +783,7 @@
+   'socket-testserver' : {'install' : false},
+   'socket-testclient' : {
+     'extra_sources' : ['gtlsconsoleinteraction.c'],
++    'dependencies' : host_system == 'haiku' ? [cc.find_library('bsd')] : [],
+     'install' : false,
+   },
+ }
+@@ -945,6 +949,10 @@
+     plugin_resources_c = custom_target('plugin-resources.c',
+       input : 'test4.gresource.xml',
+       output : 'plugin-resources.c',
++      env : {
++        'LC_ALL': 'en_US.UTF-8',
++        'DYLD_LIBRARY_PATH': '@0@/glib:@0@/gio:@0@/gobject:@0@/gmodule'.replace('@0@', meson.project_build_root())
++      },
+       command : [glib_compile_resources,
+                  compiler_type,
+                  '--target=@OUTPUT@',
+@@ -978,6 +986,10 @@
+     input : 'test.gresource.xml',
+     depends : [test_generated_txt, gspawn_helpers],
+     output : 'test.gresource',
++    env : {
++      'LC_ALL': 'en_US.UTF-8',
++      'DYLD_LIBRARY_PATH': '@0@/glib:@0@/gio:@0@/gobject:@0@/gmodule'.replace('@0@', meson.project_build_root())
++    },
+     command : [glib_compile_resources,
+                compiler_type,
+                '--target=@OUTPUT@',
+@@ -993,6 +1005,10 @@
+     input : 'test6.gresource.xml',
+     depends : [gspawn_helpers],
+     output : 'test6.gresource',
++    env : {
++      'LC_ALL': 'en_US.UTF-8',
++      'DYLD_LIBRARY_PATH': '@0@/glib:@0@/gio:@0@/gobject:@0@/gmodule'.replace('@0@', meson.project_build_root())
++    },
+     command : [glib_compile_resources,
+                compiler_type,
+                '--target=@OUTPUT@',
+@@ -1008,6 +1024,10 @@
+     input : 'test3.gresource.xml',
+     depends : [gspawn_helpers],
+     output : 'test_resources2.c',
++    env : {
++      'LC_ALL': 'en_US.UTF-8',
++      'DYLD_LIBRARY_PATH': '@0@/glib:@0@/gio:@0@/gobject:@0@/gmodule'.replace('@0@', meson.project_build_root())
++    },
+     command : [glib_compile_resources,
+                compiler_type,
+                '--target=@OUTPUT@',
+@@ -1022,6 +1042,10 @@
+     input : 'test3.gresource.xml',
+     depends : [gspawn_helpers],
+     output : 'test_resources2.h',
++    env : {
++      'LC_ALL': 'en_US.UTF-8',
++      'DYLD_LIBRARY_PATH': '@0@/glib:@0@/gio:@0@/gobject:@0@/gmodule'.replace('@0@', meson.project_build_root())
++    },
+     command : [glib_compile_resources,
+                compiler_type,
+                '--target=@OUTPUT@',
+@@ -1036,6 +1060,10 @@
+     input : 'test2.gresource.xml',
+     depends : [big_test_resource, gspawn_helpers],
+     output : 'test_resources.c',
++    env : {
++      'LC_ALL': 'en_US.UTF-8',
++      'DYLD_LIBRARY_PATH': '@0@/glib:@0@/gio:@0@/gobject:@0@/gmodule'.replace('@0@', meson.project_build_root())
++    },
+     command : [glib_compile_resources,
+                compiler_type,
+                '--target=@OUTPUT@',
+@@ -1050,6 +1078,10 @@
+     input : '111_digit_test.gresource.xml',
+     depends : [gspawn_helpers],
+     output : 'digit_test_resources.c',
++    env : {
++      'LC_ALL': 'en_US.UTF-8',
++      'DYLD_LIBRARY_PATH': '@0@/glib:@0@/gio:@0@/gobject:@0@/gmodule'.replace('@0@', meson.project_build_root())
++    },
+     command : [glib_compile_resources,
+                compiler_type,
+                '--target=@OUTPUT@',
+@@ -1064,6 +1096,10 @@
+     input : '111_digit_test.gresource.xml',
+     depends : [gspawn_helpers],
+     output : 'digit_test_resources.h',
++    env : {
++      'LC_ALL': 'en_US.UTF-8',
++      'DYLD_LIBRARY_PATH': '@0@/glib:@0@/gio:@0@/gobject:@0@/gmodule'.replace('@0@', meson.project_build_root())
++    },
+     command : [glib_compile_resources,
+                compiler_type,
+                '--target=@OUTPUT@',
