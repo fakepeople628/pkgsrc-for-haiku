@@ -251,14 +251,16 @@ Please note that this list is currently under construction and is not complete.
 - libogg-1.3.6       
 - libopus-1.6.1nb1    
 - libopusenc-0.3      
-- libpaper-2.2.8      
+- libpaper-2.2.8
+- libpsl-0.23.3     ◎
 - libproxy-0.5.12nb6  △
 - libsamplerate-0.2.2nb6
 - libsecret-0.20.5nb6 ○
 - libsigc++-2.10.8nb1 △
 - libsmf-1.3nb10      
 - libsndfile-1.2.2nb3 
-- libsodium-1.0.22    
+- libsodium-1.0.22
+- libsoup-2.74.3nb16
 - libtasn1-4.21.0     
 - libtheora-1.2.0nb1  
 - libtool-base-2.4.7nb1 
@@ -293,6 +295,7 @@ Please note that this list is currently under construction and is not complete.
 - luatex-1.24.0nb3    △
 - lv2-1.18.10nb19     △
 - lz4-1.11.0          ◎
+- lzip-1.26          ◎
 - lzo-2.10            ◎
 - mDNSResponder-2559.1.1nb1 ◎
 - mandoc-1.14.6nb3    ◎
@@ -492,12 +495,14 @@ Please note that this list is currently under construction and is not complete.
 - python314-3.14.10   △
 - qrencode-4.1.1      ◎
 - qt6-qtbase-6.11.3   △
+- qt6-qtcharts-6.11.3nb1
 - qt6-qtdeclarative-6.11.3nb1 △
 - qt6-qtimageformats-6.11.3nb1 △
 - qt6-qtlanguageserver-6.11.3nb1 ◎
 - qt6-qtmultimedia-6.11.3nb1　□
 - qt6-qtquick3d-6.11.3nb1 △
 - qt6-qtquicktimeline-6.11.3nb1 ◎
+- qt6-qtsensors-6.11.3nb1 ◎
 - qt6-qtshadertools-6.11.3nb1 ◎
 - qt6-qtsvg-6.11.3nb1 △
 - qt6-qttools-6.11.3nb1 △
