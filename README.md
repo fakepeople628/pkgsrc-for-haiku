@@ -254,7 +254,7 @@ Please note that this list is currently under construction and is not complete.
 - libpaper-2.2.8      
 - libproxy-0.5.12nb6  △
 - libsamplerate-0.2.2nb6
-- libsecret-0.20.5nb6 △
+- libsecret-0.20.5nb6 ○
 - libsigc++-2.10.8nb1 △
 - libsmf-1.3nb10      
 - libsndfile-1.2.2nb3 
