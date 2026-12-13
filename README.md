@@ -74,11 +74,13 @@ Please note that this list is currently under construction and is not complete.
 - docbook-xml-4.5    ◎
 - docbook-xsl-1.79.2nb7 ◎
 - dos2unix-7.5.7      ◎
+- dotconf-1.4.1   ◎
 - double-conversion-3.4.0 ◎
 - doxygen-1.18.0nb3   ◎
 - enca-1.22           ◎
 - enchant2-2.8.21nb3 ◎
 - enet-1.3.18        ◎
+- espeak-ng-1.52.0nb6
 - exiv2-0.28.9        △
 - expat-2.10.0       ◎
 - fastfetch-2.67.1nb5 △
@@ -300,6 +302,7 @@ Please note that this list is currently under construction and is not complete.
 - lzo-2.10            ◎
 - mDNSResponder-2559.1.1nb1 ◎
 - mandoc-1.14.6nb3    ◎
+- mbrola-3.3    ◎
 - md4c-0.5.3         ◎
 - megaglest-3.13.0nb58 ○
 - megaglest-data-3.13.0 ◎
@@ -372,7 +375,8 @@ Please note that this list is currently under construction and is not complete.
 - p5-libwww-6.83nb1   
 - pango-1.58.2nb3     △
 - pangomm-2.46.5nb3   □
-- pax-20210219        
+- pax-20210219
+- pcaudiolib-1.3nb6 ◎
 - pcre-8.45           ◎
 - pcre2-10.49         ◎
 - perl-5.44.0nb2      △
@@ -489,6 +493,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-vcs-versioning-2.6.0 
 - py314-websockets-17.4 ◎
 - py314-xcbgen-1.17.0 ◎
+- py314-xdg-0.28nb1　◎
 - py314-yaml-6.0.3    ◎
 - py314-yarl-1.25.1   ◎
 - py314-zstandard-0.25.0　◎
@@ -522,6 +527,7 @@ Please note that this list is currently under construction and is not complete.
 - serd-0.32.10        □
 - shared-mime-info-2.4nb10 ◎
 - smpeg-0.4.5nb1      △
+- sonic-0.0.0.225 ◎
 - sord-0.16.22nb3     □
 - soundtouch-2.3.1    ◎
 - spdlog-1.17.0       △
