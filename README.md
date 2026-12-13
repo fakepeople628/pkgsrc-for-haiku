@@ -119,7 +119,7 @@ Please note that this list is currently under construction and is not complete.
 - gklib-0.0.1         ◎
 - glade-3.40.0nb28    △
 - glew-2.3.1          △
-- glib2-2.90.1        △
+- glib2-2.90.1        ○
 - glib2-introspection-2.90.1nb2 △
 - glib2-tools-2.90.1  ◎
 - glib-networking-2.90.1 △
