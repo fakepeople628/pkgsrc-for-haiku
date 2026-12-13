@@ -495,7 +495,8 @@ Please note that this list is currently under construction and is not complete.
 - qt6-qtdeclarative-6.11.3nb1 △
 - qt6-qtimageformats-6.11.3nb1 △
 - qt6-qtlanguageserver-6.11.3nb1 ◎
-- qt6-qtquick3d-6.11.3nb1
+- qt6-qtmultimedia-6.11.3nb1　□
+- qt6-qtquick3d-6.11.3nb1 △
 - qt6-qtquicktimeline-6.11.3nb1 ◎
 - qt6-qtshadertools-6.11.3nb1 ◎
 - qt6-qtsvg-6.11.3nb1 △
