@@ -515,6 +515,8 @@ Please note that this list is currently under construction and is not complete.
 - qt6-qtsvg-6.11.3nb1 △
 - qt6-qttools-6.11.3nb1 △
 - qt6-qttranslations-6.11.3nb1 ◎
+- qt6-qtwebchannel-6.11.3nb1
+- qt6-qtwebsockets-6.11.3nb1 ◎
 - raptor2-2.0.16nb18  △
 - raqm-0.11.0nb3      △
 - re2c-4.6            ◎
