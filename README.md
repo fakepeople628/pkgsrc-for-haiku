@@ -35,6 +35,7 @@ Please note that this list is currently under construction and is not complete.
 - at-spi2-core-2.62.1 ◎
 - atkmm-2.28.5nb3     □
 - aubio-0.4.9nb21     ◎
+- autoconf213-2.13nb11  ◎
 - autoconf-2.73       ◎
 - automake-1.19       ◎
 - avahi-0.8nb11　○
@@ -85,6 +86,7 @@ Please note that this list is currently under construction and is not complete.
 - expat-2.10.0       ◎
 - fastfetch-2.67.1nb5 △
 - ffmpeg4-4.4.8nb5    △
+- ffmpeg7-7.1.5nb5    △
 - ffmpeg8-8.1.3nb2    △
 - fftw-3.3.11        ◎
 - fifechan-0.1.5nb16 ◎
