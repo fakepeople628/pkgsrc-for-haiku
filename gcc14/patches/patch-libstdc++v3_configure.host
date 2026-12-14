@@ -1,0 +1,12 @@
+--- libstdc++-v3/configure.host.orig	2026-12-11 11:33:41.264765440 +0000
++++ libstdc++-v3/configure.host	2026-12-11 11:34:26.544210944 +0000
+@@ -267,6 +267,9 @@
+       os_include_dir="os/gnu-linux"
+     fi
+     ;;
++  haiku*)
++    os_include_dir="os/haiku"
++    ;;
+   hpux*)
+     os_include_dir="os/hpux"
+     ;;
