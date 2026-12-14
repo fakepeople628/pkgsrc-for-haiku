@@ -103,7 +103,7 @@ Please note that this list is currently under construction and is not complete.
 - ftgl-2.1.3rc5nb2    ◎
 - game-music-emu-0.6.5 ◎
 - gcc14-14.3.0nb3     △
-- gcc15-15.3.0nb2     △
+- gcc15-15.3.0nb2     ○
 - gcc16-16.2.0        ○
 - gcem-1.18.0         ◎
 - gd-2.3.3nb20        ◎
