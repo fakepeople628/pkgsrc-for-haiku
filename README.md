@@ -511,6 +511,7 @@ Please note that this list is currently under construction and is not complete.
 - qt6-qtquicktimeline-6.11.3nb1 ◎
 - qt6-qtsensors-6.11.3nb1 ◎
 - qt6-qtshadertools-6.11.3nb1 ◎
+- qt6-qtspeech-6.11.3nb1 ○
 - qt6-qtsvg-6.11.3nb1 △
 - qt6-qttools-6.11.3nb1 △
 - qt6-qttranslations-6.11.3nb1 ◎
