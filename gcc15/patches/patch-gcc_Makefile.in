@@ -1,0 +1,10 @@
+--- gcc/Makefile.in.orig	2026-06-12 06:09:05.785383424 +0000
++++ gcc/Makefile.in	2026-12-13 09:31:27.455081984 +0000
+@@ -2597,6 +2597,7 @@
+ # Language-independent files.
+ 
+ DRIVER_DEFINES = \
++  -DLINK_LIBGCC_SPEC="\"%D $(LINKER_RPATH_FLAG)$(prefix)/@GCC_TARGET_MACHINE@/lib $(LINKER_RPATH_FLAG)$(libdir) \"" \
+   -DSTANDARD_STARTFILE_PREFIX=\"$(unlibsubdir)/\" \
+   -DSTANDARD_EXEC_PREFIX=\"$(libdir)/gcc/\" \
+   -DSTANDARD_LIBEXEC_PREFIX=\"$(libexecdir)/gcc/\" \

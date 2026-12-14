@@ -1,0 +1,32 @@
+--- libgcc/config.host.orig
++++ libgcc/config.host
+@@ -285,10 +285,15 @@
+ *-*-dragonfly*)
+   tmake_file="$tmake_file t-crtstuff-pic t-libgcc-pic t-eh-dw2-dip"
+   tmake_file="$tmake_file t-slibgcc t-slibgcc-gld t-slibgcc-elf-ver"
+   extra_parts="crtbegin.o crtend.o crtbeginS.o crtendS.o"
+   ;;
++*-*-haiku*)
++  tmake_file="$tmake_file t-crtstuff-pic t-libgcc-pic t-haiku t-slibgcc t-slibgcc-gld t-slibgcc-elf-ver"
++  tmake_file="$tmake_file t-slibgcc-libgcc t-slibgcc-nolc-override"
++  extra_parts="crtbegin.o crtbeginS.o crtend.o crtendS.o"
++  ;;
+ *-*-freebsd*)
+   # This is the generic ELF configuration of FreeBSD.  Later
+   # machine-specific sections may refine and add to this
+   # configuration.
+   tmake_file="$tmake_file t-freebsd t-crtstuff-pic t-libgcc-pic t-eh-dw2-dip t-slibgcc t-slibgcc-gld t-slibgcc-elf-ver"
+@@ -765,10 +770,13 @@
+ 	esac
+ 	;;
+ x86_64-*-fuchsia*)
+ 	tmake_file="$tmake_file t-libgcc-pic"
+ 	;;
++x86_64-*-haiku*)
++	tmake_file="${tmake_file} i386/t-crtstuff i386/t-eh-dw2"
++	;;
+ i[34567]86-*-dragonfly*)
+ 	tmake_file="${tmake_file} i386/t-dragonfly i386/t-crtstuff"
+ 	md_unwind_header=i386/dragonfly-unwind.h
+ 	;;
+ x86_64-*-dragonfly*)

@@ -1,0 +1,20 @@
+--- gcc/configure.ac.orig
++++ gcc/configure.ac
+@@ -7805,10 +7805,17 @@
+   LD_PICFLAG=-no-pie
+ else
+   LD_PICFLAG=
+ fi
+ 
++case $host in
++  *-*-haiku*)
++    PICFLAG=-fPIC
++    LD_PICFLAG=
++    ;;
++esac
++
+ if test x$enable_host_bind_now = xyes; then
+   LD_PICFLAG="$LD_PICFLAG -Wl,-z,now"
+ fi
+ 
+ AC_SUBST([LD_PICFLAG])

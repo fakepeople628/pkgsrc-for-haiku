@@ -1,0 +1,20 @@
+--- gcc/configure.orig
++++ gcc/configure
+@@ -34586,10 +34586,17 @@
+   LD_PICFLAG=-no-pie
+ else
+   LD_PICFLAG=
+ fi
+ 
++case $host in
++  *-*-haiku*)
++    PICFLAG=-fPIC
++    LD_PICFLAG=
++    ;;
++esac
++
+ if test x$enable_host_bind_now = xyes; then
+   LD_PICFLAG="$LD_PICFLAG -Wl,-z,now"
+ fi
+ 
+ 

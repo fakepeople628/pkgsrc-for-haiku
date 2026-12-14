@@ -1,0 +1,22 @@
+--- c++tools/Makefile.in.orig
++++ c++tools/Makefile.in
+@@ -31,6 +31,10 @@
+ CXXFLAGS := @CXXFLAGS@
+ PICFLAG := @PICFLAG@
+ LD_PICFLAG := @LD_PICFLAG@
++
++ifeq (@host_os@,haiku)
++MAPPER_LIBS = -lnetwork
++endif
+ CXXOPTS := $(CXXFLAGS) $(PICFLAG) -fno-exceptions -fno-rtti
+ LDFLAGS := @LDFLAGS@
+ exeext := @EXEEXT@
+@@ -98,7 +102,7 @@
+ CODYLIB = ../libcody/libcody.a
+ CXXINC += -I$(srcdir)/../libcody -I$(srcdir)/../include -I$(srcdir)/../gcc -I. -I../gcc
+ g++-mapper-server$(exeext): $(MAPPER.O) $(CODYLIB)
+-	+$(CXX) $(LDFLAGS) $(PICFLAG) $(LD_PICFLAG) -o $@ $^ $(LIBIBERTY)
++	+$(CXX) $(LDFLAGS) $(PICFLAG) $(LD_PICFLAG) -o $@ $^ $(LIBIBERTY) $(MAPPER_LIBS)
+ 
+ # copy to gcc dir so tests there can run
+ all::../gcc/g++-mapper-server$(exeext)
