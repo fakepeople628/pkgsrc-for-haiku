@@ -532,7 +532,7 @@ Please note that this list is currently under construction and is not complete.
 - sord-0.16.22nb3     □
 - soundtouch-2.3.1    ◎
 - spdlog-1.17.0       △
-- speech-dispatcher-0.12.1nb6      △
+- speech-dispatcher-0.12.1nb6    ○
 - speex-1.2.1         ◎
 - speexdsp-1.2.1         ◎
 - sqlite3-3.54.1     ◎
