@@ -207,7 +207,8 @@ Please note that this list is currently under construction and is not complete.
 - libXrender-0.9.13   □
 - libXt-1.3.1
 - libXtst-1.2.6　◎
-- libXxf86vm-1.1.7nb1 
+- libXxf86vm-1.1.7nb1
+- libao-1.2.2　◎
 - libaom-3.15.3       
 - libarchive-3.8.11  △
 - libass-0.17.5nb3    
@@ -531,6 +532,7 @@ Please note that this list is currently under construction and is not complete.
 - sord-0.16.22nb3     □
 - soundtouch-2.3.1    ◎
 - spdlog-1.17.0       △
+- speech-dispatcher-0.12.1nb6      △
 - speex-1.2.1         ◎
 - speexdsp-1.2.1         ◎
 - sqlite3-3.54.1     ◎
