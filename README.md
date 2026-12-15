@@ -673,7 +673,7 @@ Please note that this list is currently under construction and is not complete.
 - xz-5.8.4            ◎
 - yasm-1.3.0          ◎
 - yyjson-0.13.0       ◎
-- zbar-0.23.93nb20
+- zbar-0.23.93nb20     △
 - zeromq-4.3.5nb1     △
 - zig-0.17.1          ○
 - zip-3.0nb3          △
