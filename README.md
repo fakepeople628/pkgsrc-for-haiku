@@ -210,6 +210,7 @@ Please note that this list is currently under construction and is not complete.
 - libXrender-0.9.13   □
 - libXt-1.3.1
 - libXtst-1.2.6　◎
+- libXv-1.0.13　◎
 - libXxf86vm-1.1.7nb1
 - libao-1.2.2　◎
 - libaom-3.15.3       
@@ -462,10 +463,12 @@ Please note that this list is currently under construction and is not complete.
 - py314-pyparsing-3.3.3 
 - py314-pypng-0.20220715.0nb1
 - py314-pyproject_hooks-1.3.3 
-- py314-python-socks-3.2.1 
+- py314-python-socks-3.2.1
+- py314-qdarkstyle-3.2.3 ◎
 - py314-qrcode-8.2nb1
 - py314-qt6-6.11.0nb6
 - py314-qt-builder-1.19.1 ◎
+- py314-qtpy-2.4.3 ◎
 - py314-rdflib-7.6.0  
 - py314-renpy-8.5.3nb3 △
 - py314-requests-2.34.2 
@@ -670,6 +673,7 @@ Please note that this list is currently under construction and is not complete.
 - xz-5.8.4            ◎
 - yasm-1.3.0          ◎
 - yyjson-0.13.0       ◎
+- zbar-0.23.93nb20
 - zeromq-4.3.5nb1     △
 - zig-0.17.1          ○
 - zip-3.0nb3          △
