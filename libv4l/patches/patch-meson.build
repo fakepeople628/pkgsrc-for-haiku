@@ -1,0 +1,39 @@
+$NetBSD: patch-meson.build,v 1.2 2025/11/17 11:25:07 ryoon Exp $
+
+--- meson.build.orig	2025-10-05 09:51:26.000000000 +0000
++++ meson.build
+@@ -45,7 +45,6 @@
+     '-Wno-psabi',
+     '-D_GNU_SOURCE',
+     '-DPROMOTED_MODE_T=int',
+-    '-DENABLE_NLS',
+     '-DGETSUBOPT_IGNORE_COMMA_IN_BRACKET',
+     '-include', meson.current_build_dir() / 'config.h',
+ ]
+@@ -82,7 +81,7 @@
+ 
+ v4l2_utils_incdir = include_directories(v4l2_utils_incdir_arr)
+ 
+-prog_bash = find_program('bash')
++prog_bash = find_program('sh')
+ prog_doxygen = find_program('doxygen', required : get_option('doxygen-doc'))
+ prog_grep = find_program('grep')
+ prog_perl = find_program('perl')
+@@ -124,7 +123,7 @@
+ dep_libdl = cc.find_library('dl')
+ dep_libelf = cc.find_library('elf', required : get_option('bpf'))
+ dep_libm = cc.find_library('m')
+-dep_librt = cc.find_library('rt')
++dep_librt = cc.find_library('rt', required : get_option('libdvbv5'))
+ dep_qt6 = dependency('qt6', modules: ['Core', 'Gui', 'Widgets', 'Core5Compat'], required: false)
+ if dep_qt6.found()
+   dep_qt_opengl = dependency('qt6', modules: ['OpenGL', 'OpenGLWidgets'],
+@@ -230,7 +229,7 @@
+     endif
+ endif
+ 
+-dep_intl = dependency('intl')
++dep_intl = dependency('intl', required : get_option('libdvbv5'))
+ 
+ have_gconv = cc.has_header('gconv.h', required : get_option('gconv'))
+ 
