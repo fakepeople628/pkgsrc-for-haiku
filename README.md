@@ -506,7 +506,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-yarl-1.25.1   ◎
 - py314-zstandard-0.25.0　◎
 - python27-2.7.18nb22　△
-- python314-3.14.10   △
+- python314-3.14.10   ○
 - qrencode-4.1.1      ◎
 - qt6-qtbase-6.11.3   △
 - qt6-qtcharts-6.11.3nb1
