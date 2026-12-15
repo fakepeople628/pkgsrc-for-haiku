@@ -29,6 +29,7 @@ Please note that this list is currently under construction and is not complete.
 - SDL_ttf-2.0.11nb7   ◎
 - alsa-lib-1.2.16.1  △
 - ardour-8.10.0nb19   ※The installation was successful, but it does not work properly, so I am creating an additional patch.
+- argp-1.5.0nb1     □
 - asc-2.6.1.0nb44     △
 - asciidoc-10.2.1nb6  ◎
 - assimp-6.0.5        ◎
@@ -276,7 +277,8 @@ Please note that this list is currently under construction and is not complete.
 - libunwind-22.1.8nb1 
 - libusb1-1.0.30nb1   △
 - libuuid-2.42.3      △
-- libuv-1.53.0nb1     
+- libuv-1.53.0nb1
+- libv4l-1.32.0nb2   △
 - libvdpau-1.4nb1     
 - libvorbis-1.3.7    
 - libvpx-1.17.0       
