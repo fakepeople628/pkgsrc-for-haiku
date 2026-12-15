@@ -279,7 +279,7 @@ Please note that this list is currently under construction and is not complete.
 - libusb1-1.0.30nb1   △
 - libuuid-2.42.3      △
 - libuv-1.53.0nb1
-- libv4l-1.32.0nb2   △
+- libv4l-1.32.0nb2   ○
 - libvdpau-1.4nb1     
 - libvorbis-1.3.7    
 - libvpx-1.17.0       
