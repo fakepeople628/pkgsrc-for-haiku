@@ -73,6 +73,7 @@ Please note that this list is currently under construction and is not complete.
 - db4-4.8.30nb1       ◎
 - dbus-1.16.2nb5      ◎
 - dbus-python-common-1.5.0  ◎
+- devIL-1.7.8nb21  △
 - digest-20220214     ◎
 - docbook-xml-4.5    ◎
 - docbook-xsl-1.79.2nb7 ◎
@@ -427,6 +428,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-dns-2.9.2  ◎
 - py314-docutils-0.23 ◎
 - py314-ecdsa-0.19.2  ◎
+- py314-electrum-4.8.4  △
 - py314-electrum_aionostr-0.1.0 
 - py314-electrum_ecc-0.0.7 
 - py314-expandvars-1.1.2 ◎
