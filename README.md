@@ -414,7 +414,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-appdirs-1.4.4nb2 ◎
 - py314-asn1-0.6.5    ◎
 - py314-attrs-26.1.0  ◎
-- py314-autobahn-26.7.1
+- py314-autobahn-26.7.1 ◎
 - py314-automat-25.4.16 ◎
 - py314-babel-2.18.0  ◎
 - py314-bcrypt-5.0.0 ◎
@@ -450,19 +450,21 @@ Please note that this list is currently under construction and is not complete.
 - py314-hatch-vcs-0.5.0 ◎
 - py314-hatchling-1.33.0 ◎
 - py314-hpack-4.2.0 ◎
+- py314-humanize-4.16.0 ◎
 - py314-hyperframe-6.1.0nb1 ◎
 - py314-hyperlink-21.0.0nb3 ◎
 - py314-idna-3.20    ◎
 - py314-imagesize-2.0.1 ◎
 - py314-incremental-24.11.0 ◎
 - py314-installer-1.1.0 ◎
+- py314-iterable-io-1.0.0 ◎
 - py314-jinja2-3.1.6  ◎
 - py314-jsonpatch-1.38 ◎
 - py314-jsonpointer-3.6 ◎
 - py314-legacy-cgi-2.6.4 ◎
 - py314-libxml2-2.15.4 ◎
 - py314-lxml-6.1.3    ◎
-- py314-magic-wormhole-0.19.2
+- py314-magic-wormhole-0.19.2　△
 - py314-mako-1.4.3    ◎
 - py314-markdown-3.11.3 ◎
 - py314-markupsafe-3.0.4 ◎
@@ -517,10 +519,12 @@ Please note that this list is currently under construction and is not complete.
 - py314-sphinxcontrib-jsmath-2.0.0 
 - py314-sphinxcontrib-qthelp-2.0.0nb1 
 - py314-sphinxcontrib-serializinghtml-2.0.0nb1
-- py314-tomlkit-0.15.2 
+- py314-tomlkit-0.15.2
+- py314-tqdm-4.70.1 ◎
 - py314-trove-classifiers-2026.9.21.13
 - py314-twisted-26.10.0 ◎
 - py314-txaio-26.6.1 ◎
+- py314-txtorcon-26.6.0 ◎
 - py314-typing-extensions-4.16.0 ◎
 - py314-typogrify-2.1.0
 - py314-ujson-6.1.0 ◎
@@ -533,6 +537,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-xdg-0.28nb1　◎
 - py314-yaml-6.0.3    ◎
 - py314-yarl-1.25.1   ◎
+- py314-zipstream-ng-1.9.3　◎
 - py314-zope.interface-8.7　◎
 - py314-zstandard-0.25.0　◎
 - python27-2.7.18nb22　△
