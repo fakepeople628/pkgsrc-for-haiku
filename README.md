@@ -25,8 +25,10 @@ Please note that this list is currently under construction and is not complete.
 - SDL2_image-2.6.3nb11 ◎
 - SDL2_mixer-2.8.2nb4 △
 - SDL2_ttf-2.24.0nb4  ◎
+- SDL_gfx-2.0.26nb1
 - SDL_image-1.2.12nb16 ◎
 - SDL_mixer-1.2.12nb9 △
+- SDL_Pango-0.1.2nb41 ◎
 - SDL_sound-1.0.3nb9  ◎
 - SDL_ttf-2.0.11nb7   ◎
 - alsa-lib-1.2.16.1  △
@@ -354,7 +356,8 @@ Please note that this list is currently under construction and is not complete.
 - p11-kit-0.26.5
 - p5-Algorithm-Diff-1.2010nb4 ◎
 - p5-Alien-SDL-1.446nb34
-- p5-Archive-Zip-1.68nb6
+- p5-Archive-Extract-0.88nb3 ◎
+- p5-Archive-Zip-1.68nb6 ◎
 - p5-CPAN-Meta-Requirements-2.145nb1 
 - p5-CPAN-Requirements-Dynamic-0.003 
 - p5-Capture-Tiny-0.50nb2
@@ -372,7 +375,8 @@ Please note that this list is currently under construction and is not complete.
 - p5-ExtUtils-InstallPaths-0.015nb1 
 - p5-File-Listing-6.16nb3 
 - p5-File-ShareDir-1.118nb9 
-- p5-File-ShareDir-Install-0.14nb4 
+- p5-File-ShareDir-Install-0.14nb4
+- p5-File-Which-1.27nb5 ◎
 - p5-HTML-Parser-3.86 
 - p5-HTML-Tagset-3.24nb3 
 - p5-HTTP-Cookies-6.12 
@@ -391,15 +395,19 @@ Please note that this list is currently under construction and is not complete.
 - p5-Pod-Coverage-0.23nb14 ◎
 - p5-Pod-Parser-1.67nb3 ◎
 - p5-SDL-2.548nb27
+- p5-Sub-Identify-0.14nb10 ◎
 - p5-Sub-Uplevel-0.2800nb10 ◎
+- p5-SUPER-1.20190531nb7 ◎
 - p5-Test-Deep-1.205nb2 ◎
 - p5-Test-Differences-0.7300 ◎
 - p5-Test-Exception-0.43nb11 ◎
 - p5-Test-Most-0.38nb4 ◎
+- p5-Text-Patch-1.8nb15 ◎
 - p5-Test-Pod-1.52nb9 ◎
 - p5-Test-Pod-Coverage-1.10nb13 ◎
 - p5-Test-Warn-0.37nb4 ◎
 - p5-Text-Diff-1.46 ◎
+- p5-Tie-Simple-1.04nb9 ◎
 - p5-TimeDate-2.35nb1 
 - p5-Try-Tiny-0.32nb3 
 - p5-URI-5.40         
@@ -701,7 +709,7 @@ Please note that this list is currently under construction and is not complete.
 - txt2man-1.5.6
 - unittest-cpp-2.0.0    ◎
 - unknown-horizons-2019.1nb5 △
-- unzip-6.0nb11 △
+- unzip-6.0nb11 ○
 - urw-fonts-2.0nb1    ◎
 - utf8-cpp-4.2.1      
 - vala-0.56.19nb3     
