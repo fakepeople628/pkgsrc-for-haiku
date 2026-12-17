@@ -351,14 +351,22 @@ Please note that this list is currently under construction and is not complete.
 - openssl-3.6.5       
 - opusfile-0.12nb3    
 - orc-0.4.44          △□
-- p11-kit-0.26.5     
+- p11-kit-0.26.5
+- p5-Algorithm-Diff-1.2010nb4 ◎
+- p5-Alien-SDL-1.446nb34
+- p5-Archive-Zip-1.68nb6
 - p5-CPAN-Meta-Requirements-2.145nb1 
 - p5-CPAN-Requirements-Dynamic-0.003 
-- p5-Capture-Tiny-0.50nb2 
+- p5-Capture-Tiny-0.50nb2
+- p5-Class-Data-Inheritable-0.10nb3 ◎
 - p5-Class-Inspector-1.36nb7 
-- p5-Clone-0.51       
-- p5-Devel-CheckLib-1.16nb6 
-- p5-Encode-Locale-1.05nb12 
+- p5-Clone-0.51
+- p5-Data-Dumper-Names-0.03nb17 ◎
+- p5-Devel-CheckLib-1.16nb6
+- p5-Devel-StackTrace-2.05nb3 ◎
+- p5-Devel-Symdump-2.1800nb10 ◎
+- p5-Encode-Locale-1.05nb12
+- p5-Exception-Class-1.46 ◎
 - p5-ExtUtils-Config-0.010nb3 
 - p5-ExtUtils-Helpers-0.028nb3 
 - p5-ExtUtils-InstallPaths-0.015nb1 
@@ -375,15 +383,30 @@ Please note that this list is currently under construction and is not complete.
 - p5-IO-CaptureOutput-1.1105nb7 
 - p5-IO-HTML-1.004nb6 
 - p5-LWP-MediaTypes-6.05 
-- p5-MIME-Base32-1.303nb10 
+- p5-MIME-Base32-1.303nb10
+- p5-Module-Build-0.42340nb4 ◎
 - p5-Module-Build-Tiny-0.053nb1 
-- p5-Net-HTTP-6.24nb1 
+- p5-Net-HTTP-6.24nb1
+- p5-PadWalker-2.5nb6 ◎
+- p5-Pod-Coverage-0.23nb14 ◎
+- p5-Pod-Parser-1.67nb3 ◎
+- p5-SDL-2.548nb27
+- p5-Sub-Uplevel-0.2800nb10 ◎
+- p5-Test-Deep-1.205nb2 ◎
+- p5-Test-Differences-0.7300 ◎
+- p5-Test-Exception-0.43nb11 ◎
+- p5-Test-Most-0.38nb4 ◎
+- p5-Test-Pod-1.52nb9 ◎
+- p5-Test-Pod-Coverage-1.10nb13 ◎
+- p5-Test-Warn-0.37nb4 ◎
+- p5-Text-Diff-1.46 ◎
 - p5-TimeDate-2.35nb1 
 - p5-Try-Tiny-0.32nb3 
 - p5-URI-5.40         
 - p5-WWW-RobotRules-6.03nb1 
 - p5-XML-Parser-2.59nb1 
-- p5-gettext-1.07nb11 
+- p5-gettext-1.07nb11
+- p5-inc-latest-0.500nb11 ◎
 - p5-libwww-6.83nb1   
 - pango-1.58.2nb3     △
 - pangomm-2.46.5nb3   □
@@ -678,6 +701,7 @@ Please note that this list is currently under construction and is not complete.
 - txt2man-1.5.6
 - unittest-cpp-2.0.0    ◎
 - unknown-horizons-2019.1nb5 △
+- unzip-6.0nb11 △
 - urw-fonts-2.0nb1    ◎
 - utf8-cpp-4.2.1      
 - vala-0.56.19nb3     
