@@ -28,6 +28,7 @@ Please note that this list is currently under construction and is not complete.
 - SDL_sound-1.0.3nb9  ◎
 - SDL_ttf-2.0.11nb7   ◎
 - alsa-lib-1.2.16.1  △
+- amnesia-tdd-0.3.3nb6
 - ardour-8.10.0nb19   ※The installation was successful, but it does not work properly, so I am creating an additional patch.
 - argp-1.5.0nb1     □
 - asc-2.6.1.0nb44     △
@@ -411,6 +412,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-alabaster-1.0.0nb1 ◎
 - py314-asn1-0.6.5    ◎
 - py314-attrs-26.1.0  ◎
+- py314-automat-25.4.16 ◎
 - py314-babel-2.18.0  ◎
 - py314-brotli-1.2.1  ◎
 - py314-brotlicffi-1.2.1.0nb1 ◎
@@ -421,6 +423,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-cffi-2.1.1    ◎
 - py314-charset-normalizer-3.5.2 ◎
 - py314-click-8.5.1   ◎
+- py314-constantly-23.10.4nb1 ◎
 - py314-cparser-3.12  ◎
 - py314-cryptography-3.3.2nb8 
 - py314-cython-3.3.1  ◎
@@ -439,8 +442,10 @@ Please note that this list is currently under construction and is not complete.
 - py314-hatch-fancy-pypi-readme-25.1.0 ◎
 - py314-hatch-vcs-0.5.0 ◎
 - py314-hatchling-1.33.0 ◎
+- py314-hyperlink-21.0.0nb3 ◎
 - py314-idna-3.20    ◎
 - py314-imagesize-2.0.1 ◎
+- py314-incremental-24.11.0
 - py314-installer-1.1.0 ◎
 - py314-jinja2-3.1.6  ◎
 - py314-jsonpatch-1.38 ◎
@@ -448,11 +453,13 @@ Please note that this list is currently under construction and is not complete.
 - py314-legacy-cgi-2.6.4 ◎
 - py314-libxml2-2.15.4 ◎
 - py314-lxml-6.1.3    ◎
+- py314-magic-wormhole-0.19.2
 - py314-mako-1.4.3    ◎
 - py314-markdown-3.11.3 ◎
 - py314-markupsafe-3.0.4 ◎
 - py314-maturin-1.16.0 ◎
 - py314-multidict-7.2.1 ◎
+- py314-nacl-1.6.2nb1 ◎
 - py314-packaging-26.3 ◎
 - py314-pathspec-1.1.1 ◎
 - py314-pefile-2024.8.26nb1 ◎
@@ -486,7 +493,8 @@ Please note that this list is currently under construction and is not complete.
 - py314-sip-qt6-13.11.1 ◎
 - py314-six-1.17.0    
 - py314-smartypants-2.0.2 
-- py314-snowballstemmer-3.1.1 
+- py314-snowballstemmer-3.1.1
+- py314-spake2-0.9nb1 ◎
 - py314-sphinx-9.1.1  
 - py314-sphinx-rtd-theme-3.1.0 
 - py314-sphinxcontrib-applehelp-2.0.0nb1 
@@ -495,13 +503,15 @@ Please note that this list is currently under construction and is not complete.
 - py314-sphinxcontrib-jquery-4.1nb3 
 - py314-sphinxcontrib-jsmath-2.0.0 
 - py314-sphinxcontrib-qthelp-2.0.0nb1 
-- py314-sphinxcontrib-serializinghtml-2.0.0nb1 
+- py314-sphinxcontrib-serializinghtml-2.0.0nb1
 - py314-tomlkit-0.15.2 
-- py314-trove-classifiers-2026.9.21.13 
+- py314-trove-classifiers-2026.9.21.13
+- py314-twisted-26.10.0
 - py314-typogrify-2.1.0 
 - py314-urllib3-2.8.0
 - py314-uv-build-0.13.6　△
-- py314-vcs-versioning-2.6.0 
+- py314-vcs-versioning-2.6.0
+- py314-versioneer-0.29nb1 ◎
 - py314-websockets-17.4 ◎
 - py314-xcbgen-1.17.0 ◎
 - py314-xdg-0.28nb1　◎
