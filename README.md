@@ -25,14 +25,14 @@ Please note that this list is currently under construction and is not complete.
 - SDL2_image-2.6.3nb11 ◎
 - SDL2_mixer-2.8.2nb4 △
 - SDL2_ttf-2.24.0nb4  ◎
-- SDL_gfx-2.0.26nb1
+- SDL_gfx-2.0.26nb1 ◎
 - SDL_image-1.2.12nb16 ◎
 - SDL_mixer-1.2.12nb9 △
 - SDL_Pango-0.1.2nb41 ◎
 - SDL_sound-1.0.3nb9  ◎
 - SDL_ttf-2.0.11nb7   ◎
 - alsa-lib-1.2.16.1  △
-- amnesia-tdd-0.3.3nb6
+- amnesia-tdd-0.3.3nb6 △
 - ardour-8.10.0nb19   ※The installation was successful, but it does not work properly, so I am creating an additional patch.
 - argp-1.5.0nb1     □
 - asc-2.6.1.0nb44     △
@@ -355,7 +355,7 @@ Please note that this list is currently under construction and is not complete.
 - orc-0.4.44          △□
 - p11-kit-0.26.5
 - p5-Algorithm-Diff-1.2010nb4 ◎
-- p5-Alien-SDL-1.446nb34
+- p5-Alien-SDL-1.446nb34 ◎
 - p5-Archive-Extract-0.88nb3 ◎
 - p5-Archive-Zip-1.68nb6 ◎
 - p5-CPAN-Meta-Requirements-2.145nb1 
