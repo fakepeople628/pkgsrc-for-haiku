@@ -1,6 +1,8 @@
 ## pkgsrc for Haiku
 Below is a list of packages that I have successfully built and installed on Haiku from pkgsrc at the moment.
 
+These patches for Haiku are distributed under the same license as the source code of the original package. This is intended to make it easier for the patches to be incorporated upstream.
+
 Please note that this list is currently under construction and is not complete.
 
 ### Status Legend
