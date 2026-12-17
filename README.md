@@ -28,6 +28,7 @@ Please note that this list is currently under construction and is not complete.
 - SDL_gfx-2.0.26nb1 ◎
 - SDL_image-1.2.12nb16 ◎
 - SDL_mixer-1.2.12nb9 △
+- SDL_net-1.2.8nb2 ◎
 - SDL_Pango-0.1.2nb41 ◎
 - SDL_sound-1.0.3nb9  ◎
 - SDL_ttf-2.0.11nb7   ◎
@@ -394,7 +395,7 @@ Please note that this list is currently under construction and is not complete.
 - p5-PadWalker-2.5nb6 ◎
 - p5-Pod-Coverage-0.23nb14 ◎
 - p5-Pod-Parser-1.67nb3 ◎
-- p5-SDL-2.548nb27
+- p5-SDL-2.548nb27     △
 - p5-Sub-Identify-0.14nb10 ◎
 - p5-Sub-Uplevel-0.2800nb10 ◎
 - p5-SUPER-1.20190531nb7 ◎
