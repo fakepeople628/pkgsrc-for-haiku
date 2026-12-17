@@ -425,7 +425,8 @@ Please note that this list is currently under construction and is not complete.
 - py314-click-8.5.1   ◎
 - py314-constantly-23.10.4nb1 ◎
 - py314-cparser-3.12  ◎
-- py314-cryptography-3.3.2nb8 
+- py314-cryptography-3.3.2nb8
+- py314-cryptography-50.0.2  △
 - py314-cython-3.3.1  ◎
 - py314-dbus-1.5.0  △
 - py314-dns-2.9.2  ◎
@@ -445,7 +446,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-hyperlink-21.0.0nb3 ◎
 - py314-idna-3.20    ◎
 - py314-imagesize-2.0.1 ◎
-- py314-incremental-24.11.0
+- py314-incremental-24.11.0 ◎
 - py314-installer-1.1.0 ◎
 - py314-jinja2-3.1.6  ◎
 - py314-jsonpatch-1.38 ◎
@@ -507,6 +508,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-tomlkit-0.15.2 
 - py314-trove-classifiers-2026.9.21.13
 - py314-twisted-26.10.0
+- py314-typing-extensions-4.16.0 ◎
 - py314-typogrify-2.1.0 
 - py314-urllib3-2.8.0
 - py314-uv-build-0.13.6　△
@@ -517,6 +519,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-xdg-0.28nb1　◎
 - py314-yaml-6.0.3    ◎
 - py314-yarl-1.25.1   ◎
+- py314-zope.interface-8.7　◎
 - py314-zstandard-0.25.0　◎
 - python27-2.7.18nb22　△
 - python314-3.14.10   ○
