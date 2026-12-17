@@ -177,7 +177,8 @@ Please note that this list is currently under construction and is not complete.
 - inih-63             ◎
 - intltool-0.51.0nb7  
 - iso-codes-4.16.0   
-- itstool-2.0.7nb5    
+- itstool-2.0.7nb5
+- ivan-0.50nb11   △
 - jack-1.9.22nb1      △
 - jansson-2.15.1      
 - jasper-4.2.9        
