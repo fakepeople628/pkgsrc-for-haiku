@@ -430,7 +430,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-click-8.5.1   ◎
 - py314-constantly-23.10.4nb1 ◎
 - py314-cparser-3.12  ◎
-- py314-cryptography-3.3.2nb8
+- py314-cryptography-3.3.2nb8 ◎
 - py314-cryptography-50.0.2  △
 - py314-cython-3.3.1  ◎
 - py314-dbus-1.5.0  △
