@@ -414,6 +414,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-appdirs-1.4.4nb2 ◎
 - py314-asn1-0.6.5    ◎
 - py314-attrs-26.1.0  ◎
+- py314-autobahn-26.7.1
 - py314-automat-25.4.16 ◎
 - py314-babel-2.18.0  ◎
 - py314-bcrypt-5.0.0 ◎
@@ -422,6 +423,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-build-1.6.1   ◎
 - py314-calver-2025.10.20 ◎
 - py314-cares-5.2.1nb1 ◎
+- py314-cbor2-6.1.5 ◎
 - py314-certifi-2026.10.23 ◎
 - py314-cffi-2.1.1    ◎
 - py314-charset-normalizer-3.5.2 ◎
@@ -443,9 +445,11 @@ Please note that this list is currently under construction and is not complete.
 - py314-frozenlist-1.8.0 ◎
 - py314-future-1.0.0  ◎
 - py314-gi-docgen-2026.1 ◎
+- py314-h2-4.4.1 ◎
 - py314-hatch-fancy-pypi-readme-25.1.0 ◎
 - py314-hatch-vcs-0.5.0 ◎
 - py314-hatchling-1.33.0 ◎
+- py314-hpack-4.2.0 ◎
 - py314-hyperframe-6.1.0nb1 ◎
 - py314-hyperlink-21.0.0nb3 ◎
 - py314-idna-3.20    ◎
@@ -463,6 +467,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-markdown-3.11.3 ◎
 - py314-markupsafe-3.0.4 ◎
 - py314-maturin-1.16.0 ◎
+- py314-msgpack-1.2.4 ◎
 - py314-multidict-7.2.1 ◎
 - py314-nacl-1.6.2nb1 ◎
 - py314-packaging-26.3 ◎
@@ -470,7 +475,8 @@ Please note that this list is currently under construction and is not complete.
 - py314-pefile-2024.8.26nb1 ◎
 - py314-pkgconfig-1.6.0 ◎
 - py314-pluggy-1.7.0  ◎
-- py314-poetry-core-2.5.0 
+- py314-poetry-core-2.5.0
+- py314-priority-2.0.0nb1 ◎
 - py314-propcache-0.5.4 
 - py314-protobuf-7.36.2 
 - py314-pybind11-3.1.0 
@@ -513,9 +519,11 @@ Please note that this list is currently under construction and is not complete.
 - py314-sphinxcontrib-serializinghtml-2.0.0nb1
 - py314-tomlkit-0.15.2 
 - py314-trove-classifiers-2026.9.21.13
-- py314-twisted-26.10.0
+- py314-twisted-26.10.0 ◎
+- py314-txaio-26.6.1 ◎
 - py314-typing-extensions-4.16.0 ◎
-- py314-typogrify-2.1.0 
+- py314-typogrify-2.1.0
+- py314-ujson-6.1.0 ◎
 - py314-urllib3-2.8.0
 - py314-uv-build-0.13.6　△
 - py314-vcs-versioning-2.6.0
