@@ -401,6 +401,7 @@ Please note that this list is currently under construction and is not complete.
 - poppler-cpp-26.06.0nb4 
 - ptexenc-1.5.2
 - pulseaudio-17.0nb9  ○□
+- py314-OpenSSL-26.4.0 ◎
 - py314-Pillow-13.0.0 ◎
 - py314-Socks-1.7.1nb2 ◎
 - py314-aiodns-4.0.4  ◎
@@ -410,10 +411,12 @@ Please note that this list is currently under construction and is not complete.
 - py314-aiorpcX-0.25.0 ◎
 - py314-aiosignal-1.4.0 ◎
 - py314-alabaster-1.0.0nb1 ◎
+- py314-appdirs-1.4.4nb2 ◎
 - py314-asn1-0.6.5    ◎
 - py314-attrs-26.1.0  ◎
 - py314-automat-25.4.16 ◎
 - py314-babel-2.18.0  ◎
+- py314-bcrypt-5.0.0 ◎
 - py314-brotli-1.2.1  ◎
 - py314-brotlicffi-1.2.1.0nb1 ◎
 - py314-build-1.6.1   ◎
@@ -443,6 +446,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-hatch-fancy-pypi-readme-25.1.0 ◎
 - py314-hatch-vcs-0.5.0 ◎
 - py314-hatchling-1.33.0 ◎
+- py314-hyperframe-6.1.0nb1 ◎
 - py314-hyperlink-21.0.0nb3 ◎
 - py314-idna-3.20    ◎
 - py314-imagesize-2.0.1 ◎
@@ -486,7 +490,9 @@ Please note that this list is currently under construction and is not complete.
 - py314-roman_numerals-4.1.0 
 - py314-rsa-4.9.1nb1  
 - py314-scikit-build-core-1.1.2 
-- py314-semantic_version-2.10.0nb1 
+- py314-semantic_version-2.10.0nb1
+- py314-serial-3.5nb2 ◎
+- py314-service_identity-26.1.0 ◎
 - py314-setuptools-84.2.1 
 - py314-setuptools-rust-1.13.0 
 - py314-setuptools_scm-10.3.4
