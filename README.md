@@ -348,6 +348,7 @@ Please note that this list is currently under construction and is not complete.
 - npth-1.8            
 - nspr-4.39           △
 - nss-3.132           △
+- omega-0.90.4nb5 △
 - openal-soft-1.25.2nb4 ◎
 - openblas-0.3.31nb1  △
 - openh264-2.7.0      △
