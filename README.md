@@ -111,6 +111,7 @@ Please note that this list is currently under construction and is not complete.
 - freeglut-3.6.0nb1  ○
 - freetype2-2.15.0    ◎
 - fribidi-1.0.18      ◎
+- frozen-bubble-2.2.1beta1nb30    △
 - ftgl-2.1.3rc5nb2    ◎
 - game-music-emu-0.6.5 ◎
 - gcc14-14.3.0nb3     ○
@@ -365,6 +366,7 @@ Please note that this list is currently under construction and is not complete.
 - p5-Class-Data-Inheritable-0.10nb3 ◎
 - p5-Class-Inspector-1.36nb7 
 - p5-Clone-0.51
+- p5-Compress-Bzip2-2.28nb6 ◎
 - p5-Data-Dumper-Names-0.03nb17 ◎
 - p5-Devel-CheckLib-1.16nb6
 - p5-Devel-StackTrace-2.05nb3 ◎
@@ -377,6 +379,7 @@ Please note that this list is currently under construction and is not complete.
 - p5-File-Listing-6.16nb3 
 - p5-File-ShareDir-1.118nb9 
 - p5-File-ShareDir-Install-0.14nb4
+- p5-File-Slurp-9999.32nb7 ◎
 - p5-File-Which-1.27nb5 ◎
 - p5-HTML-Parser-3.86 
 - p5-HTML-Tagset-3.24nb3 
@@ -386,7 +389,9 @@ Please note that this list is currently under construction and is not complete.
 - p5-HTTP-Message-7.04 
 - p5-HTTP-Negotiate-6.01nb15 
 - p5-IO-CaptureOutput-1.1105nb7 
-- p5-IO-HTML-1.004nb6 
+- p5-IO-HTML-1.004nb6
+- p5-IPC-System-Simple-1.30nb7 ◎
+- p5-Locale-Maketext-Lexicon-1.00nb12 ◎
 - p5-LWP-MediaTypes-6.05 
 - p5-MIME-Base32-1.303nb10
 - p5-Module-Build-0.42340nb4 ◎
