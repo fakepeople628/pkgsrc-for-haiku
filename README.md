@@ -180,7 +180,7 @@ Please note that this list is currently under construction and is not complete.
 - hunspell-en_US-20060207 ◎
 - hwdata-0.413        ◎
 - icoutils-0.32.3nb5  ◎
-- icu-78.3            △
+- icu-79.1            △
 - imake-1.0.11 ◎
 - imath-3.2.3 ◎
 - inih-63             ◎
