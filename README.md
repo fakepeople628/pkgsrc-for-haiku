@@ -19,6 +19,7 @@ Please note that this list is currently under construction and is not complete.
 - ImageMagick-7.1.2.21nb9 ◎
 - LuaJIT2-2.1.1713773202nb1 ◎
 - MesaLib-21.3.9nb5   △
+- OpenJPH-0.33.0 ◎
 - SDL-1.2.15nb51     △
 - SDL2-2.32.10nb6     △
 - SDL2_gfx-1.0.4nb16  ◎
@@ -181,6 +182,7 @@ Please note that this list is currently under construction and is not complete.
 - icoutils-0.32.3nb5  ◎
 - icu-78.3            △
 - imake-1.0.11 ◎
+- imath-3.2.3 ◎
 - inih-63             ◎
 - intltool-0.51.0nb7  
 - iso-codes-4.16.0   
@@ -237,6 +239,7 @@ Please note that this list is currently under construction and is not complete.
 - libcups-2.4.20      △
 - libdaemon-0.14nb2　◎
 - libde265-1.1.3nb2   △
+- libdeflate-1.27　◎
 - libduktape-2.7.0    
 - libepoxy-1.5.10nb2  △
 - libevent-2.1.13     △
@@ -249,12 +252,14 @@ Please note that this list is currently under construction and is not complete.
 - libgpg-error-1.61   △
 - libgsf-1.14.60      
 - libheif-1.23.7      △
-- libhidapi-0.15.0   
+- libhidapi-0.15.0
+- libhighway-1.4.0　◎
 - libiconv-1.19       
 - libidn-1.44         
 - libidn2-2.3.8      
 - libimagequant-2.18.0 
-- libjpeg-turbo-3.2.1 
+- libjpeg-turbo-3.2.1
+- libjxl-0.13.0 ◎
 - libksba-1.8.1      
 - liblo-0.31nb1       △
 - liblqr-0.4.3nb4     
@@ -355,6 +360,7 @@ Please note that this list is currently under construction and is not complete.
 - omega-0.90.4nb5 ○
 - openal-soft-1.25.2nb4 ◎
 - openblas-0.3.31nb1  △
+- openexr-3.5.5 ◎
 - openh264-2.7.0      △
 - openjpeg-2.5.4      
 - openssl-3.6.5       
