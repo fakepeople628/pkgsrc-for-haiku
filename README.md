@@ -179,6 +179,7 @@ Please note that this list is currently under construction and is not complete.
 - hwdata-0.413        ◎
 - icoutils-0.32.3nb5  ◎
 - icu-78.3            △
+- imake-1.0.11 ◎
 - inih-63             ◎
 - intltool-0.51.0nb7  
 - iso-codes-4.16.0   
@@ -274,6 +275,7 @@ Please note that this list is currently under construction and is not complete.
 - libsamplerate-0.2.2nb6
 - libsecret-0.20.5nb6 ○
 - libsigc++-2.10.8nb1 △
+- libsigsegv-2.14 ◎
 - libsmf-1.3nb10      
 - libsndfile-1.2.2nb3 
 - libsodium-1.0.22
@@ -316,6 +318,7 @@ Please note that this list is currently under construction and is not complete.
 - lzip-1.26          ◎
 - lzo-2.10            ◎
 - mDNSResponder-2559.1.1nb1 ◎
+- makedepend-1.0.10 ◎
 - mandoc-1.14.6nb3    ◎
 - mbrola-3.3    ◎
 - md4c-0.5.3         ◎
@@ -335,6 +338,7 @@ Please note that this list is currently under construction and is not complete.
 - mpfr-4.2.1          
 - mpg123-1.33.7      
 - naev-0.12.6nb13    △
+- nas-1.9.4nb1 △
 - nasm-3.02          
 - nativefiledialog-extended-1.4.1 
 - nbpatch-20151107    
@@ -612,6 +616,7 @@ Please note that this list is currently under construction and is not complete.
 - scdoc-1.11.5　◎
 - serd-0.32.10        □
 - shared-mime-info-2.4nb10 ◎
+- smalltalk-3.2.5nb52
 - smpeg-0.4.5nb1      △
 - sonic-0.0.0.225 ◎
 - sord-0.16.22nb3     □
@@ -621,6 +626,7 @@ Please note that this list is currently under construction and is not complete.
 - speex-1.2.1         ◎
 - speexdsp-1.2.1         ◎
 - sqlite3-3.54.1     ◎
+- squeak-vm-4.10.2.2614nb41
 - sratom-0.6.22nb2    □
 - suil-0.10.26nb5     □
 - suitesparse-7.14.1  △
@@ -628,6 +634,7 @@ Please note that this list is currently under construction and is not complete.
 - swig3-3.0.12nb5    ◎
 - taglib-2.3.2        ◎
 - taisei-1.4.2nb10    ○
+- tcl-8.6.18 ◎
 - tdb-1.4.15 △
 - tex-amsfonts-3.04nb1 ◎
 - tex-amsmath-2.17z   ◎
@@ -710,7 +717,8 @@ Please note that this list is currently under construction and is not complete.
 - tex-zapfding-2021   
 - tidy-5.8.0          
 - tiff-4.7.2          
-- tinyxml-2.6.2nb2    
+- tinyxml-2.6.2nb2
+- tk-8.6.18    ◎
 - tradcpp-0.5.3       
 - txt2man-1.5.6
 - unittest-cpp-2.0.0    ◎
@@ -741,6 +749,7 @@ Please note that this list is currently under construction and is not complete.
 - xmlcatmgr-2.2nb1    △
 - xmlstarlet-1.6.1nb14 △
 - xmlto-0.0.29nb3    △
+- xorg-cf-files-1.0.9nb1 ◎
 - xorg-util-macros-1.20.2 ◎
 - xorgproto-2026.1    △
 - xtrans-1.6.0        ◎
