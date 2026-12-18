@@ -1,0 +1,11 @@
+--- move.c.orig	2026-12-17 23:15:59.547356672 +0000
++++ move.c	2026-12-17 23:16:24.807665664 +0000
+@@ -3,7 +3,7 @@
+ /* general functions for player moving */
+ 
+ #include "glob.h"
+-
++#include <unistd.h>
+ 
+ 
+ /* various miscellaneous location functions */

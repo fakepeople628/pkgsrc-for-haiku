@@ -1,0 +1,10 @@
+--- glob.h.orig	1999-01-01 00:08:29.000000000 +0000
++++ glob.h	2026-12-17 23:31:07.231997440 +0000
+@@ -253,3 +253,7 @@
+ 
+ extern int deepest[E_MAX + 1];
+ extern int level_seed[E_MAX + 1];
++
++/* Screen functions */
++extern void omega_title(void);
++extern void icebolt(int, int, int, int, int, int);

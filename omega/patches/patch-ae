@@ -1,0 +1,187 @@
+$NetBSD: patch-ae,v 1.5 2012/11/01 19:44:17 joerg Exp $
+
+--- compress.c.orig	1998-08-08 10:47:56.000000000 +0000
++++ compress.c
+@@ -104,7 +104,7 @@
+ #ifdef PBITS		/* Preferred BITS for this memory size */
+ # ifndef BITS
+ #  define BITS PBITS
+-# endif BITS
++# endif /* BITS */
+ #endif /* PBITS */
+ 
+ #if BITS == 16
+@@ -297,6 +297,9 @@
+ #include <ctype.h>
+ #include <signal.h>
+ #include <fcntl.h>
++#include <stdlib.h>
++#include <string.h>
++#include <utime.h>
+ #include <sys/types.h>
+ #include <sys/stat.h>
+ #ifdef notdef
+@@ -347,7 +350,7 @@
+ #else
+ count_int htab [HSIZE];
+ unsigned short codetab [HSIZE];
+-#endif sel
++#endif /* sel */
+ 
+ #define htabof(i)	htab[i]
+ #define codetabof(i)	codetab[i]
+@@ -379,7 +382,17 @@
+ 
+ code_int getcode();
+ 
+-Usage() {
++void copystat(char *ifname, char *ofname);
++void decompress(void);
++void compress(void);
++void Usage(void);
++void output(code_int);
++void writeerr(void);
++void cl_block(void);
++void cl_hash(count_int);
++void prratio(FILE *, long int, long int);
++
++void Usage(void) {
+ #ifdef DEBUG
+ fprintf(stderr,"Usage: compress [-dDVfc] [-b maxbits] [file ...]\n");
+ }
+@@ -460,14 +473,14 @@
+  * procedure needs no input table, but tracks the way the table was built.
+  */
+ 
+-do_compression( decomp, file )
++void do_compression( decomp, file )
+ int decomp;
+ char *file;
+ {
+     int overwrite = 1;	/* Do not overwrite unless given -f flag */
+     char tempname[100];
+     char **fileptr;
+-    char *cp, *rindex();
++    char *cp;
+     struct stat statbuf;
+     void onintr(), oops();
+ 
+@@ -577,7 +590,7 @@
+ 		/* Generate output filename */
+ 		strcpy(ofname, *fileptr);
+ #ifndef BSD4_2		/* Short filenames */
+-		if ((cp=rindex(ofname,'/')) != NULL)	cp++;
++		if ((cp=strrchr(ofname, '/')) != NULL)	cp++;
+ 		else					cp = ofname;
+ 		if (strlen(cp) > 12) {
+ 		    fprintf(stderr,"%s: filename too long to tack on Z\n",cp);
+@@ -663,7 +676,7 @@
+  * questions about this implementation to ames!jaw.
+  */
+ 
+-compress()
++void compress(void)
+ {
+     register long fcode;
+     register code_int i = 0;
+@@ -805,7 +818,7 @@
+ char_type rmask[9] = {0x00, 0x01, 0x03, 0x07, 0x0f, 0x1f, 0x3f, 0x7f, 0xff};
+ #endif /* vax */
+ 
+-output( code )
++void output( code )
+ code_int  code;
+ {
+ #ifdef DEBUG
+@@ -931,7 +944,7 @@
+  * with those of the compress() routine.  See the definitions above.
+  */
+ 
+-decompress() {
++void decompress(void) {
+     register char_type *stackp;
+     register int finchar;
+     register code_int code, oldcode, incode;
+@@ -1093,19 +1106,6 @@
+     return code;
+ }
+ 
+-#ifndef __GO32__
+-char *
+-rindex(s, c)		/* For those who don't have it in libc.a */
+-register char *s, c;
+-{
+-	char *p;
+-	for (p = NULL; *s; s++)
+-	    if (*s == c)
+-		p = s;
+-	return(p);
+-}
+-#endif
+-
+ #ifdef DEBUG
+ printcodes()
+ {
+@@ -1220,19 +1220,18 @@
+ }
+ #endif /* DEBUG */
+ 
+-writeerr()
++void writeerr(void)
+ {
+     perror ( ofname );
+     unlink ( ofname );
+     exit ( 1 );
+ }
+ 
+-copystat(ifname, ofname)
+-char *ifname, *ofname;
++void copystat(char *ifname, char *ofname)
+ {
+     struct stat statbuf;
+     int mode;
+-    time_t timep[2];
++    struct utimbuf timep;
+ 
+     fclose(outfile);
+     if (stat(ifname, &statbuf)) {		/* Get stat on input file */
+@@ -1263,9 +1262,9 @@
+ 	    perror(ofname);
+ #endif
+ 	chown(ofname, statbuf.st_uid, statbuf.st_gid);	/* Copy ownership */
+-	timep[0] = statbuf.st_atime;
+-	timep[1] = statbuf.st_mtime;
+-	utime(ofname, timep);	/* Update last accessed and modified times */
++	timep.actime = statbuf.st_atime;
++	timep.modtime = statbuf.st_mtime;
++	utime(ofname, &timep);	/* Update last accessed and modified times */
+ #if 0
+ 	if (unlink(ifname))	/* Remove input file */
+ 	    perror(ifname);
+@@ -1299,7 +1298,7 @@
+     exit ( 1 );
+ }
+ 
+-cl_block ()		/* table clear for block compress */
++void cl_block (void) /* table clear for block compress */
+ {
+     register long int rat;
+ 
+@@ -1341,7 +1340,7 @@
+     }
+ }
+ 
+-cl_hash(hsize)		/* reset code table */
++void cl_hash(hsize)		/* reset code table */
+ 	register count_int hsize;
+ {
+ #ifndef XENIX_16	/* Normal machine */
+@@ -1393,7 +1392,7 @@
+ 		*--htab_p = m1;
+ }
+ 
+-prratio(stream, num, den)
++void prratio(stream, num, den)
+ FILE *stream;
+ long int num, den;
+ {

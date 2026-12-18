@@ -1,0 +1,10 @@
+--- scr.c.orig	2026-12-17 23:38:10.991428608 +0000
++++ scr.c	2026-12-17 23:38:23.847773696 +0000
+@@ -22,6 +22,7 @@
+ #endif
+ 
+ #include "glob.h"
++#include <unistd.h>
+ 
+ #ifdef EXCESSIVE_REDRAW
+ #undef wclear
