@@ -616,7 +616,7 @@ Please note that this list is currently under construction and is not complete.
 - scdoc-1.11.5　◎
 - serd-0.32.10        □
 - shared-mime-info-2.4nb10 ◎
-- smalltalk-3.2.5nb52
+- smalltalk-3.2.5nb52  △
 - smpeg-0.4.5nb1      △
 - sonic-0.0.0.225 ◎
 - sord-0.16.22nb3     □
