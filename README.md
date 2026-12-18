@@ -236,7 +236,7 @@ Please note that this list is currently under construction and is not complete.
 - libbind-6.0nb1      △
 - libbluray-1.5.0     □
 - libcares-1.34.9     
-- libcups-2.4.20      △
+- libcups-2.4.21nb1      △
 - libdaemon-0.14nb2　◎
 - libde265-1.1.3nb2   △
 - libdeflate-1.27　◎
