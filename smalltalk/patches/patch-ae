@@ -1,0 +1,53 @@
+$NetBSD: patch-ae,v 1.7 2017/12/29 03:56:42 dholland Exp $
+
+- update for readline API changes
+
+--- configure.orig	2013-04-08 05:52:20.000000000 +0000
++++ configure
+@@ -18832,18 +18832,25 @@
+       *) gst_lib_path=$gst_lib_path/ ;;
+     esac
+   fi
+-  case $gst_lib_path in
+-    /*) gst_libc_search_path="${gst_lib_path}libc.so*
+-	  ${gst_lib_path}libc-*.so
+-	  ${gst_lib_path}libc.sl
+-	  ${gst_lib_path}libSystem.dylib" ;;
+-    *) gst_libc_search_path="/shlib/libc.so \
+-	/lib/${gst_lib_path}libc.so* \
+-	/usr/lib/${gst_lib_path}libc.so.* \
+-	/usr/lib/${gst_lib_path}libc.sl \
+-	/lib/${gst_lib_path}libc-*.so \
+-	/System/Library/Frameworks/System.framework/System \
+-	/usr/lib/libSystem.dylib"
++  case $host_os in
++    haiku*)
++      gst_libc_search_path="/boot/system/lib/libroot.so"
++      ;;
++    *)
++      case $gst_lib_path in
++        /*) gst_libc_search_path="${gst_lib_path}libc.so*
++              ${gst_lib_path}libc-*.so
++              ${gst_lib_path}libc.sl
++              ${gst_lib_path}libSystem.dylib" ;;
++        *) gst_libc_search_path="/shlib/libc.so \
++            /lib/${gst_lib_path}libc.so* \
++            /usr/lib/${gst_lib_path}libc.so.* \
++            /usr/lib/${gst_lib_path}libc.sl \
++            /lib/${gst_lib_path}libc-*.so \
++            /System/Library/Frameworks/System.framework/System \
++            /usr/lib/libSystem.dylib" ;;
++      esac
++      ;;
+   esac
+ 
+   gst_lib_sysroot=`$CC --print-sysroot`
+@@ -19012,7 +19019,7 @@
+ {
+   rl_bind_key ('\t', rl_insert);
+   /* This is missing in BSD libedit!  */
+-  rl_filename_quoting_function = (CPFunction *) readline_quote_filename;
++  rl_filename_quoting_function = (rl_quote_func_t *) readline_quote_filename;
+   exit(0);
+ }
+ EOF
