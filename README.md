@@ -72,7 +72,7 @@ Please note that this list is currently under construction and is not complete.
 - cmake-4.4.5         △
 - cmark-0.31.2        ◎
 - coreutils-9.12nb2   △
-- curl-8.23.0         ◎
+- curl-8.24.0         ◎
 - cwrappers-20220403  △
 - dav1d-1.5.4         ◎
 - db4-4.8.30nb1       ◎
@@ -130,6 +130,7 @@ Please note that this list is currently under construction and is not complete.
 - ghostscript-agpl-10.08.0nb2 △
 - ghostscript-fonts-8.11nb3 ◎
 - giflib-6.1.3        ◎
+- git-base-2.56.1nb1 ○
 - gklib-0.0.1         ◎
 - glade-3.40.0nb28    △
 - glew-2.3.1          △
@@ -298,7 +299,7 @@ Please note that this list is currently under construction and is not complete.
 - libxcb-1.17.0       △
 - libxkbcommon-1.13.2 △
 - libxkbfile-1.2.0    △
-- libxml2-2.15.4     ◎
+- libxml2-2.15.4nb1     ◎
 - libxmp-4.7.0        
 - libxshmfence-1.3.3  
 - libxslt-1.1.45      
@@ -345,7 +346,7 @@ Please note that this list is currently under construction and is not complete.
 - ncurses-6.6         ◎
 - netpbm-11.02.09nb8  △
 - nettle-4.0          
-- nghttp2-1.71.0     
+- nghttp2-1.71.0nb1 ◎
 - ninja-build-1.13.2  
 - noto-cjk-fonts-20240508 ◎
 - npth-1.8            
