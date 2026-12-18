@@ -108,7 +108,7 @@ Please note that this list is currently under construction and is not complete.
 - fmtlib-12.2.1      ◎
 - fontconfig-2.18.3   ◎
 - freecol-0.11.6      ◎
-- freeglut-3.6.0nb1  ○
+- freeglut-3.6.0nb1  △
 - freetype2-2.15.0    ◎
 - fribidi-1.0.18      ◎
 - frozen-bubble-2.2.1beta1nb30    △
