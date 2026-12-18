@@ -47,7 +47,6 @@ Please note that this list is currently under construction and is not complete.
 - automake-1.19       ◎
 - avahi-0.8nb11　○
 - bash-5.3.20         △
-- basilisk-2026.11.01         △
 - binutils-2.47　◎
 - bison-3.8.2nb1      ◎
 - bitcoin-31.1nb7     ○
