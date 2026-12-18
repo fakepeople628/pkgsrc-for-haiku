@@ -147,7 +147,7 @@ Please note that this list is currently under construction and is not complete.
 - gnunet-0.21.1nb19   ○
 - gnunet-gtk-0.21.0nb26 ※Although the installation was successful, it does not work standalone due to compatibility between Haiku's HaiWay and pkgsrc version of Wayland. Can be activated via Broadway.
 - gnupg2-2.5.24nb1    △
-- gnutls-3.8.13nb1    △
+- gnutls-3.8.14    △
 - gobject-introspection-1.86.0nb6 △
 - googletest-1.18.0   ◎
 - gperf-3.3           ◎
@@ -302,7 +302,7 @@ Please note that this list is currently under construction and is not complete.
 - libvpx-1.17.0       
 - libwebp-1.6.0nb3   
 - libxcb-1.17.0       △
-- libxkbcommon-1.13.2 △
+- libxkbcommon-1.13.3 △
 - libxkbfile-1.2.0    △
 - libxml2-2.15.4nb1     ◎
 - libxmp-4.7.0        
