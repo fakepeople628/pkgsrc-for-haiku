@@ -245,7 +245,7 @@ Please note that this list is currently under construction and is not complete.
 - libevent-2.1.13     △
 - libexecinfo-1.1nb1  
 - libextractor-1.19nb4 △
-- libfetch-2.40nb6    
+- libfetch-2.40nb6    ◎
 - libffcall-2.5      
 - libffi-3.8.0        
 - libgcrypt-1.12.4    
@@ -446,6 +446,7 @@ Please note that this list is currently under construction and is not complete.
 - pioneer-20220203    △
 - pixman-0.46.4       □
 - pkg_install-20260227 ◎
+- pkgchkxx-0.3.5  △
 - pkgconf-3.0.10      ◎
 - png-1.6.59         ◎
 - poppler-26.06.0nb5  △
