@@ -632,7 +632,7 @@ Please note that this list is currently under construction and is not complete.
 - speech-dispatcher-0.12.1nb6    ○
 - speex-1.2.1         ◎
 - speexdsp-1.2.1         ◎
-- sqlite3-3.54.1     ◎
+- sqlite3-3.55.0     ◎
 - squeak-vm-4.10.2.2614nb41
 - sratom-0.6.22nb2    □
 - suil-0.10.26nb5     □
