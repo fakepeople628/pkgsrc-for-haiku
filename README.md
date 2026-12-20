@@ -38,7 +38,7 @@ Please note that this list is currently under construction and is not complete.
 - ardour-8.10.0nb19   ※The installation was successful, but it does not work properly, so I am creating an additional patch.
 - argp-1.5.0nb1     □
 - asc-2.6.1.0nb44     △
-- asciidoc-10.2.1nb6  ◎
+- asciidoc-10.2.1nb7  ◎
 - assimp-6.0.5        ◎
 - at-spi2-core-2.62.1 ◎
 - atkmm-2.28.5nb3     □
@@ -308,7 +308,7 @@ Please note that this list is currently under construction and is not complete.
 - libxml2-2.15.4nb1     ◎
 - libxmp-4.7.0        
 - libxshmfence-1.3.3  
-- libxslt-1.1.45      
+- libxslt-1.1.45nb1      
 - libyaml-0.2.5       
 - libzip-1.12.1nb1    △
 - lilv-0.28.0nb2      □
@@ -735,7 +735,7 @@ Please note that this list is currently under construction and is not complete.
 - unzip-6.0nb11 ○
 - urw-fonts-2.0nb1    ◎
 - utf8-cpp-4.2.1      
-- vala-0.56.19nb4     
+- vala-0.56.19nb4     ◎
 - valyriatear-1.1.0nb18 △
 - vamp-plugin-sdk-2.10.0nb5 
 - violetland-0.5nb28  ※The installation was successful, but it does not work properly, so I am creating an additional patch.
