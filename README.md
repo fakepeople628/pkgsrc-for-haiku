@@ -68,7 +68,7 @@ Please note that this list is currently under construction and is not complete.
 - cataclysm-dda-sdl-0.F.2nb17 △
 - cglm-0.9.4          △□
 - check-0.15.2        ◎
-- clang-22.1.8nb2     ◎
+- clang-22.1.8nb3     ◎
 - clojure-1.12.5.1664　◎
 - cmake-4.4.5         △
 - cmark-0.31.2        ◎
