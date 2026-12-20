@@ -156,7 +156,7 @@ Please note that this list is currently under construction and is not complete.
 - gpgmepp-2.1.0       ◎
 - graphite2-1.3.15    ◎
 - graphviz-16.1.0     △
-- grep-3.12nb4        ◎
+- grep-3.12nb5        ◎
 - groff-1.24.1nb4     ◎
 - gsettings-desktop-schemas-50.1nb3 △
 - gsl-2.8             ◎
@@ -329,7 +329,7 @@ Please note that this list is currently under construction and is not complete.
 - mandoc-1.14.6nb3    ◎
 - mbrola-3.3    ◎
 - md4c-0.5.3         ◎
-- megaglest-3.13.0nb58 ○
+- megaglest-3.13.0nb60 ○
 - megaglest-data-3.13.0 ◎
 - meson-1.12.1nb1     ◎
 - metis-5.2.1         ◎
@@ -338,7 +338,7 @@ Please note that this list is currently under construction and is not complete.
 - mktexlsr-2020       
 - mm-common-1.0.8     
 - mng-2.0.3nb1        
-- mozilla-rootcerts-1.1.20260908nb2 ◎
+- mozilla-rootcerts-1.1.20261116 ◎
 - mp4v2-5.0.1nb1      ◎
 - mpdecimal-4.0.1     
 - mpfi-1.5.4          
@@ -479,7 +479,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-cbor2-6.1.5 ◎
 - py314-certifi-2026.10.23 ◎
 - py314-cffi-2.1.1    ◎
-- py314-charset-normalizer-3.5.2 ◎
+- py314-charset-normalizer-3.5.3 ◎
 - py314-click-8.5.1   ◎
 - py314-constantly-23.10.4nb1 ◎
 - py314-cparser-3.12  ◎
@@ -769,8 +769,8 @@ Please note that this list is currently under construction and is not complete.
 - yyjson-0.13.0       ◎
 - zbar-0.23.93nb20     △
 - zeromq-4.3.5nb1     △
-- zig-0.17.1          ○
+- zig-0.17.1nb1          ○
 - zip-3.0nb3          △
-- zix-0.8.2nb3        □
+- zix-0.8.2nb4        □
 - zstd-1.5.7nb1       ◎
 - zziplib-0.13.80     ◎
