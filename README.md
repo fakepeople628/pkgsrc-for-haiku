@@ -50,7 +50,7 @@ Please note that this list is currently under construction and is not complete.
 - bash-5.3.20         △
 - binutils-2.47　◎
 - bison-3.8.2nb1      ◎
-- bitcoin-31.1nb7     ○
+- bitcoin-32.1nb2     ○
 - blas-3.12.1         △
 - bmake-20240909      ◎
 - boehm-gc-8.2.12　◎
@@ -734,7 +734,7 @@ Please note that this list is currently under construction and is not complete.
 - unknown-horizons-2019.1nb5 △
 - unzip-6.0nb11 ○
 - urw-fonts-2.0nb1    ◎
-- utf8-cpp-5.0.1      
+- utf8-cpp-5.0.1      ◎
 - vala-0.56.19nb4     ◎
 - valyriatear-1.1.0nb18 △
 - vamp-plugin-sdk-2.10.0nb5 
