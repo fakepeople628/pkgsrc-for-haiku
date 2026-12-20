@@ -179,7 +179,7 @@ Please note that this list is currently under construction and is not complete.
 - hicolor-icon-theme-0.18 ◎
 - hunspell-1.7.6 ◎
 - hunspell-en_US-20060207 ◎
-- hwdata-0.413        ◎
+- hwdata-0.414        ◎
 - icoutils-0.32.3nb5  ◎
 - icu-79.1            △
 - imake-1.0.11 ◎
@@ -308,7 +308,7 @@ Please note that this list is currently under construction and is not complete.
 - libxml2-2.15.4nb1     ◎
 - libxmp-4.7.0        
 - libxshmfence-1.3.3  
-- libxslt-1.1.45nb1      
+- libxslt-1.1.45nb1      ◎
 - libyaml-0.2.5       
 - libzip-1.12.1nb1    △
 - lilv-0.28.0nb2      □
@@ -612,7 +612,7 @@ Please note that this list is currently under construction and is not complete.
 - qt6-qttranslations-6.11.3nb1 ◎
 - qt6-qtwebchannel-6.11.3nb1
 - qt6-qtwebsockets-6.11.3nb1 ◎
-- raptor2-2.0.16nb18  △
+- raptor2-2.0.16nb20  △
 - raqm-0.11.0nb3      △
 - re2c-4.6            ◎
 - readline-8.3nb1     ◎
@@ -628,7 +628,7 @@ Please note that this list is currently under construction and is not complete.
 - smalltalk-3.2.5nb52  ○
 - smpeg-0.4.5nb1      △
 - sonic-0.0.0.225 ◎
-- sord-0.16.22nb3     □
+- sord-0.16.22nb4     □
 - soundtouch-2.3.1    ◎
 - spdlog-1.17.0       △
 - speech-dispatcher-0.12.1nb6    ○
@@ -734,7 +734,7 @@ Please note that this list is currently under construction and is not complete.
 - unknown-horizons-2019.1nb5 △
 - unzip-6.0nb11 ○
 - urw-fonts-2.0nb1    ◎
-- utf8-cpp-4.2.1      
+- utf8-cpp-5.0.1      
 - vala-0.56.19nb4     ◎
 - valyriatear-1.1.0nb18 △
 - vamp-plugin-sdk-2.10.0nb5 
@@ -756,8 +756,8 @@ Please note that this list is currently under construction and is not complete.
 - xkbcomp-1.5.0       ◎
 - xkeyboard-config-2.49 △
 - xmlcatmgr-2.2nb1    △
-- xmlstarlet-1.6.1nb14 △
-- xmlto-0.0.29nb3    △
+- xmlstarlet-1.6.1nb15 △
+- xmlto-0.0.29nb4    △
 - xorg-cf-files-1.0.9nb1 ◎
 - xorg-util-macros-1.20.2 ◎
 - xorgproto-2026.1    △
