@@ -735,7 +735,7 @@ Please note that this list is currently under construction and is not complete.
 - unzip-6.0nb11 ○
 - urw-fonts-2.0nb1    ◎
 - utf8-cpp-4.2.1      
-- vala-0.56.19nb3     
+- vala-0.56.19nb4     
 - valyriatear-1.1.0nb18 △
 - vamp-plugin-sdk-2.10.0nb5 
 - violetland-0.5nb28  ※The installation was successful, but it does not work properly, so I am creating an additional patch.
@@ -743,10 +743,10 @@ Please note that this list is currently under construction and is not complete.
 - vulkan-headers-1.4.363.0 
 - wavpack-5.9.0      △
 - web2c-2026nb3       ◎
-- wxGTK30-3.0.5.1nb27 ○
+- wxGTK30-3.0.5.1nb29 ○
 - x264-20250608      ◎
 - x265-4.2nb1         ◎
-- xcb-proto-1.17.0nb6 
+- xcb-proto-1.17.0nb7 
 - xcb-util-0.4.1      
 - xcb-util-cursor-0.1.6 
 - xcb-util-image-0.4.1 
