@@ -92,7 +92,7 @@ Please note that this list is currently under construction and is not complete.
 - enet-1.3.18        ◎
 - espeak-ng-1.52.0nb6 △
 - exiv2-0.28.9        △
-- expat-2.10.0       ◎
+- expat-2.11.0       ◎
 - fastfetch-2.67.1nb5 △
 - ffmpeg4-4.4.8nb5    △
 - ffmpeg7-7.1.5nb5    △
@@ -278,7 +278,7 @@ Please note that this list is currently under construction and is not complete.
 - libopusenc-0.3      
 - libpaper-2.2.8
 - libpsl-0.23.3     ◎
-- libproxy-0.5.12nb6  △
+- libproxy-0.5.12nb8  △
 - libsamplerate-0.2.2nb6
 - libsecret-0.20.5nb6 ○
 - libsigc++-2.10.8nb1 △
