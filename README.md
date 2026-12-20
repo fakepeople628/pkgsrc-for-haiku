@@ -24,7 +24,7 @@ Please note that this list is currently under construction and is not complete.
 - SDL2-2.32.10nb6     △
 - SDL2_gfx-1.0.4nb16  ◎
 - SDL2_image-2.6.3nb11 ◎
-- SDL2_mixer-2.8.2nb4 △
+- SDL2_mixer-2.8.2nb6 △
 - SDL2_ttf-2.24.0nb4  ◎
 - SDL_gfx-2.0.26nb1 ◎
 - SDL_image-1.2.12nb16 ◎
@@ -35,7 +35,7 @@ Please note that this list is currently under construction and is not complete.
 - SDL_ttf-2.0.11nb7   ◎
 - alsa-lib-1.2.16.1  △
 - amnesia-tdd-0.3.3nb6 △
-- ardour-8.10.0nb19   ※The installation was successful, but it does not work properly, so I am creating an additional patch.
+- ardour-8.10.0nb21   ※The installation was successful, but it does not work properly, so I am creating an additional patch.
 - argp-1.5.0nb1     □
 - asc-2.6.1.0nb44     △
 - asciidoc-10.2.1nb7  ◎
@@ -90,7 +90,7 @@ Please note that this list is currently under construction and is not complete.
 - enca-1.22           ◎
 - enchant2-2.8.21nb3 ◎
 - enet-1.3.18        ◎
-- espeak-ng-1.52.0nb6 △
+- espeak-ng-1.52.0nb7 △
 - exiv2-0.28.9        △
 - expat-2.11.0       ◎
 - fastfetch-2.67.1nb5 △
@@ -105,7 +105,7 @@ Please note that this list is currently under construction and is not complete.
 - flac-1.5.0nb1       ◎
 - flex-2.6.4          ◎
 - flite-2.2nb2  ○
-- fluidsynth-2.6.2    △
+- fluidsynth-2.6.4nb1    △
 - fmtlib-12.2.1      ◎
 - fontconfig-2.18.3   ◎
 - freecol-0.11.6      ◎
@@ -114,7 +114,7 @@ Please note that this list is currently under construction and is not complete.
 - fribidi-1.0.18      ◎
 - frozen-bubble-2.2.1beta1nb30    △
 - ftgl-2.1.3rc5nb2    ◎
-- game-music-emu-0.6.5 ◎
+- game-music-emu-0.6.6 ◎
 - gcc14-14.3.0nb3     ○
 - gcc15-15.3.0nb2     ○
 - gcc16-16.2.0nb1     ○
@@ -268,7 +268,7 @@ Please note that this list is currently under construction and is not complete.
 - libltc-1.3.1        
 - libltdl-2.4.7       
 - libmicrohttpd-1.0.3 △
-- libmikmod-3.3.16    
+- libmikmod-3.3.17nb1    
 - libmpeg2-0.5.1     
 - libmysofa-1.3.5     △
 - libnbcompat-20251029
@@ -283,7 +283,7 @@ Please note that this list is currently under construction and is not complete.
 - libsecret-0.20.5nb6 ○
 - libsigc++-2.10.8nb1 △
 - libsigsegv-2.14 ◎
-- libsmf-1.3nb10      
+- libsmf-1.3nb11      
 - libsndfile-1.2.2nb3 
 - libsodium-1.0.22
 - libsoup-2.74.3nb16
@@ -310,7 +310,7 @@ Please note that this list is currently under construction and is not complete.
 - libxshmfence-1.3.3  
 - libxslt-1.1.45nb1      ◎
 - libyaml-0.2.5       
-- libzip-1.12.1nb1    △
+- libzip-1.12.1nb2    △
 - lilv-0.28.0nb2      □
 - litehtml-0.9nb2     △
 - lld-22.1.8nb1       
@@ -320,8 +320,8 @@ Please note that this list is currently under construction and is not complete.
 - lua52-5.2.4nb1      ◎
 - lua54-5.4.9         ◎
 - luatex-1.24.0nb3    △
-- lv2-1.18.10nb19     △
-- lz4-1.11.0          ◎
+- lv2-1.18.10nb20     △
+- lz4-1.11.1          ◎
 - lzip-1.26          ◎
 - lzo-2.10            ◎
 - mDNSResponder-2559.1.1nb1 ◎
@@ -343,7 +343,7 @@ Please note that this list is currently under construction and is not complete.
 - mpdecimal-4.0.1     
 - mpfi-1.5.4          
 - mpfr-4.2.1          
-- mpg123-1.33.7      
+- mpg123-1.34.0      
 - naev-0.12.6nb13    △
 - nas-1.9.4nb1 △
 - nasm-3.02          
@@ -359,7 +359,7 @@ Please note that this list is currently under construction and is not complete.
 - nspr-4.39           △
 - nss-3.132           △
 - omega-0.90.4nb5 ○
-- openal-soft-1.25.2nb4 ◎
+- openal-soft-1.25.2nb5 ◎
 - openblas-0.3.31nb1  △
 - openexr-3.5.5 ◎
 - openh264-2.7.0      △
@@ -437,7 +437,7 @@ Please note that this list is currently under construction and is not complete.
 - pango-1.58.2nb3     △
 - pangomm-2.46.5nb3   □
 - pax-20210219
-- pcaudiolib-1.3nb6 ◎
+- pcaudiolib-1.3nb7 ◎
 - pcre-8.45           ◎
 - pcre2-10.49         ◎
 - perl-5.44.0nb2      △
@@ -453,7 +453,7 @@ Please note that this list is currently under construction and is not complete.
 - poppler-26.06.0nb5  △
 - poppler-cpp-26.06.0nb4 
 - ptexenc-1.5.2
-- pulseaudio-17.0nb9  ○□
+- pulseaudio-17.0nb10  ○□
 - py314-OpenSSL-26.4.0 ◎
 - py314-Pillow-13.0.0 ◎
 - py314-Socks-1.7.1nb2 ◎
@@ -471,7 +471,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-automat-25.4.16 ◎
 - py314-babel-2.18.0  ◎
 - py314-bcrypt-5.0.0 ◎
-- py314-brotli-1.2.1  ◎
+- py314-brotli-1.2.1nb1  ◎
 - py314-brotlicffi-1.2.1.0nb1 ◎
 - py314-build-1.6.1   ◎
 - py314-calver-2025.10.20 ◎
@@ -592,7 +592,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-yarl-1.25.1   ◎
 - py314-zipstream-ng-1.9.3　◎
 - py314-zope.interface-8.7　◎
-- py314-zstandard-0.25.0　◎
+- py314-zstandard-0.26.0　◎
 - python27-2.7.18nb22　△
 - python314-3.14.10   ○
 - qrencode-4.1.1      ◎
@@ -606,7 +606,7 @@ Please note that this list is currently under construction and is not complete.
 - qt6-qtquicktimeline-6.11.3nb1 ◎
 - qt6-qtsensors-6.11.3nb1 ◎
 - qt6-qtshadertools-6.11.3nb1 ◎
-- qt6-qtspeech-6.11.3nb1 ○
+- qt6-qtspeech-6.11.3nb3 ○
 - qt6-qtsvg-6.11.3nb1 △
 - qt6-qttools-6.11.3nb1 △
 - qt6-qttranslations-6.11.3nb1 ◎
@@ -631,13 +631,13 @@ Please note that this list is currently under construction and is not complete.
 - sord-0.16.22nb4     □
 - soundtouch-2.3.1    ◎
 - spdlog-1.17.0       △
-- speech-dispatcher-0.12.1nb6    ○
+- speech-dispatcher-0.12.1nb7    ○
 - speex-1.2.1         ◎
 - speexdsp-1.2.1         ◎
 - sqlite3-3.55.0     ◎
 - squeak-vm-4.10.2.2614nb41
 - sratom-0.6.22nb2    □
-- suil-0.10.26nb5     □
+- suil-0.10.26nb7     □
 - suitesparse-7.14.1  △
 - swig-1.3.38nb4      ◎
 - swig3-3.0.12nb5    ◎
@@ -764,7 +764,7 @@ Please note that this list is currently under construction and is not complete.
 - xtrans-1.6.0        ◎
 - xvidcore-1.3.7nb1   △
 - xxhash-0.8.4        ◎
-- xz-5.8.4            ◎
+- xz-5.8.5            ◎
 - yasm-1.3.0          ◎
 - yyjson-0.13.0       ◎
 - zbar-0.23.93nb20     △
@@ -772,5 +772,5 @@ Please note that this list is currently under construction and is not complete.
 - zig-0.17.1nb1          ○
 - zip-3.0nb3          △
 - zix-0.8.2nb4        □
-- zstd-1.5.7nb1       ◎
+- zstd-1.6.0       ◎
 - zziplib-0.13.80     ◎
