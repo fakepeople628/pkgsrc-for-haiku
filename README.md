@@ -253,7 +253,7 @@ Please note that this list is currently under construction and is not complete.
 - libgpg-error-1.61   △
 - libgsf-1.14.60      
 - libheif-1.23.7      △
-- libhidapi-0.15.0
+- libhidapi-0.16.0
 - libhighway-1.4.0　◎
 - libiconv-1.19       
 - libidn-1.44         
@@ -598,6 +598,7 @@ Please note that this list is currently under construction and is not complete.
 - qrencode-4.1.1      ◎
 - qt6-qtbase-6.11.3   △
 - qt6-qtcharts-6.11.3nb1
+- qt6-qtconnectivity-6.11.3nb3
 - qt6-qtdeclarative-6.11.3nb1 △
 - qt6-qtimageformats-6.11.3nb1 △
 - qt6-qtlanguageserver-6.11.3nb1 ◎
@@ -624,7 +625,7 @@ Please note that this list is currently under construction and is not complete.
 - scala-2.13.10　※Although it is configured to be unbuildable by default, it can be built using the same approach as that used for Kotlin builds.
 - scdoc-1.11.5　◎
 - serd-0.32.10        □
-- shared-mime-info-2.4nb10 ◎
+- shared-mime-info-2.4nb12 ◎
 - smalltalk-3.2.5nb52  ○
 - smpeg-0.4.5nb1      △
 - sonic-0.0.0.225 ◎
@@ -644,7 +645,7 @@ Please note that this list is currently under construction and is not complete.
 - taglib-2.3.2        ◎
 - taisei-1.4.2nb10    ○
 - tcl-8.6.18 ◎
-- tdb-1.4.15 △
+- tdb-1.4.16 △
 - tex-amsfonts-3.04nb1 ◎
 - tex-amsmath-2.17z   ◎
 - tex-atveryend-1.12  ◎
