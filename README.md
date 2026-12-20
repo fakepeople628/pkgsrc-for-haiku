@@ -101,6 +101,7 @@ Please note that this list is currently under construction and is not complete.
 - fifechan-0.1.5nb16 ◎
 - fifengine-0.4.2nb38 △
 - file-5.42           ◎
+- findutils-4.9.0 ◎
 - flac-1.5.0nb1       ◎
 - flex-2.6.4          ◎
 - flite-2.2nb2  ○
@@ -116,7 +117,7 @@ Please note that this list is currently under construction and is not complete.
 - game-music-emu-0.6.5 ◎
 - gcc14-14.3.0nb3     ○
 - gcc15-15.3.0nb2     ○
-- gcc16-16.2.0        ○
+- gcc16-16.2.0nb1     ○
 - gcem-1.18.0         ◎
 - gd-2.3.3nb20        ◎
 - gdbm-1.26           ◎
@@ -313,7 +314,7 @@ Please note that this list is currently under construction and is not complete.
 - lilv-0.28.0nb2      □
 - litehtml-0.9nb2     △
 - lld-22.1.8nb1       
-- llvm-22.1.8         ◎
+- llvm-22.1.8nb1         ◎
 - lmdb-1.0.3          
 - lua51-5.1.5nb3      ◎
 - lua52-5.2.4nb1      ◎
