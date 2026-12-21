@@ -264,15 +264,15 @@ Please note that this list is currently under construction and is not complete.
 - libksba-1.9.1      
 - liblo-0.31nb1       △
 - liblqr-0.4.3nb5     
-- liblrdf-0.6.1nb26   
+- liblrdf-0.6.1nb26   △
 - libltc-1.3.1        
 - libltdl-2.4.7       
 - libmicrohttpd-1.0.3nb1 △
-- libmikmod-3.3.17nb1    
+- libmikmod-3.3.17nb1    ◎
 - libmpeg2-0.5.1     
 - libmysofa-1.3.5     △
 - libnbcompat-20251029
-- libnotify-0.8.4nb11    □
+- libnotify-0.8.4nb11    ○□
 - libogg-1.3.6       
 - libopus-1.6.1nb1    
 - libopusenc-0.3      
