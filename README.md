@@ -20,8 +20,8 @@ Please note that this list is currently under construction and is not complete.
 - LuaJIT2-2.1.1713773202nb1 ◎
 - MesaLib-21.3.9nb5   △
 - OpenJPH-0.33.0 ◎
-- SDL-1.2.15nb51     △
-- SDL2-2.32.10nb6     △
+- SDL-1.2.15nb52     △
+- SDL2-2.32.10nb8     △
 - SDL2_gfx-1.0.4nb16  ◎
 - SDL2_image-2.6.3nb11 ◎
 - SDL2_mixer-2.8.2nb6 △
@@ -30,7 +30,7 @@ Please note that this list is currently under construction and is not complete.
 - SDL_image-1.2.12nb16 ◎
 - SDL_mixer-1.2.12nb9 △
 - SDL_net-1.2.8nb2 ◎
-- SDL_Pango-0.1.2nb41 ◎
+- SDL_Pango-0.1.2nb42 ◎
 - SDL_sound-1.0.3nb9  ◎
 - SDL_ttf-2.0.11nb7   ◎
 - alsa-lib-1.2.16.1  △
@@ -40,12 +40,12 @@ Please note that this list is currently under construction and is not complete.
 - asc-2.6.1.0nb44     △
 - asciidoc-10.2.1nb7  ◎
 - assimp-6.0.5        ◎
-- at-spi2-core-2.62.1 ◎
-- atkmm-2.28.5nb3     □
+- at-spi2-core-2.62.1nb2 ◎
+- atkmm-2.28.5nb4     □
 - aubio-0.4.9nb21     ◎
 - autoconf213-2.13nb11  ◎
 - autoconf-2.73       ◎
-- automake-1.19       ◎
+- automake-1.20       ◎
 - avahi-0.8nb11　○
 - bash-5.3.20         △
 - binutils-2.47　◎
@@ -56,7 +56,7 @@ Please note that this list is currently under construction and is not complete.
 - boehm-gc-8.2.12　◎
 - boost-headers-1.92.0 ◎
 - boost-jam-1.92.0    ◎
-- boost-libs-1.92.0   ○
+- boost-libs-1.92.0nb1   ○
 - bootstrap-extra-files-20250308 ◎
 - bootstrap-mk-files-20250601 ◎
 - brotli-1.2.1        ◎
@@ -70,7 +70,7 @@ Please note that this list is currently under construction and is not complete.
 - check-0.15.2        ◎
 - clang-22.1.8nb3     ◎
 - clojure-1.12.5.1664　◎
-- cmake-4.4.5         △
+- cmake-4.5.1         △
 - cmark-0.31.2        ◎
 - coreutils-9.12nb2   △
 - curl-8.24.0         ◎
@@ -86,7 +86,7 @@ Please note that this list is currently under construction and is not complete.
 - dos2unix-7.5.7      ◎
 - dotconf-1.4.1   ◎
 - double-conversion-3.4.0 ◎
-- doxygen-1.18.0nb3   ◎
+- doxygen-1.18.0nb5   ◎
 - enca-1.22           ◎
 - enchant2-2.8.21nb3 ◎
 - enet-1.3.18        ◎
@@ -98,8 +98,8 @@ Please note that this list is currently under construction and is not complete.
 - ffmpeg7-7.1.5nb5    △
 - ffmpeg8-8.1.3nb2    △
 - fftw-3.3.11        ◎
-- fifechan-0.1.5nb16 ◎
-- fifengine-0.4.2nb38 △
+- fifechan-0.1.5nb18 ◎
+- fifengine-0.4.2nb40 △
 - file-5.42           ◎
 - findutils-4.9.0 ◎
 - flac-1.5.0nb1       ◎
@@ -122,7 +122,7 @@ Please note that this list is currently under construction and is not complete.
 - gd-2.3.3nb20        ◎
 - gdbm-1.26           ◎
 - gdbm_compat-1.26   ◎
-- gdbus-codegen-2.90.1 ◎
+- gdbus-codegen-2.90.2 ◎
 - gdk-pixbuf2-2.44.8nb3 □
 - getopt-1.1.6nb1     ◎
 - gettext-lib-1.0     ◎
@@ -134,13 +134,13 @@ Please note that this list is currently under construction and is not complete.
 - giflib-6.1.3        ◎
 - git-base-2.56.1nb1 ○
 - gklib-0.0.1         ◎
-- glade-3.40.0nb28    △
+- glade-3.40.0nb30    △
 - glew-2.3.1          △
-- glib2-2.90.1        ○
-- glib2-introspection-2.90.1nb2 △
-- glib2-tools-2.90.1  ◎
+- glib2-2.90.2nb1        ○
+- glib2-introspection-2.90.2nb1 △
+- glib2-tools-2.90.2  ◎
 - glib-networking-2.90.1 ○
-- glibmm-2.66.10nb2   △
+- glibmm-2.66.10nb3   △
 - glpk-5.0            ◎
 - glu-9.0.3           △
 - gmp-6.3.0           ◎
@@ -149,7 +149,7 @@ Please note that this list is currently under construction and is not complete.
 - gnunet-gtk-0.21.0nb26 ※Although the installation was successful, it does not work standalone due to compatibility between Haiku's HaiWay and pkgsrc version of Wayland. Can be activated via Broadway.
 - gnupg2-2.5.24nb1    △
 - gnutls-3.8.14    △
-- gobject-introspection-1.86.0nb6 △
+- gobject-introspection-1.86.0nb7 △
 - googletest-1.18.0   ◎
 - gperf-3.3           ◎
 - gpgme-2.2.0         ◎
@@ -245,13 +245,13 @@ Please note that this list is currently under construction and is not complete.
 - libepoxy-1.5.10nb2  △
 - libevent-2.1.13     △
 - libexecinfo-1.1nb1  
-- libextractor-1.19nb4 △
+- libextractor-1.19nb6 △
 - libfetch-2.40nb6    ◎
 - libffcall-2.5      
-- libffi-3.8.0        
+- libffi-3.8.3        
 - libgcrypt-1.12.4    
 - libgpg-error-1.61   △
-- libgsf-1.14.60      
+- libgsf-1.14.61nb1      
 - libheif-1.23.7      △
 - libhidapi-0.16.0
 - libhighway-1.4.0　◎
@@ -356,8 +356,8 @@ Please note that this list is currently under construction and is not complete.
 - ninja-build-1.13.2  
 - noto-cjk-fonts-20240508 ◎
 - npth-1.8            
-- nspr-4.39           △
-- nss-3.132           △
+- nspr-4.41nb1           △
+- nss-3.133           △
 - omega-0.90.4nb5 ○
 - openal-soft-1.25.2nb5 ◎
 - openblas-0.3.31nb1  △
@@ -369,7 +369,7 @@ Please note that this list is currently under construction and is not complete.
 - orc-0.4.44          △□
 - p11-kit-0.26.5
 - p5-Algorithm-Diff-1.2010nb4 ◎
-- p5-Alien-SDL-1.446nb34 ◎
+- p5-Alien-SDL-1.446nb35 ◎
 - p5-Archive-Extract-0.88nb3 ◎
 - p5-Archive-Zip-1.68nb6 ◎
 - p5-CPAN-Meta-Requirements-2.145nb1 
@@ -377,7 +377,7 @@ Please note that this list is currently under construction and is not complete.
 - p5-Capture-Tiny-0.50nb2
 - p5-Class-Data-Inheritable-0.10nb3 ◎
 - p5-Class-Inspector-1.36nb7 
-- p5-Clone-0.51
+- p5-Clone-0.53
 - p5-Compress-Bzip2-2.28nb6 ◎
 - p5-Data-Dumper-Names-0.03nb17 ◎
 - p5-Devel-CheckLib-1.16nb6
@@ -412,7 +412,7 @@ Please note that this list is currently under construction and is not complete.
 - p5-PadWalker-2.5nb6 ◎
 - p5-Pod-Coverage-0.23nb14 ◎
 - p5-Pod-Parser-1.67nb3 ◎
-- p5-SDL-2.548nb27     △
+- p5-SDL-2.548nb28     △
 - p5-Sub-Identify-0.14nb10 ◎
 - p5-Sub-Uplevel-0.2800nb10 ◎
 - p5-SUPER-1.20190531nb7 ◎
@@ -434,12 +434,12 @@ Please note that this list is currently under construction and is not complete.
 - p5-gettext-1.07nb11
 - p5-inc-latest-0.500nb11 ◎
 - p5-libwww-6.83nb1   
-- pango-1.58.2nb3     △
-- pangomm-2.46.5nb3   □
+- pango-1.58.3nb1     △
+- pangomm-2.46.5nb4   □
 - pax-20210219
 - pcaudiolib-1.3nb7 ◎
 - pcre-8.45           ◎
-- pcre2-10.49         ◎
+- pcre2-10.50         ◎
 - perl-5.44.0nb2      △
 - pforth-27           ◎
 - physfs-3.2.0        
@@ -448,7 +448,7 @@ Please note that this list is currently under construction and is not complete.
 - pixman-0.46.4       □
 - pkg_install-20260227 ◎
 - pkgchkxx-0.3.5  △
-- pkgconf-3.0.10      ◎
+- pkgconf-3.0.11      ◎
 - png-1.6.59         ◎
 - poppler-26.06.0nb5  △
 - poppler-cpp-26.06.0nb4 
@@ -469,14 +469,14 @@ Please note that this list is currently under construction and is not complete.
 - py314-attrs-26.1.0  ◎
 - py314-autobahn-26.7.1 ◎
 - py314-automat-25.4.16 ◎
-- py314-babel-2.18.0  ◎
+- py314-babel-2.19.0  ◎
 - py314-bcrypt-5.0.0 ◎
 - py314-brotli-1.2.1nb1  ◎
 - py314-brotlicffi-1.2.1.0nb1 ◎
 - py314-build-1.6.1   ◎
 - py314-calver-2025.10.20 ◎
 - py314-cares-5.2.1nb1 ◎
-- py314-cbor2-6.1.5 ◎
+- py314-cbor2-6.3.0 ◎
 - py314-certifi-2026.10.23 ◎
 - py314-cffi-2.1.1    ◎
 - py314-charset-normalizer-3.5.3 ◎
@@ -485,7 +485,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-cparser-3.12  ◎
 - py314-cryptography-3.3.2nb8 ◎
 - py314-cryptography-50.0.2  △
-- py314-cython-3.3.1  ◎
+- py314-cython-3.3.2  ◎
 - py314-dbus-1.5.0  △
 - py314-dns-2.9.2  ◎
 - py314-docutils-0.23 ◎
@@ -525,7 +525,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-msgpack-1.2.4 ◎
 - py314-multidict-7.2.1 ◎
 - py314-nacl-1.6.2nb1 ◎
-- py314-packaging-26.3 ◎
+- py314-packaging-26.4 ◎
 - py314-pathspec-1.1.1 ◎
 - py314-pefile-2024.8.26nb1 ◎
 - py314-pkgconfig-1.6.0 ◎
@@ -533,7 +533,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-poetry-core-2.5.0
 - py314-priority-2.0.0nb1 ◎
 - py314-propcache-0.5.4 
-- py314-protobuf-7.36.2 
+- py314-protobuf-7.37.0 
 - py314-pybind11-3.1.0 
 - py314-pygments-2.21.0 
 - py314-pyparsing-3.3.3 
@@ -550,12 +550,12 @@ Please note that this list is currently under construction and is not complete.
 - py314-requests-2.34.2 
 - py314-roman_numerals-4.1.0 
 - py314-rsa-4.9.1nb1  
-- py314-scikit-build-core-1.1.2 
+- py314-scikit-build-core-1.2.0 
 - py314-semantic_version-2.10.0nb1
 - py314-serial-3.5nb2 ◎
 - py314-service_identity-26.1.0 ◎
 - py314-setuptools-84.2.1 
-- py314-setuptools-rust-1.13.0 
+- py314-setuptools-rust-1.14.0 
 - py314-setuptools_scm-10.3.4
 - py314-sip6-6.15.3 ◎
 - py314-sip-qt6-13.11.1 ◎
@@ -576,15 +576,15 @@ Please note that this list is currently under construction and is not complete.
 - py314-tqdm-4.70.1 ◎
 - py314-trove-classifiers-2026.9.21.13
 - py314-twisted-26.10.0 ◎
-- py314-txaio-26.6.1 ◎
+- py314-txaio-26.11.1 ◎
 - py314-txtorcon-26.6.0 ◎
 - py314-typing-extensions-4.16.0 ◎
 - py314-typogrify-2.1.0
 - py314-ujson-6.1.0 ◎
 - py314-urllib3-2.8.0
-- py314-uv-build-0.13.6　△
+- py314-uv-build-0.13.17　△
 - py314-vcs-versioning-2.6.0
-- py314-versioneer-0.29nb1 ◎
+- py314-versioneer-0.30 ◎
 - py314-websockets-17.4 ◎
 - py314-xcbgen-1.17.0 ◎
 - py314-xdg-0.28nb1　◎
