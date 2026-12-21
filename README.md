@@ -253,7 +253,7 @@ Please note that this list is currently under construction and is not complete.
 - libgpg-error-1.62   △
 - libgsf-1.14.61nb1      
 - libheif-1.23.7      △
-- libhidapi-0.16.0
+- libhidapi-0.16.0 ◎
 - libhighway-1.4.0　◎
 - libiconv-1.19       
 - libidn-1.44         
@@ -283,7 +283,7 @@ Please note that this list is currently under construction and is not complete.
 - libsecret-0.20.5nb7 ○
 - libsigc++-2.10.8nb1 △
 - libsigsegv-2.14 ◎
-- libsmf-1.3nb11      
+- libsmf-1.3nb11      ◎
 - libsndfile-1.2.2nb3 
 - libsodium-1.0.22
 - libsoup-2.74.3nb16
@@ -343,7 +343,7 @@ Please note that this list is currently under construction and is not complete.
 - mpdecimal-4.0.1     
 - mpfi-1.5.4          
 - mpfr-4.2.1          
-- mpg123-1.34.0      
+- mpg123-1.34.0      △
 - naev-0.12.6nb15    △
 - nas-1.9.4nb1 △
 - nasm-3.02          
@@ -632,7 +632,7 @@ Please note that this list is currently under construction and is not complete.
 - scala-2.13.10　※Although it is configured to be unbuildable by default, it can be built using the same approach as that used for Kotlin builds.
 - scdoc-1.11.5　◎
 - serd-0.32.10        □
-- shared-mime-info-2.4nb12 ◎
+- shared-mime-info-2.4nb12 □
 - smalltalk-3.2.5nb54  ○
 - smpeg-0.4.5nb1      △
 - sonic-0.0.0.225 ◎
