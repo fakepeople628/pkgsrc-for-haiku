@@ -77,8 +77,8 @@ Please note that this list is currently under construction and is not complete.
 - cwrappers-20220403  △
 - dav1d-1.5.4         ◎
 - db4-4.8.30nb1       ◎
-- dbus-1.16.2nb5      ◎
-- dbus-python-common-1.5.0  ◎
+- dbus-1.16.6nb1      ◎
+- dbus-python-common-1.5.0nb1  ◎
 - devIL-1.7.8nb21  △
 - digest-20220214     ◎
 - docbook-xml-4.5    ◎
@@ -88,12 +88,12 @@ Please note that this list is currently under construction and is not complete.
 - double-conversion-3.4.0 ◎
 - doxygen-1.18.0nb5   ◎
 - enca-1.22           ◎
-- enchant2-2.8.21nb3 ◎
+- enchant2-2.8.22nb1 ◎
 - enet-1.3.18        ◎
 - espeak-ng-1.52.0nb7 △
 - exiv2-0.28.9        △
 - expat-2.11.0       ◎
-- fastfetch-2.67.1nb5 △
+- fastfetch-2.72.0nb2 △
 - ffmpeg4-4.4.9nb1    △
 - ffmpeg7-7.1.6nb1    △
 - ffmpeg8-8.1.4nb1    △
@@ -128,8 +128,8 @@ Please note that this list is currently under construction and is not complete.
 - gettext-lib-1.0     ◎
 - gettext-tools-1.0　◎
 - gforth-0.7.3nb10　×　※Attempting a build carries the risk of corrupting BFS data. For details, please see https://discuss.haiku-os.org/t/pkgsrc-ports-for-haiku/20443/51.
-- ghostscript-9.05nb51 ◎
-- ghostscript-agpl-10.08.0nb2 △
+- ghostscript-9.05nb53 ◎
+- ghostscript-agpl-10.08.1nb1 △
 - ghostscript-fonts-8.11nb3 ◎
 - giflib-6.1.3        ◎
 - git-base-2.56.1nb1 ○
@@ -147,18 +147,18 @@ Please note that this list is currently under construction and is not complete.
 - gnucobol-3.2nb9     △
 - gnunet-0.21.1nb21   ○
 - gnunet-gtk-0.21.0nb28 ※Although the installation was successful, it does not work standalone due to compatibility between Haiku's HaiWay and pkgsrc version of Wayland. Can be activated via Broadway.
-- gnupg2-2.5.24nb1    △
+- gnupg2-2.5.25    △
 - gnutls-3.8.14    △
 - gobject-introspection-1.86.0nb7 △
 - googletest-1.18.0   ◎
 - gperf-3.3           ◎
-- gpgme-2.2.0         ◎
+- gpgme-2.3.1         ◎
 - gpgmepp-2.1.0       ◎
 - graphite2-1.3.15    ◎
 - graphviz-16.1.0nb2     △
 - grep-3.12nb5        ◎
 - groff-1.24.1nb4     ◎
-- gsettings-desktop-schemas-50.1nb3 △
+- gsettings-desktop-schemas-50.1nb4 △
 - gsl-2.9             ◎
 - gst-plugins1-bad-1.28.9nb1　□△
 - gst-plugins1-base-1.28.9nb1 △
@@ -249,8 +249,8 @@ Please note that this list is currently under construction and is not complete.
 - libfetch-2.40nb6    ◎
 - libffcall-2.5      
 - libffi-3.8.3        
-- libgcrypt-1.12.4    
-- libgpg-error-1.61   △
+- libgcrypt-1.12.5    
+- libgpg-error-1.62   △
 - libgsf-1.14.61nb1      
 - libheif-1.23.7      △
 - libhidapi-0.16.0
@@ -261,10 +261,10 @@ Please note that this list is currently under construction and is not complete.
 - libimagequant-2.18.0 
 - libjpeg-turbo-3.2.2
 - libjxl-0.13.0 ◎
-- libksba-1.8.1      
+- libksba-1.9.1      
 - liblo-0.31nb1       △
 - liblqr-0.4.3nb5     
-- liblrdf-0.6.1nb25   
+- liblrdf-0.6.1nb26   
 - libltc-1.3.1        
 - libltdl-2.4.7       
 - libmicrohttpd-1.0.3 △
@@ -272,7 +272,7 @@ Please note that this list is currently under construction and is not complete.
 - libmpeg2-0.5.1     
 - libmysofa-1.3.5     △
 - libnbcompat-20251029
-- libnotify-0.8.4nb9    □
+- libnotify-0.8.4nb11    □
 - libogg-1.3.6       
 - libopus-1.6.1nb1    
 - libopusenc-0.3      
@@ -280,7 +280,7 @@ Please note that this list is currently under construction and is not complete.
 - libpsl-0.23.3     ◎
 - libproxy-0.5.12nb8  △
 - libsamplerate-0.2.2nb6
-- libsecret-0.20.5nb6 ○
+- libsecret-0.20.5nb7 ○
 - libsigc++-2.10.8nb1 △
 - libsigsegv-2.14 ◎
 - libsmf-1.3nb11      
@@ -319,7 +319,7 @@ Please note that this list is currently under construction and is not complete.
 - lua51-5.1.5nb3      ◎
 - lua52-5.2.4nb1      ◎
 - lua54-5.4.9         ◎
-- luatex-1.24.0nb3    △
+- luatex-1.24.0nb4    △
 - lv2-1.18.10nb20     △
 - lz4-1.11.1          ◎
 - lzip-1.26          ◎
@@ -334,7 +334,7 @@ Please note that this list is currently under construction and is not complete.
 - meson-1.12.1nb1     ◎
 - metis-5.2.1         ◎
 - miniupnpc-2.2.4     △
-- mit-krb5-1.22.2     ○
+- mit-krb5-1.22.3     ○
 - mktexlsr-2020       
 - mm-common-1.0.8     
 - mng-2.0.3nb1        
@@ -367,7 +367,7 @@ Please note that this list is currently under construction and is not complete.
 - openssl-3.6.5       
 - opusfile-0.12nb3    
 - orc-0.4.44          △□
-- p11-kit-0.26.5
+- p11-kit-0.26.6
 - p5-Algorithm-Diff-1.2010nb4 ◎
 - p5-Alien-SDL-1.446nb35 ◎
 - p5-Archive-Extract-0.88nb3 ◎
@@ -450,11 +450,11 @@ Please note that this list is currently under construction and is not complete.
 - pkgchkxx-0.3.5  △
 - pkgconf-3.0.11      ◎
 - png-1.6.59         ◎
-- poppler-26.06.0nb5  △
-- poppler-cpp-26.06.0nb4 
+- poppler-26.06.0nb7  △
+- poppler-cpp-26.06.0nb6 
 - ptexenc-1.5.2
 - pulseaudio-17.0nb10  ○□
-- py314-OpenSSL-26.4.0 ◎
+- py314-OpenSSL-26.5.1 ◎
 - py314-Pillow-13.0.0nb1 ◎
 - py314-Socks-1.7.1nb2 ◎
 - py314-aiodns-4.0.4  ◎
@@ -470,23 +470,23 @@ Please note that this list is currently under construction and is not complete.
 - py314-autobahn-26.7.1 ◎
 - py314-automat-25.4.16 ◎
 - py314-babel-2.19.0  ◎
-- py314-bcrypt-5.0.0 ◎
+- py314-bcrypt-5.1.0 ◎
 - py314-brotli-1.2.1nb1  ◎
 - py314-brotlicffi-1.2.1.0nb1 ◎
 - py314-build-1.6.1   ◎
 - py314-calver-2025.10.20 ◎
 - py314-cares-5.2.1nb1 ◎
 - py314-cbor2-6.3.0 ◎
-- py314-certifi-2026.10.23 ◎
+- py314-certifi-2026.11.20 ◎
 - py314-cffi-2.1.1    ◎
 - py314-charset-normalizer-3.5.3 ◎
 - py314-click-8.5.1   ◎
 - py314-constantly-23.10.4nb1 ◎
 - py314-cparser-3.12  ◎
 - py314-cryptography-3.3.2nb8 ◎
-- py314-cryptography-50.0.2  △
+- py314-cryptography-51.0.1  △
 - py314-cython-3.3.2  ◎
-- py314-dbus-1.5.0  △
+- py314-dbus-1.5.0nb1  △
 - py314-dns-2.9.2  ◎
 - py314-docutils-0.23 ◎
 - py314-ecdsa-0.19.2  ◎
@@ -605,6 +605,7 @@ Please note that this list is currently under construction and is not complete.
 - qt6-qtlanguageserver-6.11.3nb3 ◎
 - qt6-qtlocation-6.11.3nb3
 - qt6-qtmultimedia-6.11.3nb3　□
+- qt6-qtnetworkauth-6.11.3nb3
 - qt6-qtpositioning-6.11.3nb3
 - qt6-qtquick3d-6.11.3nb3 △
 - qt6-qtquicktimeline-6.11.3nb3 ◎
@@ -748,7 +749,7 @@ Please note that this list is currently under construction and is not complete.
 - vlang-0.4.8　○
 - vulkan-headers-1.4.363.0 
 - wavpack-5.9.0      △
-- web2c-2026nb3       ◎
+- web2c-2026nb4       ◎
 - wxGTK30-3.0.5.1nb29 ○
 - x264-20250608      ◎
 - x265-4.2nb1         ◎
