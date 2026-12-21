@@ -21,7 +21,7 @@ Please note that this list is currently under construction and is not complete.
 - MesaLib-21.3.9nb5   △
 - OpenJPH-0.33.0 ◎
 - SDL-1.2.15nb52     △
-- SDL2-2.32.10nb8     △
+- SDL2-2.32.10nb8     ○
 - SDL2_gfx-1.0.4nb18  ◎
 - SDL2_image-2.6.3nb13 ◎
 - SDL2_mixer-2.8.2nb6 △
@@ -77,7 +77,7 @@ Please note that this list is currently under construction and is not complete.
 - cwrappers-20220403  △
 - dav1d-1.5.4         ◎
 - db4-4.8.30nb1       ◎
-- dbus-1.16.6nb1      ◎
+- dbus-1.16.6nb1      ○
 - dbus-python-common-1.5.0nb1  ◎
 - devIL-1.7.8nb21  △
 - digest-20220214     ◎
