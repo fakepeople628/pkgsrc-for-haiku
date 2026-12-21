@@ -39,14 +39,14 @@ Please note that this list is currently under construction and is not complete.
 - argp-1.5.0nb1     □
 - asc-2.6.1.0nb46     △
 - asciidoc-10.2.1nb7  ◎
-- assimp-6.0.5        ◎
+- assimp-6.0.6        ◎
 - at-spi2-core-2.62.1nb2 ◎
 - atkmm-2.28.5nb4     □
 - aubio-0.4.9nb21     ◎
 - autoconf213-2.13nb11  ◎
 - autoconf-2.73       ◎
 - automake-1.20       ◎
-- avahi-0.8nb11　○
+- avahi-0.8nb12　○
 - bash-5.3.20         △
 - binutils-2.47　◎
 - bison-3.8.2nb1      ◎
@@ -94,9 +94,9 @@ Please note that this list is currently under construction and is not complete.
 - exiv2-0.28.9        △
 - expat-2.11.0       ◎
 - fastfetch-2.67.1nb5 △
-- ffmpeg4-4.4.8nb5    △
-- ffmpeg7-7.1.5nb5    △
-- ffmpeg8-8.1.3nb2    △
+- ffmpeg4-4.4.9nb1    △
+- ffmpeg7-7.1.6nb1    △
+- ffmpeg8-8.1.4nb1    △
 - fftw-3.3.11        ◎
 - fifechan-0.1.5nb18 ◎
 - fifengine-0.4.2nb40 △
@@ -144,7 +144,7 @@ Please note that this list is currently under construction and is not complete.
 - glpk-5.0            ◎
 - glu-9.0.3           △
 - gmp-6.3.0           ◎
-- gnucobol-3.2nb8     △
+- gnucobol-3.2nb9     △
 - gnunet-0.21.1nb19   ○
 - gnunet-gtk-0.21.0nb26 ※Although the installation was successful, it does not work standalone due to compatibility between Haiku's HaiWay and pkgsrc version of Wayland. Can be activated via Broadway.
 - gnupg2-2.5.24nb1    △
@@ -159,12 +159,12 @@ Please note that this list is currently under construction and is not complete.
 - grep-3.12nb5        ◎
 - groff-1.24.1nb4     ◎
 - gsettings-desktop-schemas-50.1nb3 △
-- gsl-2.8             ◎
-- gst-plugins1-bad-1.28.9　□△
-- gst-plugins1-base-1.28.9 △
-- gst-plugins1-good-1.28.9 △
-- gst-plugins1-libav-1.28.9 ◎
-- gstreamer1-1.28.9  ◎
+- gsl-2.9             ◎
+- gst-plugins1-bad-1.28.9nb1　□△
+- gst-plugins1-base-1.28.9nb1 △
+- gst-plugins1-good-1.28.9nb2 △
+- gst-plugins1-libav-1.28.9nb1 ◎
+- gstreamer1-1.28.9nb1  ◎
 - gtar-1.35           ◎
 - gtar-base-1.35      △
 - gtar-info-1.35      ◎
@@ -229,17 +229,17 @@ Please note that this list is currently under construction and is not complete.
 - libao-1.2.2　◎
 - libaom-3.15.3       
 - libarchive-3.8.11  △
-- libass-0.17.5nb3    
+- libass-0.17.5nb4    
 - libassuan-3.0.2　△
 - libatomic_ops-7.10.0　◎
 - libavif-1.4.2nb4    
 - libb2-0.98.1nb1     
 - libbind-6.0nb1      △
-- libbluray-1.5.0     □
+- libbluray-1.5.0nb1     □
 - libcares-1.34.9     
 - libcups-2.4.21nb1      △
 - libdaemon-0.14nb2　◎
-- libde265-1.1.3nb2   △
+- libde265-1.1.3nb4   △
 - libdeflate-1.27　◎
 - libduktape-2.7.0    
 - libepoxy-1.5.10nb2  △
@@ -440,7 +440,7 @@ Please note that this list is currently under construction and is not complete.
 - pcaudiolib-1.3nb7 ◎
 - pcre-8.45           ◎
 - pcre2-10.50         ◎
-- perl-5.44.0nb2      △
+- perl-5.44.0nb5      △
 - pforth-27           ◎
 - physfs-3.2.0        
 - pinentry-1.3.3      △
@@ -573,7 +573,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-sphinxcontrib-qthelp-2.0.0nb1 
 - py314-sphinxcontrib-serializinghtml-2.0.0nb1
 - py314-tomlkit-0.15.2
-- py314-tqdm-4.70.1 ◎
+- py314-tqdm-4.70.2 ◎
 - py314-trove-classifiers-2026.9.21.13
 - py314-twisted-26.10.0 ◎
 - py314-txaio-26.11.1 ◎
@@ -594,21 +594,22 @@ Please note that this list is currently under construction and is not complete.
 - py314-zope.interface-8.7　◎
 - py314-zstandard-0.26.0　◎
 - python27-2.7.18nb22　△
-- python314-3.14.10   ○
+- python314-3.14.11nb1   ○
 - qrencode-4.1.1      ◎
 - qt6-qt5compat-6.11.3nb3
 - qt6-qtbase-6.11.3   △
 - qt6-qtcharts-6.11.3nb3
 - qt6-qtconnectivity-6.11.3nb3
-- qt6-qtdeclarative-6.11.3nb1 △
+- qt6-qtdeclarative-6.11.3nb3 △
 - qt6-qtimageformats-6.11.3nb3 △
-- qt6-qtlanguageserver-6.11.3nb1 ◎
+- qt6-qtlanguageserver-6.11.3nb3 ◎
 - qt6-qtlocation-6.11.3nb3
-- qt6-qtmultimedia-6.11.3nb1　□
+- qt6-qtmultimedia-6.11.3nb3　□
 - qt6-qtpositioning-6.11.3nb3
 - qt6-qtquick3d-6.11.3nb3 △
 - qt6-qtquicktimeline-6.11.3nb3 ◎
-- qt6-qtsensors-6.11.3nb1 ◎
+- qt6-qtscxml-6.11.3nb3
+- qt6-qtsensors-6.11.3nb3 ◎
 - qt6-qtshadertools-6.11.3nb3 ◎
 - qt6-qtspeech-6.11.3nb3 ○
 - qt6-qtsvg-6.11.3nb3 △
@@ -620,16 +621,16 @@ Please note that this list is currently under construction and is not complete.
 - raqm-0.11.0nb4      △
 - re2c-4.6            ◎
 - readline-8.3nb1     ◎
-- rhash-1.4.6　◎
+- rhash-1.4.7nb1　◎
 - rlwrap-0.48　◎
 - rubberband-4.0.0nb1 △□
-- ruby34-3.4.12　△
+- ruby34-3.4.13　△
 - rust-1.98.1nb1　※The version of Rust currently available in HaikuDepot is 1.94.1, whereas the version in pkgsrc is 1.98.1. Since pkgsrc does not provide a bootstrap environment for Haiku, it is not possible to build the pkgsrc version of Rust on Haiku as-is. I have prepared pre-built binaries for Rust version 1.97.1. For instructions, see https://discuss.haiku-os.org/t/pkgsrc-ports-for-haiku/20443/59.
 - scala-2.13.10　※Although it is configured to be unbuildable by default, it can be built using the same approach as that used for Kotlin builds.
 - scdoc-1.11.5　◎
 - serd-0.32.10        □
 - shared-mime-info-2.4nb12 ◎
-- smalltalk-3.2.5nb52  ○
+- smalltalk-3.2.5nb54  ○
 - smpeg-0.4.5nb1      △
 - sonic-0.0.0.225 ◎
 - sord-0.16.22nb4     □
