@@ -430,7 +430,7 @@ Please note that this list is currently under construction and is not complete.
 - p5-Try-Tiny-0.32nb3 
 - p5-URI-5.40         
 - p5-WWW-RobotRules-6.03nb1 
-- p5-XML-Parser-2.61 
+- p5-XML-Parser-2.61 ◎
 - p5-gettext-1.07nb11
 - p5-inc-latest-0.500nb11 ◎
 - p5-libwww-6.83nb1   
@@ -572,7 +572,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-sphinxcontrib-jsmath-2.0.0 
 - py314-sphinxcontrib-qthelp-2.0.0nb1 
 - py314-sphinxcontrib-serializinghtml-2.0.0nb1
-- py314-tomlkit-0.15.3
+- py314-tomlkit-0.15.3 ◎
 - py314-tqdm-4.70.2 ◎
 - py314-trove-classifiers-2026.9.21.13
 - py314-twisted-26.10.0 ◎
