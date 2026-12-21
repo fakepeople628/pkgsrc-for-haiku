@@ -347,7 +347,7 @@ Please note that this list is currently under construction and is not complete.
 - naev-0.12.6nb15    △
 - nas-1.9.4nb1 △
 - nasm-3.02          
-- nativefiledialog-extended-1.4.1nb2 
+- nativefiledialog-extended-1.4.1nb2 △
 - nbpatch-20151107    
 - ncurses-6.6         ◎
 - netpbm-11.02.09nb9  △
@@ -393,7 +393,7 @@ Please note that this list is currently under construction and is not complete.
 - p5-File-ShareDir-Install-0.14nb4
 - p5-File-Slurp-9999.32nb7 ◎
 - p5-File-Which-1.27nb5 ◎
-- p5-HTML-Parser-3.87 
+- p5-HTML-Parser-3.87 ◎
 - p5-HTML-Tagset-3.24nb3 
 - p5-HTTP-Cookies-6.12 
 - p5-HTTP-Daemon-6.17nb1 
@@ -426,7 +426,7 @@ Please note that this list is currently under construction and is not complete.
 - p5-Test-Warn-0.37nb4 ◎
 - p5-Text-Diff-1.46 ◎
 - p5-Tie-Simple-1.04nb9 ◎
-- p5-TimeDate-2.37 
+- p5-TimeDate-2.37 ◎
 - p5-Try-Tiny-0.32nb3 
 - p5-URI-5.40         
 - p5-WWW-RobotRules-6.03nb1 
@@ -754,7 +754,7 @@ Please note that this list is currently under construction and is not complete.
 - wxGTK30-3.0.5.1nb29 ○
 - x264-20250608      ◎
 - x265-4.2nb1         ◎
-- xcb-proto-1.17.0nb7 
+- xcb-proto-1.17.0nb7 ◎
 - xcb-util-0.4.1      
 - xcb-util-cursor-0.1.6 
 - xcb-util-image-0.4.1 
