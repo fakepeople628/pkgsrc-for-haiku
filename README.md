@@ -144,7 +144,7 @@ Please note that this list is currently under construction and is not complete.
 - glpk-5.0            ◎
 - glu-9.0.3           △
 - gmp-6.3.0           ◎
-- gnucobol-3.2nb9     △
+- gnucobol-3.2nb9     ○
 - gnunet-0.21.1nb21   ○
 - gnunet-gtk-0.21.0nb28 ※Although the installation was successful, it does not work standalone due to compatibility between Haiku's HaiWay and pkgsrc version of Wayland. Can be activated via Broadway.
 - gnupg2-2.5.25    △
@@ -229,7 +229,7 @@ Please note that this list is currently under construction and is not complete.
 - libao-1.2.2　◎
 - libaom-3.15.3       
 - libarchive-3.8.11  △
-- libass-0.17.5nb4    
+- libass-0.17.5nb4    ◎
 - libassuan-3.0.2　△
 - libatomic_ops-7.10.0　◎
 - libavif-1.4.2nb4    
@@ -561,7 +561,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-sip-qt6-13.11.1 ◎
 - py314-six-1.17.0    
 - py314-smartypants-2.0.2 
-- py314-snowballstemmer-3.2.1
+- py314-snowballstemmer-3.2.1 ◎
 - py314-spake2-0.9nb1 ◎
 - py314-sphinx-9.1.1  
 - py314-sphinx-rtd-theme-3.1.0 
