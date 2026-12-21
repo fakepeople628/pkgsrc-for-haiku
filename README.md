@@ -168,9 +168,9 @@ Please note that this list is currently under construction and is not complete.
 - gtar-1.35           ◎
 - gtar-base-1.35      △
 - gtar-info-1.35      ◎
-- gtk2+-2.24.33nb41   △
-- gtk3+-3.24.52nb5    △
-- gtkmm-2.24.5nb32    □
+- gtk2+-2.24.33nb43   △
+- gtk3+-3.24.52nb7    △
+- gtkmm-2.24.5nb33    □
 - gts-0.7.6nb11       ◎
 - gumbo-parser-0.14.1 ◎
 - harfbuzz-15.2.0nb1     ◎
@@ -267,7 +267,7 @@ Please note that this list is currently under construction and is not complete.
 - liblrdf-0.6.1nb26   
 - libltc-1.3.1        
 - libltdl-2.4.7       
-- libmicrohttpd-1.0.3 △
+- libmicrohttpd-1.0.3nb1 △
 - libmikmod-3.3.17nb1    
 - libmpeg2-0.5.1     
 - libmysofa-1.3.5     △
@@ -347,7 +347,7 @@ Please note that this list is currently under construction and is not complete.
 - naev-0.12.6nb15    △
 - nas-1.9.4nb1 △
 - nasm-3.02          
-- nativefiledialog-extended-1.4.1 
+- nativefiledialog-extended-1.4.1nb2 
 - nbpatch-20151107    
 - ncurses-6.6         ◎
 - netpbm-11.02.09nb9  △
@@ -393,7 +393,7 @@ Please note that this list is currently under construction and is not complete.
 - p5-File-ShareDir-Install-0.14nb4
 - p5-File-Slurp-9999.32nb7 ◎
 - p5-File-Which-1.27nb5 ◎
-- p5-HTML-Parser-3.86 
+- p5-HTML-Parser-3.87 
 - p5-HTML-Tagset-3.24nb3 
 - p5-HTTP-Cookies-6.12 
 - p5-HTTP-Daemon-6.17nb1 
@@ -426,11 +426,11 @@ Please note that this list is currently under construction and is not complete.
 - p5-Test-Warn-0.37nb4 ◎
 - p5-Text-Diff-1.46 ◎
 - p5-Tie-Simple-1.04nb9 ◎
-- p5-TimeDate-2.35nb1 
+- p5-TimeDate-2.37 
 - p5-Try-Tiny-0.32nb3 
 - p5-URI-5.40         
 - p5-WWW-RobotRules-6.03nb1 
-- p5-XML-Parser-2.59nb1 
+- p5-XML-Parser-2.61 
 - p5-gettext-1.07nb11
 - p5-inc-latest-0.500nb11 ◎
 - p5-libwww-6.83nb1   
@@ -488,9 +488,9 @@ Please note that this list is currently under construction and is not complete.
 - py314-cython-3.3.2  ◎
 - py314-dbus-1.5.0nb1  △
 - py314-dns-2.9.2  ◎
-- py314-docutils-0.23 ◎
+- py314-docutils-0.23.1 ◎
 - py314-ecdsa-0.19.2  ◎
-- py314-electrum-4.8.4  △
+- py314-electrum-4.9.0  △
 - py314-electrum_aionostr-0.1.0 
 - py314-electrum_ecc-0.0.7 
 - py314-expandvars-1.1.2 ◎
@@ -503,23 +503,23 @@ Please note that this list is currently under construction and is not complete.
 - py314-hatch-vcs-0.5.0 ◎
 - py314-hatchling-1.33.0 ◎
 - py314-hpack-4.2.0 ◎
-- py314-humanize-4.16.0 ◎
+- py314-humanize-4.17.0 ◎
 - py314-hyperframe-6.1.0nb1 ◎
 - py314-hyperlink-21.0.0nb3 ◎
-- py314-idna-3.20    ◎
+- py314-idna-3.22    ◎
 - py314-imagesize-2.0.1 ◎
 - py314-incremental-24.11.0 ◎
 - py314-installer-1.1.0 ◎
 - py314-iterable-io-1.0.0 ◎
 - py314-jinja2-3.1.6  ◎
-- py314-jsonpatch-1.38 ◎
-- py314-jsonpointer-3.6 ◎
+- py314-jsonpatch-1.49 ◎
+- py314-jsonpointer-3.12 ◎
 - py314-legacy-cgi-2.6.4 ◎
-- py314-libxml2-2.15.4 ◎
-- py314-lxml-6.1.3    ◎
+- py314-libxml2-2.15.4nb1 ◎
+- py314-lxml-6.2.1    ◎
 - py314-magic-wormhole-0.25.0　△
 - py314-mako-1.4.3    ◎
-- py314-markdown-3.11.3 ◎
+- py314-markdown-3.11.4 ◎
 - py314-markupsafe-3.0.4 ◎
 - py314-maturin-1.16.0 ◎
 - py314-msgpack-1.2.4 ◎
@@ -542,7 +542,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-python-socks-3.2.2
 - py314-qdarkstyle-3.2.3 ◎
 - py314-qrcode-8.2nb1
-- py314-qt6-6.11.0nb6
+- py314-qt6-6.11.0nb9
 - py314-qt-builder-1.19.1 ◎
 - py314-qtpy-2.4.3 ◎
 - py314-rdflib-7.6.0  
@@ -561,7 +561,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-sip-qt6-13.11.1 ◎
 - py314-six-1.17.0    
 - py314-smartypants-2.0.2 
-- py314-snowballstemmer-3.1.1
+- py314-snowballstemmer-3.2.1
 - py314-spake2-0.9nb1 ◎
 - py314-sphinx-9.1.1  
 - py314-sphinx-rtd-theme-3.1.0 
@@ -572,7 +572,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-sphinxcontrib-jsmath-2.0.0 
 - py314-sphinxcontrib-qthelp-2.0.0nb1 
 - py314-sphinxcontrib-serializinghtml-2.0.0nb1
-- py314-tomlkit-0.15.2
+- py314-tomlkit-0.15.3
 - py314-tqdm-4.70.2 ◎
 - py314-trove-classifiers-2026.9.21.13
 - py314-twisted-26.10.0 ◎
@@ -581,14 +581,14 @@ Please note that this list is currently under construction and is not complete.
 - py314-typing-extensions-4.16.0 ◎
 - py314-typogrify-2.1.0
 - py314-ujson-6.1.0 ◎
-- py314-urllib3-2.8.0
+- py314-urllib3-2.8.1
 - py314-uv-build-0.13.17　△
 - py314-vcs-versioning-2.6.0
 - py314-versioneer-0.30 ◎
 - py314-websockets-17.4 ◎
 - py314-xcbgen-1.17.0 ◎
 - py314-xdg-0.28nb1　◎
-- py314-yaml-6.0.3    ◎
+- py314-yaml-6.0.5    ◎
 - py314-yarl-1.25.1   ◎
 - py314-zipstream-ng-1.9.3　◎
 - py314-zope.interface-8.7　◎
@@ -597,7 +597,7 @@ Please note that this list is currently under construction and is not complete.
 - python314-3.14.11nb1   ○
 - qrencode-4.1.1      ◎
 - qt6-qt5compat-6.11.3nb3
-- qt6-qtbase-6.11.3   △
+- qt6-qtbase-6.11.3nb2   △
 - qt6-qtcharts-6.11.3nb3
 - qt6-qtconnectivity-6.11.3nb3
 - qt6-qtdeclarative-6.11.3nb3 △
@@ -612,12 +612,13 @@ Please note that this list is currently under construction and is not complete.
 - qt6-qtremoteobjects-6.11.3nb3
 - qt6-qtscxml-6.11.3nb3
 - qt6-qtsensors-6.11.3nb3 ◎
+- qt6-qtserialport-6.11.3nb3
 - qt6-qtshadertools-6.11.3nb3 ◎
 - qt6-qtspeech-6.11.3nb3 ○
 - qt6-qtsvg-6.11.3nb3 △
 - qt6-qttools-6.11.3nb3 △
-- qt6-qttranslations-6.11.3nb1 ◎
-- qt6-qtwebchannel-6.11.3nb1
+- qt6-qttranslations-6.11.3nb3 ◎
+- qt6-qtwebchannel-6.11.3nb3
 - qt6-qtwebsockets-6.11.3nb3 ◎
 - raptor2-2.0.16nb20  △
 - raqm-0.11.0nb4      △
