@@ -235,7 +235,7 @@ Please note that this list is currently under construction and is not complete.
 - libavif-1.4.2nb4    
 - libb2-0.98.1nb1     
 - libbind-6.0nb1      △
-- libbluray-1.5.0nb1     □
+- libbluray-1.5.0nb1     ○□
 - libcares-1.34.9     
 - libcups-2.4.21nb1      △
 - libdaemon-0.14nb2　◎
