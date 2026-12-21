@@ -248,10 +248,10 @@ Please note that this list is currently under construction and is not complete.
 - libextractor-1.19nb6 △
 - libfetch-2.40nb6    ◎
 - libffcall-2.5      
-- libffi-3.8.3        
+- libffi-3.8.3        ◎
 - libgcrypt-1.12.5    
 - libgpg-error-1.62   △
-- libgsf-1.14.61nb1      
+- libgsf-1.14.61nb1      ◎
 - libheif-1.23.7      △
 - libhidapi-0.16.0 ◎
 - libhighway-1.4.0　◎
@@ -555,7 +555,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-serial-3.5nb2 ◎
 - py314-service_identity-26.1.0 ◎
 - py314-setuptools-84.2.1 
-- py314-setuptools-rust-1.14.0 
+- py314-setuptools-rust-1.14.0 ◎
 - py314-setuptools_scm-10.3.4
 - py314-sip6-6.15.3 ◎
 - py314-sip-qt6-13.11.1 ◎
