@@ -202,7 +202,7 @@ Please note that this list is currently under construction and is not complete.
 - lame-4.0nb1         
 - lapack-3.12.1       
 - lcms2-2.19.1nb1     
-- lerc-4.3.1          
+- lerc-4.3.1          ◎
 - libICE-1.1.2        △
 - libSM-1.2.6         
 - libX11-1.8.14       △
@@ -232,7 +232,7 @@ Please note that this list is currently under construction and is not complete.
 - libass-0.17.5nb4    ◎
 - libassuan-3.0.2　△
 - libatomic_ops-7.10.0　◎
-- libavif-1.4.2nb4    
+- libavif-1.4.2nb4    ◎
 - libb2-0.98.1nb1     
 - libbind-6.0nb1      △
 - libbluray-1.5.0nb1     ○□
@@ -263,7 +263,7 @@ Please note that this list is currently under construction and is not complete.
 - libjxl-0.13.0 ◎
 - libksba-1.9.1      ◎
 - liblo-0.31nb1       △
-- liblqr-0.4.3nb5     
+- liblqr-0.4.3nb5     ◎
 - liblrdf-0.6.1nb26   △
 - libltc-1.3.1        
 - libltdl-2.4.7       
@@ -539,7 +539,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-pyparsing-3.3.3 
 - py314-pypng-0.20220715.0nb1
 - py314-pyproject_hooks-1.3.3 
-- py314-python-socks-3.2.2
+- py314-python-socks-3.2.2 ◎
 - py314-qdarkstyle-3.2.3 ◎
 - py314-qrcode-8.2nb1
 - py314-qt6-6.11.0nb9
