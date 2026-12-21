@@ -1,0 +1,13 @@
+--- meson.build.orig	2026-12-21 03:44:08.596901888 +0000
++++ meson.build	2026-12-21 03:44:59.238551040 +0000
+@@ -627,6 +627,10 @@
+         cc.find_library('iphlpapi'),
+         cc.find_library('dbghelp'),
+     ]
++elif host_os.contains('haiku')
++    network_libs = [
++        cc.find_library('network'),
++    ]
+ else
+     network_libs = []
+ endif
