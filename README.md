@@ -486,7 +486,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-cryptography-3.3.2nb8 ◎
 - py314-cryptography-51.0.1  △
 - py314-cython-3.3.2  ◎
-- py314-dbus-1.5.0nb1  △
+- py314-dbus-1.5.0nb1  ○
 - py314-dns-2.9.2  ◎
 - py314-docutils-0.23.1 ◎
 - py314-ecdsa-0.19.2  ◎
