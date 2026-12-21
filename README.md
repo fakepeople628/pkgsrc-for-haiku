@@ -139,14 +139,14 @@ Please note that this list is currently under construction and is not complete.
 - glib2-2.90.2nb1        ○
 - glib2-introspection-2.90.2nb1 △
 - glib2-tools-2.90.2  ◎
-- glib-networking-2.90.1 ○
+- glib-networking-2.90.1nb2 ○
 - glibmm-2.66.10nb3   △
 - glpk-5.0            ◎
 - glu-9.0.3           △
 - gmp-6.3.0           ◎
 - gnucobol-3.2nb9     △
-- gnunet-0.21.1nb19   ○
-- gnunet-gtk-0.21.0nb26 ※Although the installation was successful, it does not work standalone due to compatibility between Haiku's HaiWay and pkgsrc version of Wayland. Can be activated via Broadway.
+- gnunet-0.21.1nb21   ○
+- gnunet-gtk-0.21.0nb28 ※Although the installation was successful, it does not work standalone due to compatibility between Haiku's HaiWay and pkgsrc version of Wayland. Can be activated via Broadway.
 - gnupg2-2.5.24nb1    △
 - gnutls-3.8.14    △
 - gobject-introspection-1.86.0nb7 △
@@ -517,7 +517,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-legacy-cgi-2.6.4 ◎
 - py314-libxml2-2.15.4 ◎
 - py314-lxml-6.1.3    ◎
-- py314-magic-wormhole-0.19.2　△
+- py314-magic-wormhole-0.25.0　△
 - py314-mako-1.4.3    ◎
 - py314-markdown-3.11.3 ◎
 - py314-markupsafe-3.0.4 ◎
@@ -539,7 +539,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-pyparsing-3.3.3 
 - py314-pypng-0.20220715.0nb1
 - py314-pyproject_hooks-1.3.3 
-- py314-python-socks-3.2.1
+- py314-python-socks-3.2.2
 - py314-qdarkstyle-3.2.3 ◎
 - py314-qrcode-8.2nb1
 - py314-qt6-6.11.0nb6
@@ -608,6 +608,7 @@ Please note that this list is currently under construction and is not complete.
 - qt6-qtpositioning-6.11.3nb3
 - qt6-qtquick3d-6.11.3nb3 △
 - qt6-qtquicktimeline-6.11.3nb3 ◎
+- qt6-qtremoteobjects-6.11.3nb3
 - qt6-qtscxml-6.11.3nb3
 - qt6-qtsensors-6.11.3nb3 ◎
 - qt6-qtshadertools-6.11.3nb3 ◎
@@ -616,7 +617,7 @@ Please note that this list is currently under construction and is not complete.
 - qt6-qttools-6.11.3nb3 △
 - qt6-qttranslations-6.11.3nb1 ◎
 - qt6-qtwebchannel-6.11.3nb1
-- qt6-qtwebsockets-6.11.3nb1 ◎
+- qt6-qtwebsockets-6.11.3nb3 ◎
 - raptor2-2.0.16nb20  △
 - raqm-0.11.0nb4      △
 - re2c-4.6            ◎
