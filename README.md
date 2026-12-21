@@ -16,16 +16,16 @@ Please note that this list is currently under construction and is not complete.
 ### Package List
 
 - CUnit-2.1.3nb1     ◎
-- ImageMagick-7.1.2.21nb9 ◎
+- ImageMagick-7.1.2.21nb11 ◎
 - LuaJIT2-2.1.1713773202nb1 ◎
 - MesaLib-21.3.9nb5   △
 - OpenJPH-0.33.0 ◎
 - SDL-1.2.15nb52     △
 - SDL2-2.32.10nb8     △
-- SDL2_gfx-1.0.4nb16  ◎
-- SDL2_image-2.6.3nb11 ◎
+- SDL2_gfx-1.0.4nb18  ◎
+- SDL2_image-2.6.3nb13 ◎
 - SDL2_mixer-2.8.2nb6 △
-- SDL2_ttf-2.24.0nb4  ◎
+- SDL2_ttf-2.24.0nb6  ◎
 - SDL_gfx-2.0.26nb1 ◎
 - SDL_image-1.2.12nb16 ◎
 - SDL_mixer-1.2.12nb9 △
@@ -34,10 +34,10 @@ Please note that this list is currently under construction and is not complete.
 - SDL_sound-1.0.3nb9  ◎
 - SDL_ttf-2.0.11nb7   ◎
 - alsa-lib-1.2.16.1  △
-- amnesia-tdd-0.3.3nb6 △
+- amnesia-tdd-0.3.3nb8 △
 - ardour-8.10.0nb21   ※The installation was successful, but it does not work properly, so I am creating an additional patch.
 - argp-1.5.0nb1     □
-- asc-2.6.1.0nb44     △
+- asc-2.6.1.0nb46     △
 - asciidoc-10.2.1nb7  ◎
 - assimp-6.0.5        ◎
 - at-spi2-core-2.62.1nb2 ◎
@@ -62,10 +62,10 @@ Please note that this list is currently under construction and is not complete.
 - brotli-1.2.1        ◎
 - bsdtar-3.8.11       △
 - bzip2-1.0.8         ◎
-- cairo-1.18.6nb2     △□
-- cairomm-1.14.6nb3   □
+- cairo-1.18.6nb3     △□
+- cairomm-1.14.6nb4   □
 - capnproto-1.5.0    ◎
-- cataclysm-dda-sdl-0.F.2nb17 △
+- cataclysm-dda-sdl-0.F.2nb19 △
 - cglm-0.9.4          △□
 - check-0.15.2        ◎
 - clang-22.1.8nb3     ◎
@@ -107,23 +107,23 @@ Please note that this list is currently under construction and is not complete.
 - flite-2.2nb2  ○
 - fluidsynth-2.6.4nb1    △
 - fmtlib-12.2.1      ◎
-- fontconfig-2.18.3   ◎
+- fontconfig-2.18.4   ◎
 - freecol-0.11.6      ◎
-- freeglut-3.6.0nb1  △
+- freeglut-3.6.0nb2  △
 - freetype2-2.15.0    ◎
 - fribidi-1.0.18      ◎
-- frozen-bubble-2.2.1beta1nb30    △
+- frozen-bubble-2.2.1.0.20170702nb1    △
 - ftgl-2.1.3rc5nb2    ◎
 - game-music-emu-0.6.6 ◎
 - gcc14-14.3.0nb3     ○
 - gcc15-15.3.0nb2     ○
 - gcc16-16.2.0nb1     ○
 - gcem-1.18.0         ◎
-- gd-2.3.3nb20        ◎
+- gd-2.3.3nb21        ◎
 - gdbm-1.26           ◎
 - gdbm_compat-1.26   ◎
 - gdbus-codegen-2.90.2 ◎
-- gdk-pixbuf2-2.44.8nb3 □
+- gdk-pixbuf2-2.44.8nb4 □
 - getopt-1.1.6nb1     ◎
 - gettext-lib-1.0     ◎
 - gettext-tools-1.0　◎
@@ -155,7 +155,7 @@ Please note that this list is currently under construction and is not complete.
 - gpgme-2.2.0         ◎
 - gpgmepp-2.1.0       ◎
 - graphite2-1.3.15    ◎
-- graphviz-16.1.0     △
+- graphviz-16.1.0nb2     △
 - grep-3.12nb5        ◎
 - groff-1.24.1nb4     ◎
 - gsettings-desktop-schemas-50.1nb3 △
@@ -171,10 +171,10 @@ Please note that this list is currently under construction and is not complete.
 - gtk2+-2.24.33nb41   △
 - gtk3+-3.24.52nb5    △
 - gtkmm-2.24.5nb32    □
-- gts-0.7.6nb10       ◎
+- gts-0.7.6nb11       ◎
 - gumbo-parser-0.14.1 ◎
-- harfbuzz-15.1.0     ◎
-- harfbuzz-icu-15.1.0     ◎
+- harfbuzz-15.2.0nb1     ◎
+- harfbuzz-icu-15.2.0nb1     ◎
 - help2man-1.49.3     ◎
 - hicolor-icon-theme-0.18 ◎
 - hunspell-1.7.6 ◎
@@ -202,7 +202,7 @@ Please note that this list is currently under construction and is not complete.
 - lame-4.0nb1         
 - lapack-3.12.1       
 - lcms2-2.19.1nb1     
-- lerc-4.3.0          
+- lerc-4.3.1          
 - libICE-1.1.2        △
 - libSM-1.2.6         
 - libX11-1.8.14       △
@@ -232,7 +232,7 @@ Please note that this list is currently under construction and is not complete.
 - libass-0.17.5nb3    
 - libassuan-3.0.2　△
 - libatomic_ops-7.10.0　◎
-- libavif-1.4.2nb3    
+- libavif-1.4.2nb4    
 - libb2-0.98.1nb1     
 - libbind-6.0nb1      △
 - libbluray-1.5.0     □
@@ -259,11 +259,11 @@ Please note that this list is currently under construction and is not complete.
 - libidn-1.44         
 - libidn2-2.3.8      
 - libimagequant-2.18.0 
-- libjpeg-turbo-3.2.1
+- libjpeg-turbo-3.2.2
 - libjxl-0.13.0 ◎
 - libksba-1.8.1      
 - liblo-0.31nb1       △
-- liblqr-0.4.3nb4     
+- liblqr-0.4.3nb5     
 - liblrdf-0.6.1nb25   
 - libltc-1.3.1        
 - libltdl-2.4.7       
@@ -344,13 +344,13 @@ Please note that this list is currently under construction and is not complete.
 - mpfi-1.5.4          
 - mpfr-4.2.1          
 - mpg123-1.34.0      
-- naev-0.12.6nb13    △
+- naev-0.12.6nb15    △
 - nas-1.9.4nb1 △
 - nasm-3.02          
 - nativefiledialog-extended-1.4.1 
 - nbpatch-20151107    
 - ncurses-6.6         ◎
-- netpbm-11.02.09nb8  △
+- netpbm-11.02.09nb9  △
 - nettle-4.0          
 - nghttp2-1.71.0nb1 ◎
 - ninja-build-1.13.2  
@@ -455,7 +455,7 @@ Please note that this list is currently under construction and is not complete.
 - ptexenc-1.5.2
 - pulseaudio-17.0nb10  ○□
 - py314-OpenSSL-26.4.0 ◎
-- py314-Pillow-13.0.0 ◎
+- py314-Pillow-13.0.0nb1 ◎
 - py314-Socks-1.7.1nb2 ◎
 - py314-aiodns-4.0.4  ◎
 - py314-aiohappyeyeballs-2.7.1 ◎
@@ -546,7 +546,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-qt-builder-1.19.1 ◎
 - py314-qtpy-2.4.3 ◎
 - py314-rdflib-7.6.0  
-- py314-renpy-8.5.3nb3 △
+- py314-renpy-8.5.3nb5 △
 - py314-requests-2.34.2 
 - py314-roman_numerals-4.1.0 
 - py314-rsa-4.9.1nb1  
@@ -596,25 +596,28 @@ Please note that this list is currently under construction and is not complete.
 - python27-2.7.18nb22　△
 - python314-3.14.10   ○
 - qrencode-4.1.1      ◎
+- qt6-qt5compat-6.11.3nb3
 - qt6-qtbase-6.11.3   △
-- qt6-qtcharts-6.11.3nb1
+- qt6-qtcharts-6.11.3nb3
 - qt6-qtconnectivity-6.11.3nb3
 - qt6-qtdeclarative-6.11.3nb1 △
-- qt6-qtimageformats-6.11.3nb1 △
+- qt6-qtimageformats-6.11.3nb3 △
 - qt6-qtlanguageserver-6.11.3nb1 ◎
+- qt6-qtlocation-6.11.3nb3
 - qt6-qtmultimedia-6.11.3nb1　□
-- qt6-qtquick3d-6.11.3nb1 △
-- qt6-qtquicktimeline-6.11.3nb1 ◎
+- qt6-qtpositioning-6.11.3nb3
+- qt6-qtquick3d-6.11.3nb3 △
+- qt6-qtquicktimeline-6.11.3nb3 ◎
 - qt6-qtsensors-6.11.3nb1 ◎
-- qt6-qtshadertools-6.11.3nb1 ◎
+- qt6-qtshadertools-6.11.3nb3 ◎
 - qt6-qtspeech-6.11.3nb3 ○
-- qt6-qtsvg-6.11.3nb1 △
-- qt6-qttools-6.11.3nb1 △
+- qt6-qtsvg-6.11.3nb3 △
+- qt6-qttools-6.11.3nb3 △
 - qt6-qttranslations-6.11.3nb1 ◎
 - qt6-qtwebchannel-6.11.3nb1
 - qt6-qtwebsockets-6.11.3nb1 ◎
 - raptor2-2.0.16nb20  △
-- raqm-0.11.0nb3      △
+- raqm-0.11.0nb4      △
 - re2c-4.6            ◎
 - readline-8.3nb1     ◎
 - rhash-1.4.6　◎
@@ -643,7 +646,7 @@ Please note that this list is currently under construction and is not complete.
 - swig-1.3.38nb4      ◎
 - swig3-3.0.12nb5    ◎
 - taglib-2.3.2        ◎
-- taisei-1.4.2nb10    ○
+- taisei-1.4.2nb12    ○
 - tcl-8.6.18 ◎
 - tdb-1.4.16 △
 - tex-amsfonts-3.04nb1 ◎
@@ -737,7 +740,7 @@ Please note that this list is currently under construction and is not complete.
 - urw-fonts-2.0nb1    ◎
 - utf8-cpp-5.0.1      ◎
 - vala-0.56.19nb4     ◎
-- valyriatear-1.1.0nb18 △
+- valyriatear-1.1.0nb20 △
 - vamp-plugin-sdk-2.10.0nb5 
 - violetland-0.5nb28  ※The installation was successful, but it does not work properly, so I am creating an additional patch.
 - vlang-0.4.8　○
@@ -768,7 +771,7 @@ Please note that this list is currently under construction and is not complete.
 - xz-5.8.5            ◎
 - yasm-1.3.0          ◎
 - yyjson-0.13.0       ◎
-- zbar-0.23.93nb20     △
+- zbar-0.23.93nb22     △
 - zeromq-4.3.5nb1     △
 - zig-0.17.1nb1          ○
 - zip-3.0nb3          △
