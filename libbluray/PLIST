@@ -1,0 +1,18 @@
+@comment $NetBSD: PLIST,v 1.4 2026/08/28 18:57:15 ryoon Exp $
+bin/bd_info
+bin/bd_list_titles
+bin/bd_splice
+develop/headers/libbluray/bluray-version.h
+develop/headers/libbluray/bluray.h
+develop/headers/libbluray/clpi_data.h
+develop/headers/libbluray/filesystem.h
+develop/headers/libbluray/keys.h
+develop/headers/libbluray/log_control.h
+develop/headers/libbluray/meta_data.h
+develop/headers/libbluray/overlay.h
+develop/headers/libbluray/player_settings.h
+lib/libbluray.a
+lib/libbluray.so
+lib/libbluray.so.4
+lib/libbluray.so.4.0.0
+lib/pkgconfig/libbluray.pc
