@@ -261,7 +261,7 @@ Please note that this list is currently under construction and is not complete.
 - libimagequant-2.18.0 
 - libjpeg-turbo-3.2.2
 - libjxl-0.13.0 ◎
-- libksba-1.9.1      
+- libksba-1.9.1      ◎
 - liblo-0.31nb1       △
 - liblqr-0.4.3nb5     
 - liblrdf-0.6.1nb26   △
@@ -581,7 +581,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-typing-extensions-4.16.0 ◎
 - py314-typogrify-2.1.0
 - py314-ujson-6.1.0 ◎
-- py314-urllib3-2.8.1
+- py314-urllib3-2.8.1 ◎
 - py314-uv-build-0.13.17　△
 - py314-vcs-versioning-2.6.0
 - py314-versioneer-0.30 ◎
