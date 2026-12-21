@@ -621,7 +621,7 @@ Please note that this list is currently under construction and is not complete.
 - qt6-qtwebchannel-6.11.3nb3
 - qt6-qtwebsockets-6.11.3nb3 ◎
 - raptor2-2.0.16nb20  △
-- raqm-0.11.0nb4      △
+- raqm-0.11.0nb4      ○□
 - re2c-4.6            ◎
 - readline-8.3nb1     ◎
 - rhash-1.4.7nb1　◎
