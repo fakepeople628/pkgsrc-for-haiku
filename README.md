@@ -105,7 +105,7 @@ Please note that this list is currently under construction and is not complete.
 - flac-1.5.0nb1       ◎
 - flex-2.6.4          ◎
 - flite-2.2nb2  ○
-- fluidsynth-2.6.4nb1    △
+- fluidsynth-2.6.4nb1    ○
 - fmtlib-12.2.1      ◎
 - fontconfig-2.18.4   ◎
 - freecol-0.11.6      ◎
