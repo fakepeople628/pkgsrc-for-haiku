@@ -1,0 +1,10 @@
+--- external/koishi/src/meson.build.orig	2026-12-22 02:03:08.427294720 +0000
++++ external/koishi/src/meson.build	2026-12-22 02:03:39.576192512 +0000
+@@ -63,6 +63,6 @@
+     implicit_include_directories : false,
+     include_directories : koishi_incdirs,
+     dependencies : koishi_deps,
+-    install : not meson.is_subproject(),
++    install : true,
+     soversion : soversion,
+ )
