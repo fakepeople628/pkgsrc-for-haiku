@@ -20,28 +20,28 @@ Please note that this list is currently under construction and is not complete.
 - LuaJIT2-2.1.1713773202nb1 ◎
 - MesaLib-21.3.9nb5   △
 - OpenJPH-0.33.0 ◎
-- SDL-1.2.15nb52     △
-- SDL2-2.32.10nb8     ○
+- SDL-1.2.15nb53     △
+- SDL2-2.32.10nb9     ○
 - SDL2_gfx-1.0.4nb18  ◎
 - SDL2_image-2.6.3nb13 ◎
-- SDL2_mixer-2.8.2nb6 △
+- SDL2_mixer-2.8.2nb7 △
 - SDL2_ttf-2.24.0nb6  ◎
 - SDL_gfx-2.0.26nb1 ◎
 - SDL_image-1.2.12nb16 ◎
 - SDL_mixer-1.2.12nb9 △
 - SDL_net-1.2.8nb2 ◎
-- SDL_Pango-0.1.2nb42 ◎
+- SDL_Pango-0.1.2nb43 ◎
 - SDL_sound-1.0.3nb9  ◎
 - SDL_ttf-2.0.11nb7   ◎
 - alsa-lib-1.2.16.1  △
 - amnesia-tdd-0.3.3nb8 △
-- ardour-8.10.0nb21   ※The installation was successful, but it does not work properly, so I am creating an additional patch.
-- argp-1.5.0nb1     □
+- ardour-8.10.0nb22   ※The installation was successful, but it does not work properly, so I am creating an additional patch.
+- argp-1.5.0nb2     □
 - asc-2.6.1.0nb46     △
 - asciidoc-10.2.1nb7  ◎
 - assimp-6.0.6        ◎
-- at-spi2-core-2.62.1nb2 □
-- atkmm-2.28.5nb4     ○□
+- at-spi2-core-2.62.1nb3 □
+- atkmm-2.28.5nb5     ○□
 - aubio-0.4.9nb21     ◎
 - autoconf213-2.13nb11  ◎
 - autoconf-2.73       ◎
@@ -86,11 +86,11 @@ Please note that this list is currently under construction and is not complete.
 - dos2unix-7.5.7      ◎
 - dotconf-1.4.1   ◎
 - double-conversion-3.4.0 ◎
-- doxygen-1.18.0nb5   ◎
+- doxygen-1.18.0nb6   ◎
 - enca-1.22           ◎
 - enchant2-2.8.22nb1 ◎
 - enet-1.3.18        ◎
-- espeak-ng-1.52.0nb7 △
+- espeak-ng-1.52.0nb8 △
 - exiv2-0.28.9        △
 - expat-2.11.0       ◎
 - fastfetch-2.72.0nb2 △
@@ -98,14 +98,14 @@ Please note that this list is currently under construction and is not complete.
 - ffmpeg7-7.1.6nb1    △
 - ffmpeg8-8.1.4nb1    △
 - fftw-3.3.11        ◎
-- fifechan-0.1.5nb18 ◎
-- fifengine-0.4.2nb40 △
+- fifechan-0.1.5nb19 ◎
+- fifengine-0.4.2nb41 △
 - file-5.42           ◎
 - findutils-4.9.0 ◎
 - flac-1.5.0nb1       ◎
 - flex-2.6.4          ◎
 - flite-2.2nb2  ○
-- fluidsynth-2.6.4nb1    ○
+- fluidsynth-2.6.4nb2    ○
 - fmtlib-12.2.1      ◎
 - fontconfig-2.18.4   ◎
 - freecol-0.11.6      ◎
@@ -134,13 +134,13 @@ Please note that this list is currently under construction and is not complete.
 - giflib-6.1.3        ◎
 - git-base-2.56.1nb1 ○
 - gklib-0.0.1         ◎
-- glade-3.40.0nb30    △
+- glade-3.40.0nb31    △
 - glew-2.3.1          △
-- glib2-2.90.2nb1        ○
-- glib2-introspection-2.90.2nb1 △
+- glib2-2.90.2nb2        ○
+- glib2-introspection-2.90.2nb2 △
 - glib2-tools-2.90.2  ◎
 - glib-networking-2.90.1nb2 ○
-- glibmm-2.66.10nb3   △
+- glibmm-2.66.10nb4   △
 - glpk-5.0            ◎
 - glu-9.0.3           △
 - gmp-6.3.0           ◎
@@ -149,7 +149,7 @@ Please note that this list is currently under construction and is not complete.
 - gnunet-gtk-0.21.0nb28 ※Although the installation was successful, it does not work standalone due to compatibility between Haiku's HaiWay and pkgsrc version of Wayland. Can be activated via Broadway.
 - gnupg2-2.5.25    △
 - gnutls-3.8.14    △
-- gobject-introspection-1.86.0nb7 △
+- gobject-introspection-1.86.0nb8 △
 - googletest-1.18.0   ◎
 - gperf-3.3           ◎
 - gpgme-2.3.1         ◎
@@ -245,13 +245,13 @@ Please note that this list is currently under construction and is not complete.
 - libepoxy-1.5.10nb2  △
 - libevent-2.1.13     △
 - libexecinfo-1.1nb1  
-- libextractor-1.19nb6 △
+- libextractor-1.19nb7 △
 - libfetch-2.40nb6    ◎
 - libffcall-2.5      
 - libffi-3.8.3        ◎
 - libgcrypt-1.12.5    
 - libgpg-error-1.62   △
-- libgsf-1.14.61nb1      ◎
+- libgsf-1.14.61nb2      ◎
 - libheif-1.23.7      △
 - libhidapi-0.16.0 ◎
 - libhighway-1.4.0　◎
@@ -268,7 +268,7 @@ Please note that this list is currently under construction and is not complete.
 - libltc-1.3.1        
 - libltdl-2.4.7       
 - libmicrohttpd-1.0.3nb1 △
-- libmikmod-3.3.17nb1    ◎
+- libmikmod-3.3.17nb2    ◎
 - libmpeg2-0.5.1     
 - libmysofa-1.3.5     △
 - libnbcompat-20251029
@@ -283,7 +283,7 @@ Please note that this list is currently under construction and is not complete.
 - libsecret-0.20.5nb7 ○
 - libsigc++-2.10.8nb1 △
 - libsigsegv-2.14 ◎
-- libsmf-1.3nb11      ◎
+- libsmf-1.3nb12      ◎
 - libsndfile-1.2.2nb3 
 - libsodium-1.0.22
 - libsoup-2.74.3nb16
@@ -320,7 +320,7 @@ Please note that this list is currently under construction and is not complete.
 - lua52-5.2.4nb1      ◎
 - lua54-5.4.9         ◎
 - luatex-1.24.0nb4    △
-- lv2-1.18.10nb20     △
+- lv2-1.18.10nb21     △
 - lz4-1.11.1          ◎
 - lzip-1.26          ◎
 - lzo-2.10            ◎
@@ -359,7 +359,7 @@ Please note that this list is currently under construction and is not complete.
 - nspr-4.41nb1           △
 - nss-3.133           △
 - omega-0.90.4nb5 ○
-- openal-soft-1.25.2nb5 ◎
+- openal-soft-1.25.2nb6 ◎
 - openblas-0.3.31nb1  △
 - openexr-3.5.5 ◎
 - openh264-2.7.0      △
@@ -369,7 +369,7 @@ Please note that this list is currently under construction and is not complete.
 - orc-0.4.44          △□
 - p11-kit-0.26.6
 - p5-Algorithm-Diff-1.2010nb4 ◎
-- p5-Alien-SDL-1.446nb35 ◎
+- p5-Alien-SDL-1.446nb36 ◎
 - p5-Archive-Extract-0.88nb3 ◎
 - p5-Archive-Zip-1.68nb6 ◎
 - p5-CPAN-Meta-Requirements-2.145nb1 
@@ -412,7 +412,7 @@ Please note that this list is currently under construction and is not complete.
 - p5-PadWalker-2.5nb6 ◎
 - p5-Pod-Coverage-0.23nb14 ◎
 - p5-Pod-Parser-1.67nb3 ◎
-- p5-SDL-2.548nb28     △
+- p5-SDL-2.548nb29     △
 - p5-Sub-Identify-0.14nb10 ◎
 - p5-Sub-Uplevel-0.2800nb10 ◎
 - p5-SUPER-1.20190531nb7 ◎
@@ -434,11 +434,11 @@ Please note that this list is currently under construction and is not complete.
 - p5-gettext-1.07nb11
 - p5-inc-latest-0.500nb11 ◎
 - p5-libwww-6.83nb1   
-- pango-1.58.3nb1     △
-- pangomm-2.46.5nb4   □
+- pango-1.58.3nb2     △
+- pangomm-2.46.5nb5   □
 - patchelf-0.19.3nb2 ◎
 - pax-20210219
-- pcaudiolib-1.3nb7 ◎
+- pcaudiolib-1.3nb8 ◎
 - pcre-8.45           ◎
 - pcre2-10.50         ◎
 - perl-5.44.0nb5      △
@@ -454,7 +454,7 @@ Please note that this list is currently under construction and is not complete.
 - poppler-26.06.0nb7  △
 - poppler-cpp-26.06.0nb6 
 - ptexenc-1.5.2
-- pulseaudio-17.0nb10  ○□
+- pulseaudio-17.0nb11  ○□
 - py314-OpenSSL-26.5.1 ◎
 - py314-Pillow-13.0.0nb1 ◎
 - py314-Socks-1.7.1nb2 ◎
@@ -597,10 +597,10 @@ Please note that this list is currently under construction and is not complete.
 - python27-2.7.18nb22　△
 - python314-3.14.11nb1   ○
 - qrencode-4.1.1      ◎
-- qt6-qt5compat-6.11.3nb3
+- qt6-qt5compat-6.11.3nb4
 - qt6-qtbase-6.11.3nb2   △
 - qt6-qtcharts-6.11.3nb3
-- qt6-qtconnectivity-6.11.3nb3
+- qt6-qtconnectivity-6.11.3nb4
 - qt6-qtdeclarative-6.11.3nb3 △
 - qt6-qtimageformats-6.11.3nb3 △
 - qt6-qtlanguageserver-6.11.3nb3 ◎
@@ -615,9 +615,9 @@ Please note that this list is currently under construction and is not complete.
 - qt6-qtsensors-6.11.3nb3 ◎
 - qt6-qtserialport-6.11.3nb3
 - qt6-qtshadertools-6.11.3nb3 ◎
-- qt6-qtspeech-6.11.3nb3 ○
+- qt6-qtspeech-6.11.3nb4 ○
 - qt6-qtsvg-6.11.3nb3 △
-- qt6-qttools-6.11.3nb3 △
+- qt6-qttools-6.11.3nb4 △
 - qt6-qttranslations-6.11.3nb3 ◎
 - qt6-qtwebchannel-6.11.3nb3
 - qt6-qtwebsockets-6.11.3nb3 ◎
@@ -633,20 +633,20 @@ Please note that this list is currently under construction and is not complete.
 - scala-2.13.10　※Although it is configured to be unbuildable by default, it can be built using the same approach as that used for Kotlin builds.
 - scdoc-1.11.5　◎
 - serd-0.32.10        □
-- shared-mime-info-2.4nb12 □
+- shared-mime-info-2.4nb13 □
 - smalltalk-3.2.5nb54  ○
 - smpeg-0.4.5nb1      △
 - sonic-0.0.0.225 ◎
 - sord-0.16.22nb4     □
 - soundtouch-2.3.1    ◎
 - spdlog-1.17.0       △
-- speech-dispatcher-0.12.1nb7    ○
+- speech-dispatcher-0.12.1nb8    ○
 - speex-1.2.1         ◎
 - speexdsp-1.2.1         ◎
 - sqlite3-3.55.0     ◎
 - squeak-vm-4.10.2.2614nb41
 - sratom-0.6.22nb2    □
-- suil-0.10.26nb7     □
+- suil-0.10.26nb8     □
 - suitesparse-7.14.1  △
 - swig-1.3.38nb4      ◎
 - swig3-3.0.12nb5    ◎
@@ -780,6 +780,6 @@ Please note that this list is currently under construction and is not complete.
 - zeromq-4.3.5nb1     △
 - zig-0.17.1nb1          ○
 - zip-3.0nb3          △
-- zix-0.8.2nb4        □
+- zix-0.8.2nb5        □
 - zstd-1.6.0       ◎
 - zziplib-0.13.80     ◎
