@@ -1,0 +1,43 @@
+--- CMakeLists.txt.orig	2026-12-22 00:05:33.431489024 +0000
++++ CMakeLists.txt	2026-12-22 00:08:43.292814848 +0000
+@@ -375,6 +375,11 @@
+ endif ( HAS_LIBM )
+ 
+ set ( LIBFLUID_LIBS ${MATH_LIBRARY} )
++
++# Haiku requires libnetwork for BSD socket functions.
++if ( CMAKE_SYSTEM_NAME STREQUAL "Haiku" AND enable-network )
++    list ( APPEND LIBFLUID_LIBS "network" )
++endif ()
+ if (NOT ((CMAKE_SYSTEM_NAME MATCHES "SunOS") OR (osal STREQUAL "embedded")))
+   # Check for threads and math
+   find_package ( Threads REQUIRED )
+@@ -558,7 +563,13 @@
+     if ( TARGET Threads::Threads )
+         list( APPEND CMAKE_REQUIRED_LIBRARIES Threads::Threads )
+     endif ()
+-    check_cxx_source_compiles( "#include <condition_variable>
++    if(CMAKE_SYSTEM_NAME STREQUAL "Haiku")
++    set(_FLUIDSYNTH_SAVED_POSITION_INDEPENDENT_CODE
++        "${CMAKE_POSITION_INDEPENDENT_CODE}")
++    set(CMAKE_POSITION_INDEPENDENT_CODE OFF)
++endif()
++
++check_cxx_source_compiles( "#include <condition_variable>
+     #include <mutex>
+     #include <thread>
+     int main() {
+@@ -567,6 +578,13 @@
+         std::thread t([]{});
+         t.join();
+     }" HAVE_CXX_THREAD_PRIMITIVES )
++
++if(CMAKE_SYSTEM_NAME STREQUAL "Haiku")
++    set(CMAKE_POSITION_INDEPENDENT_CODE
++        "${_FLUIDSYNTH_SAVED_POSITION_INDEPENDENT_CODE}")
++    unset(_FLUIDSYNTH_SAVED_POSITION_INDEPENDENT_CODE)
++endif()
++
+     set( CMAKE_REQUIRED_LIBRARIES ${CMAKE_REQUIRED_LIBRARIES_SAVE} )
+     if ( NOT HAVE_CXX_THREAD_PRIMITIVES )
+         message ( FATAL_ERROR "Your compiler does not support C++11 threading primitives "
