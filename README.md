@@ -436,6 +436,7 @@ Please note that this list is currently under construction and is not complete.
 - p5-libwww-6.83nb1   
 - pango-1.58.3nb1     △
 - pangomm-2.46.5nb4   □
+- patchelf-0.19.3nb2 ◎
 - pax-20210219
 - pcaudiolib-1.3nb7 ◎
 - pcre-8.45           ◎
