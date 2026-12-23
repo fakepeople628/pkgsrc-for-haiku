@@ -278,7 +278,7 @@ Please note that this list is currently under construction and is not complete.
 - libopusenc-0.3      
 - libpaper-2.2.8
 - libpsl-0.23.3     ◎
-- libproxy-0.5.12nb9  △
+- libproxy-0.5.12nb9  ○
 - libsamplerate-0.2.2nb6
 - libsecret-0.20.5nb8 ○
 - libsigc++-2.10.8nb1 △
