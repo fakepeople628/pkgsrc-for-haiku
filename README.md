@@ -88,7 +88,7 @@ Please note that this list is currently under construction and is not complete.
 - double-conversion-3.4.0 ◎
 - doxygen-1.18.0nb6   ◎
 - enca-1.22           ◎
-- enchant2-2.8.22nb1 ◎
+- enchant2-2.8.22nb2 ◎
 - enet-1.3.18        ◎
 - espeak-ng-1.52.0nb8 △
 - exiv2-0.28.9        △
@@ -156,7 +156,7 @@ Please note that this list is currently under construction and is not complete.
 - gpgmepp-2.1.0       ◎
 - graphite2-1.3.15    ◎
 - graphviz-16.1.0nb3     △
-- grep-3.12nb5        ◎
+- grep-3.12nb6        ◎
 - groff-1.24.1nb4     ◎
 - gsettings-desktop-schemas-50.1nb5 △
 - gsl-2.9             ◎
@@ -168,9 +168,9 @@ Please note that this list is currently under construction and is not complete.
 - gtar-1.35           ◎
 - gtar-base-1.35      △
 - gtar-info-1.35      ◎
-- gtk2+-2.24.33nb43   △
-- gtk3+-3.24.52nb7    △
-- gtkmm-2.24.5nb33    □
+- gtk2+-2.24.33nb44   △
+- gtk3+-3.24.52nb8    △
+- gtkmm-2.24.5nb34    □
 - gts-0.7.6nb12       ◎
 - gumbo-parser-0.14.1 ◎
 - harfbuzz-15.2.0nb2     ○
@@ -278,7 +278,7 @@ Please note that this list is currently under construction and is not complete.
 - libopusenc-0.3      
 - libpaper-2.2.8
 - libpsl-0.23.3     ◎
-- libproxy-0.5.12nb8  △
+- libproxy-0.5.12nb9  △
 - libsamplerate-0.2.2nb6
 - libsecret-0.20.5nb8 ○
 - libsigc++-2.10.8nb1 △
@@ -347,7 +347,7 @@ Please note that this list is currently under construction and is not complete.
 - naev-0.12.6nb16    △
 - nas-1.9.4nb1 △
 - nasm-3.02          
-- nativefiledialog-extended-1.4.1nb2 △
+- nativefiledialog-extended-1.4.1nb3 △
 - nbpatch-20151107    
 - ncurses-6.6         ◎
 - netpbm-11.02.09nb9  △
@@ -543,7 +543,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-python-socks-3.2.2 ◎
 - py314-qdarkstyle-3.2.3 ◎
 - py314-qrcode-8.2nb1
-- py314-qt6-6.11.0nb9
+- py314-qt6-6.11.0nb10
 - py314-qt-builder-1.19.1 ◎
 - py314-qtpy-2.4.3 ◎
 - py314-rdflib-7.6.0  
@@ -598,7 +598,7 @@ Please note that this list is currently under construction and is not complete.
 - python314-3.14.11nb1   ○
 - qrencode-4.1.1      ◎
 - qt6-qt5compat-6.11.3nb4
-- qt6-qtbase-6.11.3nb2   △
+- qt6-qtbase-6.11.3nb3   △
 - qt6-qtcharts-6.11.3nb4
 - qt6-qtconnectivity-6.11.3nb4
 - qt6-qtdeclarative-6.11.3nb4 △
@@ -613,15 +613,15 @@ Please note that this list is currently under construction and is not complete.
 - qt6-qtremoteobjects-6.11.3nb4
 - qt6-qtscxml-6.11.3nb4
 - qt6-qtsensors-6.11.3nb4 ◎
-- qt6-qtserialport-6.11.3nb3
+- qt6-qtserialport-6.11.3nb4
 - qt6-qtshadertools-6.11.3nb4 ◎
 - qt6-qtspeech-6.11.3nb4 ○
 - qt6-qtsvg-6.11.3nb4 △
 - qt6-qttools-6.11.3nb4 △
-- qt6-qttranslations-6.11.3nb3 ◎
-- qt6-qtwebchannel-6.11.3nb3
+- qt6-qttranslations-6.11.3nb4 ◎
+- qt6-qtwebchannel-6.11.3nb4
 - qt6-qtwebsockets-6.11.3nb4 ◎
-- raptor2-2.0.16nb20  △
+- raptor2-2.0.16nb21  △
 - raqm-0.11.0nb5      ○□
 - re2c-4.6            ◎
 - readline-8.3nb1     ◎
@@ -637,7 +637,7 @@ Please note that this list is currently under construction and is not complete.
 - smalltalk-3.2.5nb55  ○
 - smpeg-0.4.5nb1      △
 - sonic-0.0.0.225 ◎
-- sord-0.16.22nb4     □
+- sord-0.16.22nb5     □
 - soundtouch-2.3.1    ◎
 - spdlog-1.17.0       △
 - speech-dispatcher-0.12.1nb8    ○
@@ -752,7 +752,7 @@ Please note that this list is currently under construction and is not complete.
 - vulkan-headers-1.4.363.0 
 - wavpack-5.9.0      △
 - web2c-2026nb5       ◎
-- wxGTK30-3.0.5.1nb29 ○
+- wxGTK30-3.0.5.1nb30 ○
 - x264-20250608      ◎
 - x265-4.2nb1         ◎
 - xcb-proto-1.17.0nb7 ◎
