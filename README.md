@@ -16,16 +16,16 @@ Please note that this list is currently under construction and is not complete.
 ### Package List
 
 - CUnit-2.1.3nb1     ◎
-- ImageMagick-7.1.2.21nb11 ◎
+- ImageMagick-7.1.2.21nb12 ◎
 - LuaJIT2-2.1.1713773202nb1 ◎
 - MesaLib-21.3.9nb5   △
 - OpenJPH-0.33.0 ◎
 - SDL-1.2.15nb53     △
 - SDL2-2.32.10nb9     ○
-- SDL2_gfx-1.0.4nb18  ◎
-- SDL2_image-2.6.3nb13 ◎
+- SDL2_gfx-1.0.4nb19  ◎
+- SDL2_image-2.6.3nb14 ◎
 - SDL2_mixer-2.8.2nb7 △
-- SDL2_ttf-2.24.0nb6  ◎
+- SDL2_ttf-2.24.0nb7  ◎
 - SDL_gfx-2.0.26nb1 ◎
 - SDL_image-1.2.12nb16 ◎
 - SDL_mixer-1.2.12nb9 △
@@ -34,10 +34,10 @@ Please note that this list is currently under construction and is not complete.
 - SDL_sound-1.0.3nb9  ◎
 - SDL_ttf-2.0.11nb7   ◎
 - alsa-lib-1.2.16.1  △
-- amnesia-tdd-0.3.3nb8 △
+- amnesia-tdd-0.3.3nb9 △
 - ardour-8.10.0nb22   ※The installation was successful, but it does not work properly, so I am creating an additional patch.
 - argp-1.5.0nb2     □
-- asc-2.6.1.0nb46     △
+- asc-2.6.1.0nb47     △
 - asciidoc-10.2.1nb7  ◎
 - assimp-6.0.6        ◎
 - at-spi2-core-2.62.1nb3 □
@@ -46,11 +46,11 @@ Please note that this list is currently under construction and is not complete.
 - autoconf213-2.13nb11  ◎
 - autoconf-2.73       ◎
 - automake-1.20       ◎
-- avahi-0.8nb12　○
+- avahi-0.8nb13　○
 - bash-5.3.20         △
 - binutils-2.47　◎
 - bison-3.8.2nb1      ◎
-- bitcoin-32.1nb2     ○
+- bitcoin-32.1nb3     ○
 - blas-3.12.1         △
 - bmake-20240909      ◎
 - boehm-gc-8.2.12　◎
@@ -62,10 +62,10 @@ Please note that this list is currently under construction and is not complete.
 - brotli-1.2.1        ◎
 - bsdtar-3.8.11       △
 - bzip2-1.0.8         ◎
-- cairo-1.18.6nb3     △□
-- cairomm-1.14.6nb4   □
+- cairo-1.18.6nb4     △□
+- cairomm-1.14.6nb5   □
 - capnproto-1.5.0    ◎
-- cataclysm-dda-sdl-0.F.2nb19 △
+- cataclysm-dda-sdl-0.F.2nb20 △
 - cglm-0.9.4          △□
 - check-0.15.2        ◎
 - clang-22.1.8nb3     ◎
@@ -77,8 +77,8 @@ Please note that this list is currently under construction and is not complete.
 - cwrappers-20220403  △
 - dav1d-1.5.4         ◎
 - db4-4.8.30nb1       ◎
-- dbus-1.16.6nb1      ○
-- dbus-python-common-1.5.0nb1  ◎
+- dbus-1.16.6nb2      ○
+- dbus-python-common-1.5.0nb2  ◎
 - devIL-1.7.8nb21  △
 - digest-20220214     ◎
 - docbook-xml-4.5    ◎
@@ -93,10 +93,10 @@ Please note that this list is currently under construction and is not complete.
 - espeak-ng-1.52.0nb8 △
 - exiv2-0.28.9        △
 - expat-2.11.0       ◎
-- fastfetch-2.72.0nb2 △
-- ffmpeg4-4.4.9nb1    △
-- ffmpeg7-7.1.6nb1    △
-- ffmpeg8-8.1.4nb1    △
+- fastfetch-2.72.0nb3 △
+- ffmpeg4-4.4.9nb2    △
+- ffmpeg7-7.1.6nb2    △
+- ffmpeg8-8.1.4nb2    △
 - fftw-3.3.11        ◎
 - fifechan-0.1.5nb19 ◎
 - fifengine-0.4.2nb41 △
@@ -112,24 +112,24 @@ Please note that this list is currently under construction and is not complete.
 - freeglut-3.6.0nb2  △
 - freetype2-2.15.0    ◎
 - fribidi-1.0.18      ◎
-- frozen-bubble-2.2.1.0.20170702nb1    △
+- frozen-bubble-2.2.1.0.20170702nb2    △
 - ftgl-2.1.3rc5nb2    ◎
 - game-music-emu-0.6.6 ◎
 - gcc14-14.3.0nb3     ○
 - gcc15-15.3.0nb2     ○
 - gcc16-16.2.0nb1     ○
 - gcem-1.18.0         ◎
-- gd-2.3.3nb21        ◎
+- gd-2.3.3nb22        ◎
 - gdbm-1.26           ◎
 - gdbm_compat-1.26   ◎
 - gdbus-codegen-2.90.2 ◎
-- gdk-pixbuf2-2.44.8nb4 □
+- gdk-pixbuf2-2.44.8nb5 □
 - getopt-1.1.6nb1     ◎
 - gettext-lib-1.0     ◎
 - gettext-tools-1.0　◎
 - gforth-0.7.3nb10　×　※Attempting a build carries the risk of corrupting BFS data. For details, please see https://discuss.haiku-os.org/t/pkgsrc-ports-for-haiku/20443/51.
-- ghostscript-9.05nb53 ◎
-- ghostscript-agpl-10.08.1nb1 △
+- ghostscript-9.05nb54 ◎
+- ghostscript-agpl-10.08.1nb2 △
 - ghostscript-fonts-8.11nb3 ◎
 - giflib-6.1.3        ◎
 - git-base-2.56.1nb1 ○
@@ -139,14 +139,14 @@ Please note that this list is currently under construction and is not complete.
 - glib2-2.90.2nb2        ○
 - glib2-introspection-2.90.2nb2 △
 - glib2-tools-2.90.2  ◎
-- glib-networking-2.90.1nb2 ○
+- glib-networking-2.90.1nb3 ○
 - glibmm-2.66.10nb4   △
 - glpk-5.0            ◎
 - glu-9.0.3           △
 - gmp-6.3.0           ◎
 - gnucobol-3.2nb9     ○
-- gnunet-0.21.1nb21   ○
-- gnunet-gtk-0.21.0nb28 ※Although the installation was successful, it does not work standalone due to compatibility between Haiku's HaiWay and pkgsrc version of Wayland. Can be activated via Broadway.
+- gnunet-0.21.1nb22   ○
+- gnunet-gtk-0.21.0nb29 ※Although the installation was successful, it does not work standalone due to compatibility between Haiku's HaiWay and pkgsrc version of Wayland. Can be activated via Broadway.
 - gnupg2-2.5.25    △
 - gnutls-3.8.14    △
 - gobject-introspection-1.86.0nb8 △
@@ -155,26 +155,26 @@ Please note that this list is currently under construction and is not complete.
 - gpgme-2.3.1         ◎
 - gpgmepp-2.1.0       ◎
 - graphite2-1.3.15    ◎
-- graphviz-16.1.0nb2     △
+- graphviz-16.1.0nb3     △
 - grep-3.12nb5        ◎
 - groff-1.24.1nb4     ◎
-- gsettings-desktop-schemas-50.1nb4 △
+- gsettings-desktop-schemas-50.1nb5 △
 - gsl-2.9             ◎
-- gst-plugins1-bad-1.28.9nb1　□△
-- gst-plugins1-base-1.28.9nb1 △
-- gst-plugins1-good-1.28.9nb2 △
-- gst-plugins1-libav-1.28.9nb1 ◎
-- gstreamer1-1.28.9nb1  ◎
+- gst-plugins1-bad-1.28.9nb2　□△
+- gst-plugins1-base-1.28.9nb2 △
+- gst-plugins1-good-1.28.9nb3 △
+- gst-plugins1-libav-1.28.9nb2 ◎
+- gstreamer1-1.28.9nb2  ◎
 - gtar-1.35           ◎
 - gtar-base-1.35      △
 - gtar-info-1.35      ◎
 - gtk2+-2.24.33nb43   △
 - gtk3+-3.24.52nb7    △
 - gtkmm-2.24.5nb33    □
-- gts-0.7.6nb11       ◎
+- gts-0.7.6nb12       ◎
 - gumbo-parser-0.14.1 ◎
-- harfbuzz-15.2.0nb1     ○
-- harfbuzz-icu-15.2.0nb1     ◎
+- harfbuzz-15.2.0nb2     ○
+- harfbuzz-icu-15.2.0nb2     ◎
 - help2man-1.49.3     ◎
 - hicolor-icon-theme-0.18 ◎
 - hunspell-1.7.6 ◎
@@ -229,17 +229,17 @@ Please note that this list is currently under construction and is not complete.
 - libao-1.2.2　◎
 - libaom-3.15.3       
 - libarchive-3.8.11  △
-- libass-0.17.5nb4    ◎
+- libass-0.17.5nb5    ◎
 - libassuan-3.0.2　△
 - libatomic_ops-7.10.0　◎
-- libavif-1.4.2nb4    ◎
+- libavif-1.4.2nb5    ◎
 - libb2-0.98.1nb1     
 - libbind-6.0nb1      △
 - libbluray-1.5.0nb1     ○□
 - libcares-1.34.9     
-- libcups-2.4.21nb1      △
+- libcups-2.4.21nb2      △
 - libdaemon-0.14nb2　◎
-- libde265-1.1.3nb4   △
+- libde265-1.1.3nb5   △
 - libdeflate-1.27　◎
 - libduktape-2.7.0    
 - libepoxy-1.5.10nb2  △
@@ -263,7 +263,7 @@ Please note that this list is currently under construction and is not complete.
 - libjxl-0.13.0 ◎
 - libksba-1.9.1      ◎
 - liblo-0.31nb1       △
-- liblqr-0.4.3nb5     ◎
+- liblqr-0.4.3nb6     ◎
 - liblrdf-0.6.1nb26   △
 - libltc-1.3.1        
 - libltdl-2.4.7       
@@ -272,7 +272,7 @@ Please note that this list is currently under construction and is not complete.
 - libmpeg2-0.5.1     
 - libmysofa-1.3.5     △
 - libnbcompat-20251029
-- libnotify-0.8.4nb11    ○□
+- libnotify-0.8.4nb12    ○□
 - libogg-1.3.6       
 - libopus-1.6.1nb1    
 - libopusenc-0.3      
@@ -280,7 +280,7 @@ Please note that this list is currently under construction and is not complete.
 - libpsl-0.23.3     ◎
 - libproxy-0.5.12nb8  △
 - libsamplerate-0.2.2nb6
-- libsecret-0.20.5nb7 ○
+- libsecret-0.20.5nb8 ○
 - libsigc++-2.10.8nb1 △
 - libsigsegv-2.14 ◎
 - libsmf-1.3nb12      ◎
@@ -319,7 +319,7 @@ Please note that this list is currently under construction and is not complete.
 - lua51-5.1.5nb3      ◎
 - lua52-5.2.4nb1      ◎
 - lua54-5.4.9         ◎
-- luatex-1.24.0nb4    △
+- luatex-1.24.0nb5    △
 - lv2-1.18.10nb21     △
 - lz4-1.11.1          ◎
 - lzip-1.26          ◎
@@ -329,7 +329,7 @@ Please note that this list is currently under construction and is not complete.
 - mandoc-1.14.6nb3    ◎
 - mbrola-3.3    ◎
 - md4c-0.5.3         ◎
-- megaglest-3.13.0nb60 ○
+- megaglest-3.13.0nb61 ○
 - megaglest-data-3.13.0 ◎
 - meson-1.12.1nb1     ◎
 - metis-5.2.1         ◎
@@ -344,7 +344,7 @@ Please note that this list is currently under construction and is not complete.
 - mpfi-1.5.4          
 - mpfr-4.2.1          
 - mpg123-1.34.0      △
-- naev-0.12.6nb15    △
+- naev-0.12.6nb16    △
 - nas-1.9.4nb1 △
 - nasm-3.02          
 - nativefiledialog-extended-1.4.1nb2 △
@@ -451,12 +451,12 @@ Please note that this list is currently under construction and is not complete.
 - pkgchkxx-0.3.5  △
 - pkgconf-3.0.11      ◎
 - png-1.6.59         ◎
-- poppler-26.06.0nb7  △
-- poppler-cpp-26.06.0nb6 
+- poppler-26.06.0nb8  △
+- poppler-cpp-26.06.0nb7 
 - ptexenc-1.5.2
 - pulseaudio-17.0nb11  ○□
 - py314-OpenSSL-26.5.1 ◎
-- py314-Pillow-13.0.0nb1 ◎
+- py314-Pillow-13.0.0nb2 ◎
 - py314-Socks-1.7.1nb2 ◎
 - py314-aiodns-4.0.4  ◎
 - py314-aiohappyeyeballs-2.7.1 ◎
@@ -487,7 +487,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-cryptography-3.3.2nb8 ◎
 - py314-cryptography-51.0.1  △
 - py314-cython-3.3.2  ◎
-- py314-dbus-1.5.0nb1  ○
+- py314-dbus-1.5.0nb2  ○
 - py314-dns-2.9.2  ◎
 - py314-docutils-0.23.1 ◎
 - py314-ecdsa-0.19.2  ◎
@@ -547,7 +547,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-qt-builder-1.19.1 ◎
 - py314-qtpy-2.4.3 ◎
 - py314-rdflib-7.6.0  
-- py314-renpy-8.5.3nb5 △
+- py314-renpy-8.5.3nb6 △
 - py314-requests-2.34.2 
 - py314-roman_numerals-4.1.0 
 - py314-rsa-4.9.1nb1  
@@ -599,30 +599,30 @@ Please note that this list is currently under construction and is not complete.
 - qrencode-4.1.1      ◎
 - qt6-qt5compat-6.11.3nb4
 - qt6-qtbase-6.11.3nb2   △
-- qt6-qtcharts-6.11.3nb3
+- qt6-qtcharts-6.11.3nb4
 - qt6-qtconnectivity-6.11.3nb4
-- qt6-qtdeclarative-6.11.3nb3 △
-- qt6-qtimageformats-6.11.3nb3 △
-- qt6-qtlanguageserver-6.11.3nb3 ◎
-- qt6-qtlocation-6.11.3nb3
-- qt6-qtmultimedia-6.11.3nb3　□
-- qt6-qtnetworkauth-6.11.3nb3
-- qt6-qtpositioning-6.11.3nb3
-- qt6-qtquick3d-6.11.3nb3 △
-- qt6-qtquicktimeline-6.11.3nb3 ◎
-- qt6-qtremoteobjects-6.11.3nb3
-- qt6-qtscxml-6.11.3nb3
-- qt6-qtsensors-6.11.3nb3 ◎
+- qt6-qtdeclarative-6.11.3nb4 △
+- qt6-qtimageformats-6.11.3nb4 △
+- qt6-qtlanguageserver-6.11.3nb4 ◎
+- qt6-qtlocation-6.11.3nb4
+- qt6-qtmultimedia-6.11.3nb4　□
+- qt6-qtnetworkauth-6.11.3nb4
+- qt6-qtpositioning-6.11.3nb4
+- qt6-qtquick3d-6.11.3nb4 △
+- qt6-qtquicktimeline-6.11.3nb4 ◎
+- qt6-qtremoteobjects-6.11.3nb4
+- qt6-qtscxml-6.11.3nb4
+- qt6-qtsensors-6.11.3nb4 ◎
 - qt6-qtserialport-6.11.3nb3
-- qt6-qtshadertools-6.11.3nb3 ◎
+- qt6-qtshadertools-6.11.3nb4 ◎
 - qt6-qtspeech-6.11.3nb4 ○
-- qt6-qtsvg-6.11.3nb3 △
+- qt6-qtsvg-6.11.3nb4 △
 - qt6-qttools-6.11.3nb4 △
 - qt6-qttranslations-6.11.3nb3 ◎
 - qt6-qtwebchannel-6.11.3nb3
-- qt6-qtwebsockets-6.11.3nb3 ◎
+- qt6-qtwebsockets-6.11.3nb4 ◎
 - raptor2-2.0.16nb20  △
-- raqm-0.11.0nb4      ○□
+- raqm-0.11.0nb5      ○□
 - re2c-4.6            ◎
 - readline-8.3nb1     ◎
 - rhash-1.4.7nb1　◎
@@ -634,7 +634,7 @@ Please note that this list is currently under construction and is not complete.
 - scdoc-1.11.5　◎
 - serd-0.32.10        □
 - shared-mime-info-2.4nb13 □
-- smalltalk-3.2.5nb54  ○
+- smalltalk-3.2.5nb55  ○
 - smpeg-0.4.5nb1      △
 - sonic-0.0.0.225 ◎
 - sord-0.16.22nb4     □
@@ -651,7 +651,7 @@ Please note that this list is currently under construction and is not complete.
 - swig-1.3.38nb4      ◎
 - swig3-3.0.12nb5    ◎
 - taglib-2.3.2        ◎
-- taisei-1.4.2nb12    ○
+- taisei-1.4.2nb13    ○
 - tcl-8.6.18 ◎
 - tdb-1.4.16 △
 - tex-amsfonts-3.04nb1 ◎
@@ -744,14 +744,14 @@ Please note that this list is currently under construction and is not complete.
 - unzip-6.0nb11 ○
 - urw-fonts-2.0nb1    ◎
 - utf8-cpp-5.0.1      ◎
-- vala-0.56.19nb4     ◎
-- valyriatear-1.1.0nb20 △
+- vala-0.56.19nb5     ◎
+- valyriatear-1.1.0nb21 △
 - vamp-plugin-sdk-2.10.0nb5 
 - violetland-0.5nb28  ※The installation was successful, but it does not work properly, so I am creating an additional patch.
 - vlang-0.4.8　○
 - vulkan-headers-1.4.363.0 
 - wavpack-5.9.0      △
-- web2c-2026nb4       ◎
+- web2c-2026nb5       ◎
 - wxGTK30-3.0.5.1nb29 ○
 - x264-20250608      ◎
 - x265-4.2nb1         ◎
@@ -776,7 +776,7 @@ Please note that this list is currently under construction and is not complete.
 - xz-5.8.5            ◎
 - yasm-1.3.0          ◎
 - yyjson-0.13.0       ◎
-- zbar-0.23.93nb22     △
+- zbar-0.23.93nb23     △
 - zeromq-4.3.5nb1     △
 - zig-0.17.1nb1          ○
 - zip-3.0nb3          △
