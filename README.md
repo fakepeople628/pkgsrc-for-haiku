@@ -93,7 +93,7 @@ Please note that this list is currently under construction and is not complete.
 - espeak-ng-1.52.0nb8 △
 - exiv2-0.28.9        △
 - expat-2.11.0       ◎
-- fastfetch-2.72.0nb3 △
+- fastfetch-2.72.0nb3 ○
 - ffmpeg4-4.4.9nb2    △
 - ffmpeg7-7.1.6nb2    △
 - ffmpeg8-8.1.4nb2    △
