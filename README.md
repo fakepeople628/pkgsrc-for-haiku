@@ -123,7 +123,7 @@ Please note that this list is currently under construction and is not complete.
 - gdbm-1.26           ◎
 - gdbm_compat-1.26   ◎
 - gdbus-codegen-2.90.2 ◎
-- gdk-pixbuf2-2.44.8nb5 □
+- gdk-pixbuf2-2.44.8nb5 ○
 - getopt-1.1.6nb1     ◎
 - gettext-lib-1.0     ◎
 - gettext-tools-1.0　◎
