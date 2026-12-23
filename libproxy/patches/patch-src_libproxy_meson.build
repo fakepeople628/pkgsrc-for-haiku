@@ -1,0 +1,42 @@
+$NetBSD: patch-src_libproxy_meson.build,v 1.1 2023/08/22 17:45:20 schmonz Exp $
+
+Generate .gir using the built libraries, even if an earlier version is
+already installed. Fixes update builds on macOS when e.g. new symbols
+are introduced.
+
+--- src/libproxy/meson.build.orig	2023-07-07 16:27:52.000000000 +0000
++++ src/libproxy/meson.build
+@@ -85,6 +85,25 @@
+     '--quiet',
+   ]
+ 
++  gir_env = environment()
++  gir_env.set(
++    'DYLD_LIBRARY_PATH',
++    meson.project_build_root() + '/src/libproxy'
++  )
++
++  if host_machine.system() == 'haiku'
++    gir_env.set(
++      'LIBRARY_PATH',
++      meson.project_build_root() + '/src/libproxy',
++      meson.project_build_root() + '/src/backend',
++      get_option('prefix') + '/lib',
++      '/boot/system/non-packaged/lib',
++      '/boot/system/lib',
++      '/boot/system/develop/lib',
++      separator: ':',
++    )
++  endif
++
+   libproxy_gir = gnome.generate_gir(
+     libproxy,
+     sources: libproxy_headers + libproxy_sources,
+@@ -98,6 +117,7 @@
+     install: true,
+     install_dir_gir: girdir,
+     install_dir_typelib: typelibdir,
++    env: gir_env,
+     extra_args: libproxy_gir_extra_args,
+   )
+ 

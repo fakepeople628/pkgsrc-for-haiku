@@ -1,0 +1,12 @@
+--- docs/meson.build.orig	2026-12-23 04:25:33.028049408 +0000
++++ docs/meson.build	2026-12-23 04:26:07.015466496 +0000
+@@ -32,6 +32,9 @@
+     'generate',
+     '--quiet',
+     '--add-include-path=@0@'.format(meson.current_source_dir() + '/src'),
++    '--add-include-path=@0@'.format(
++      join_paths(get_option('prefix'), get_option('datadir'), 'gir-1.0')
++    ),
+     '--config=@INPUT0@',
+     '--output-dir=@OUTPUT@',
+     '--no-namespace-dir',
