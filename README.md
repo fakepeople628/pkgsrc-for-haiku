@@ -40,7 +40,7 @@ Please note that this list is currently under construction and is not complete.
 - asc-2.6.1.0nb47     △
 - asciidoc-10.2.1nb7  ◎
 - assimp-6.0.6        ◎
-- at-spi2-core-2.62.1nb3 □
+- at-spi2-core-2.62.1nb3 ○
 - atkmm-2.28.5nb5     ○□
 - aubio-0.4.9nb21     ◎
 - autoconf213-2.13nb11  ◎
