@@ -20,7 +20,7 @@ Please note that this list is currently under construction and is not complete.
 - LuaJIT2-2.1.1713773202nb1 ◎
 - MesaLib-21.3.9nb5   △
 - OpenJPH-0.33.0 ◎
-- SDL-1.2.15nb53     △
+- SDL-1.2.15nb53     ○
 - SDL2-2.32.10nb9     ○
 - SDL2_gfx-1.0.4nb19  ◎
 - SDL2_image-2.6.3nb14 ◎
