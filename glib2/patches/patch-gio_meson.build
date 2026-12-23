@@ -1,0 +1,45 @@
+$NetBSD: patch-gio_meson.build,v 1.12 2025/06/03 11:05:06 jperkin Exp $
+
+Do not use inotify on SunOS.
+
+--- gio/meson.build.orig	2025-06-03 10:43:41.187491613 +0000
++++ gio/meson.build
+@@ -18,7 +18,9 @@
+ 
+ gnetworking_h_nameser_compat_include = ''
+ 
+-if host_system not in ['windows', 'android']
++if host_system == 'haiku'
++  gnetworking_h_nameser_compat_include = '#include <arpa/nameser_compat.h>'
++elif host_system not in ['windows', 'android']
+   # Don't check for C_IN on Android since it does not define it in public
+   # headers, we define it ourselves wherever necessary
+   if not cc.compiles('''#include <sys/types.h>
+@@ -59,6 +61,9 @@
+     elif cc.links(res_query_test, args : '-lsocket', name : 'res_query() in -lsocket')
+       network_libs += [ cc.find_library('socket') ]
+       network_args += [ '-lsocket' ]
++    elif host_system == 'haiku' and cc.links(res_query_test, args : '-lnetwork', name : 'res_query() in -lnetwork')
++      network_libs += [ cc.find_library('network') ]
++      network_args += [ '-lnetwork' ]
+     else
+       error('Could not find res_query()')
+     endif
+@@ -70,7 +75,7 @@
+                    int main (int argc, char ** argv) {
+                      return socket(1, 2, 3);
+                    }'''
+-  if not cc.links(socket_test, name : 'socket()')
++    if not cc.links(socket_test, args : network_args, name : 'socket()')
+     if cc.links(socket_test, args : '-lsocket', name : 'socket() in -lsocket')
+       network_libs += [ cc.find_library('socket') ]
+       network_args += [ '-lsocket' ]
+@@ -826,7 +831,7 @@
+ 
+ file_monitor_backend = get_option('file_monitor_backend')
+ if file_monitor_backend == 'auto'
+-  if glib_conf.has('HAVE_SYS_INOTIFY_H') and have_func_inotify_init1
++  if glib_conf.has('HAVE_SYS_INOTIFY_H') and have_func_inotify_init1 and host_system != 'sunos'
+     file_monitor_backend = 'inotify'
+   elif have_func_kqueue and have_func_kevent
+     file_monitor_backend = 'kqueue'
