@@ -452,7 +452,7 @@ Please note that this list is currently under construction and is not complete.
 - pkgconf-3.0.11      ◎
 - png-1.6.59         ◎
 - poppler-26.06.0nb8  △
-- poppler-cpp-26.06.0nb7 
+- poppler-cpp-26.06.0nb7 ◎
 - ptexenc-1.5.2
 - pulseaudio-17.0nb11  ○□
 - py314-OpenSSL-26.5.1 ◎
