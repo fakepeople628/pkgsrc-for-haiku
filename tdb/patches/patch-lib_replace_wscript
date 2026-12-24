@@ -1,0 +1,39 @@
+--- lib/replace/wscript.orig	2026-12-24 07:06:32.750518272 +0000
++++ lib/replace/wscript	2026-12-24 07:12:15.035127296 +0000
+@@ -251,7 +251,7 @@
+                             freeaddrinfo
+                             gai_strerror
+                             socketpair''',
+-                            'socket nsl',
++                            'network socket nsl',
+                             headers='sys/socket.h netinet/in.h arpa/inet.h netdb.h')
+         conf.DEFINE('REPLACE_REQUIRES_LIBSOCKET_LIBNSL', 1)
+ 
+@@ -939,7 +939,11 @@
+     extra_libs = ''
+     if bld.CONFIG_SET('HAVE_LIBBSD'): extra_libs += ' bsd'
+     if bld.CONFIG_SET('HAVE_LIBRT'): extra_libs += ' rt'
+-    if bld.CONFIG_SET('REPLACE_REQUIRES_LIBSOCKET_LIBNSL'): extra_libs += ' socket nsl'
++    if bld.CONFIG_SET('REPLACE_REQUIRES_LIBSOCKET_LIBNSL'):
++        if sys.platform == 'haiku':
++            extra_libs += ' network'
++        else:
++            extra_libs += ' socket nsl'
+ 
+     if not bld.CONFIG_SET('HAVE_CLOSEFROM'):
+         REPLACE_HOSTCC_SOURCE += ' closefrom.c'
+@@ -989,12 +993,13 @@
+     bld.SAMBA_SUBSYSTEM('replace-test',
+                         source='''tests/testsuite.c tests/strptime.c
+                         tests/os2_delete.c tests/getifaddrs.c''',
+-                        deps='replace',
++                        deps='replace' + extra_libs,
+                         cflags=replace_test_cflags)
+ 
+     bld.SAMBA_BINARY('replace_testsuite',
+                      source='tests/main.c',
+                      deps='replace replace-test',
++                     ldflags='-lnetwork',
+                      install=False)
+ 
+     bld.SAMBA_BINARY('test_memset_explicit',
