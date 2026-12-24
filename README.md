@@ -109,7 +109,7 @@ Please note that this list is currently under construction and is not complete.
 - fmtlib-12.2.1      ◎
 - fontconfig-2.18.4   ◎
 - freecol-0.11.6      ◎
-- freeglut-3.6.0nb2  △
+- freeglut-3.6.0nb2  ○
 - freetype2-2.15.0    ◎
 - fribidi-1.0.18      ◎
 - frozen-bubble-2.2.1.0.20170702nb2    △
