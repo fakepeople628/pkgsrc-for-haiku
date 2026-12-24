@@ -264,7 +264,7 @@ Please note that this list is currently under construction and is not complete.
 - libksba-1.9.1      ◎
 - liblo-0.31nb1       △
 - liblqr-0.4.3nb6     ◎
-- liblrdf-0.6.1nb26   △
+- liblrdf-0.6.1nb26   ◎
 - libltc-1.3.1        
 - libltdl-2.4.7       
 - libmicrohttpd-1.0.3nb1 △
