@@ -653,7 +653,7 @@ Please note that this list is currently under construction and is not complete.
 - taglib-2.3.2        ◎
 - taisei-1.4.2nb13    ○
 - tcl-8.6.18 ◎
-- tdb-1.4.16 △
+- tdb-1.4.16 ○
 - tex-amsfonts-3.04nb1 ◎
 - tex-amsmath-2.17z   ◎
 - tex-atveryend-1.12  ◎
