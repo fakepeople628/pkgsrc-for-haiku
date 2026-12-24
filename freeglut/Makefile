@@ -1,0 +1,44 @@
+# $NetBSD: Makefile,v 1.42 2026/11/25 14:42:11 wiz Exp $
+
+DISTNAME=	freeglut-3.6.0
+PKGREVISION=	2
+CATEGORIES=	graphics
+MASTER_SITES=	${MASTER_SITE_SOURCEFORGE:=freeglut/}
+
+MAINTAINER=	pkgsrc-users@NetBSD.org
+HOMEPAGE=	https://freeglut.sourceforge.net/
+COMMENT=	Alternative to the OpenGL Utility Toolkit (GLUT) library
+LICENSE=	x11
+
+USE_LANGUAGES=	c c++
+USE_LIBTOOL=	yes
+
+CMAKE_CONFIGURE_ARGS+=	-DCMAKE_BUILD_TYPE="Release"
+CMAKE_CONFIGURE_ARGS+=	-DFREEGLUT_BUILD_DEMOS=OFF
+CMAKE_CONFIGURE_ARGS+=	-DFREEGLUT_REPLACE_GLUT=ON
+
+.include "../../mk/bsd.prefs.mk"
+
+.if ${OPSYS} == "Haiku"
+CMAKE_CONFIGURE_ARGS+=    -DFREEGLUT_GLES=ON
+.endif
+
+PKGCONFIG_OVERRIDE=	freeglut.pc.in
+
+SUBST_CLASSES+=		unbl3
+SUBST_STAGE.unbl3=	post-build
+SUBST_FILES.unbl3=	${CMAKE_BUILD_DIR}/CMakeFiles/Export/*/*.cmake
+SUBST_SED.unbl3=	-e 's,${BUILDLINK_DIR},${PREFIX},g'
+SUBST_MESSAGE.unbl3=	Fix paths to buildlink directories in installed files.
+
+# Install pkg-config compatibility files for GLES.
+post-install:
+	${INSTALL_DATA} ${DESTDIR}${PREFIX}/lib/pkgconfig/freeglut-gles.pc ${DESTDIR}${PREFIX}/lib/pkgconfig/glut.pc
+	${INSTALL_DATA} ${DESTDIR}${PREFIX}/lib/pkgconfig/freeglut-gles.pc ${DESTDIR}${PREFIX}/lib/pkgconfig/freeglut.pc
+
+.include "options.mk"
+.include "../../devel/cmake/build.mk"
+.include "../../mk/mesa.buildlink3.mk"
+.include "../../graphics/glu/buildlink3.mk"
+.include "../../mk/dlopen.buildlink3.mk"
+.include "../../mk/bsd.pkg.mk"
