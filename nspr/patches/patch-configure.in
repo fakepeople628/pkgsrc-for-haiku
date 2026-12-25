@@ -1,0 +1,30 @@
+$NetBSD$
+
+Add Haiku support.
+
+--- nspr/configure.in.orig
++++ nspr/configure.in
+@@ -1814,6 +1814,14 @@
+     OS_LIBS="$OS_LIBS $_librt"
+     ;;
+ 
++*-haiku*)
++    AC_DEFINE(XP_UNIX)
++    AC_DEFINE(HAIKU)
++    MDCPUCFG_H=_linux.cfg
++    MKSHLIB='$(CC) $(DSO_LDOPTS) -o $@'
++    DSO_CFLAGS=-fPIC
++    DSO_LDOPTS='-shared'
++    ;;
+ *)
+     AC_DEFINE(XP_UNIX)
+     ;;
+@@ -1939,7 +1947,7 @@
+ esac
+ 
+ case "$target_os" in
+-darwin*|redox*)
++haiku*|*-haiku*|darwin*|redox*)
+     _HAVE_PTHREADS=1
+     ;;
+ *)

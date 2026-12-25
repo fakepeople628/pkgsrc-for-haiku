@@ -1,0 +1,13 @@
+$NetBSD$
+
+Use the Haiku AF_INET6 value.
+
+--- nspr/pr/include/md/_linux.cfg.orig
++++ nspr/pr/include/md/_linux.cfg
+@@ -19,3 +19,5 @@
+-#ifdef __FreeBSD_kernel__
++#ifdef __HAIKU__
++#define PR_AF_INET6 5  /* same as AF_INET6 */
++#elif defined(__FreeBSD_kernel__)
+ #define PR_AF_INET6 28  /* same as AF_INET6 */
+ #elif defined(__GNU__)

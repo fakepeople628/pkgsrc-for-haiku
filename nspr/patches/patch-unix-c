@@ -1,0 +1,10 @@
+$NetBSD$
+
+Add Haiku socklen_t support.
+
+--- nspr/pr/src/md/unix/unix.c.orig
++++ nspr/pr/src/md/unix/unix.c
+@@ -31,1 +31,2 @@
+-#if defined(HAVE_SOCKLEN_T) || (defined(__GLIBC__) && __GLIBC__ >= 2)
++#if defined(HAVE_SOCKLEN_T) || (defined(__GLIBC__) && __GLIBC__ >= 2) \
++    || defined(HAIKU)
