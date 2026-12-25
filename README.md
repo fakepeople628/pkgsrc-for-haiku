@@ -356,7 +356,7 @@ Please note that this list is currently under construction and is not complete.
 - ninja-build-1.13.2  
 - noto-cjk-fonts-20240508 ◎
 - npth-1.8            
-- nspr-4.41nb1           △
+- nspr-4.41nb1           ○
 - nss-3.133           △
 - omega-0.90.4nb5 ○
 - openal-soft-1.25.2nb6 ◎
