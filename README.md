@@ -70,7 +70,7 @@ Please note that this list is currently under construction and is not complete.
 - check-0.15.2        ◎
 - clang-22.1.8nb3     ◎
 - clojure-1.12.5.1664　◎
-- cmake-4.5.1         △
+- cmake-4.5.1         ○
 - cmark-0.31.2        ◎
 - coreutils-9.12nb2   △
 - curl-8.24.0         ◎
