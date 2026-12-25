@@ -403,13 +403,14 @@ Please note that this list is currently under construction and is not complete.
 - p5-IO-CaptureOutput-1.1105nb7 
 - p5-IO-HTML-1.004nb6
 - p5-IO-Socket-INET6-2.73nb5 ◎
-- p5-IO-Socket-SSL-2.099nb2
+- p5-IO-Socket-SSL-2.099nb2 ◎
 - p5-IPC-System-Simple-1.30nb7 ◎
 - p5-Locale-Maketext-Lexicon-1.00nb12 ◎
 - p5-LWP-MediaTypes-6.05 
 - p5-MIME-Base32-1.303nb10
 - p5-Module-Build-0.42340nb4 ◎
-- p5-Module-Build-Tiny-0.053nb1 
+- p5-Module-Build-Tiny-0.053nb1
+- p5-Mozilla-CA-20261204 ◎
 - p5-Net-HTTP-6.24nb1
 - p5-Net-LibIDN-0.12nb18 ◎
 - p5-Net-SSLeay-2.00 △
