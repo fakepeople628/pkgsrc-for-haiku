@@ -1,0 +1,14 @@
+--- nspr/pr/src/Makefile.in.orig	2026-12-25 00:43:55.683409408 +0000
++++ nspr/pr/src/Makefile.in	2026-12-25 00:44:51.028573696 +0000
+@@ -101,6 +101,11 @@
+ 
+ EXTRA_LIBS += $(OS_LIBS)
+ 
++# Haiku requires libnetwork for socket functions.
++ifneq ($(filter Haiku,$(OS_ARCH) $(OS_TARGET)),)
++OS_LIBS += -lnetwork
++endif
++
+ #
+ # Define platform-dependent OBJS
+ #
