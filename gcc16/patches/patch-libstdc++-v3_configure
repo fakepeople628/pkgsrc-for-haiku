@@ -1,0 +1,11 @@
+--- libstdc++-v3/configure.orig	2026-12-24 06:38:22.338427904 +0000
++++ libstdc++-v3/configure	2026-12-24 06:39:00.124256256 +0000
+@@ -56408,7 +56408,7 @@
+   # Stuff in the actual top level.  Currently only used by libsupc++ to
+   # get unwind* headers from the libgcc dir.
+   #TOPLEVEL_INCLUDES='-I$(toplevel_srcdir)/libgcc -I$(toplevel_srcdir)/include'
+-  TOPLEVEL_INCLUDES='-I$(toplevel_srcdir)/libgcc'
++  TOPLEVEL_INCLUDES='-I$(toplevel_builddir)/libgcc -I$(toplevel_srcdir)/libgcc'
+ 
+   # Now, export this to all the little Makefiles....
+ 

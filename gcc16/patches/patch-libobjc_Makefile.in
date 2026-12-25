@@ -1,0 +1,12 @@
+--- libobjc/Makefile.in.orig	2026-12-23 23:24:19.504889344 +0000
++++ libobjc/Makefile.in	2026-12-23 23:25:06.487063552 +0000
+@@ -97,7 +97,8 @@
+ OBJC_BOEHM_GC_INCLUDES=@OBJC_BOEHM_GC_INCLUDES@
+ OBJC_BOEHM_GC_LIBS=@OBJC_BOEHM_GC_LIBS@
+ 
+-INCLUDES = -I$(srcdir)/$(MULTISRCTOP)../gcc \
++INCLUDES = -iquote $(MULTIBUILDTOP)../libgcc \
++  -I$(srcdir)/$(MULTISRCTOP)../gcc \
+   -I$(srcdir)/$(MULTISRCTOP)../gcc/config \
+   -I$(MULTIBUILDTOP)../../$(host_subdir)/gcc \
+   -I$(srcdir)/$(MULTISRCTOP)../libgcc \

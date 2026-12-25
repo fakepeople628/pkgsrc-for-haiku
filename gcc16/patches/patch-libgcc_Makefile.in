@@ -1,0 +1,11 @@
+--- libgcc/Makefile.in.orig	2026-12-23 23:15:13.613679104 +0000
++++ libgcc/Makefile.in	2026-12-23 23:16:01.798752768 +0000
+@@ -283,7 +283,7 @@
+ # subdirectory rather than in the source directory.
+ # -I$(@D) and -I$(srcdir)/$(@D) cause the subdirectory of the file
+ # currently being compiled, in both source trees, to be examined as well.
+-INCLUDES = -I. -I$(@D) -I$(gcc_objdir) \
++INCLUDES = -iquote . -I. -I$(@D) -I$(gcc_objdir) \
+ 	   -I$(srcdir) -I$(srcdir)/$(@D) -I$(srcdir)/../gcc \
+ 	   -I$(srcdir)/../include $(DECNUMINC)
+ 
