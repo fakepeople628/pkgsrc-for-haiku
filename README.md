@@ -402,6 +402,8 @@ Please note that this list is currently under construction and is not complete.
 - p5-HTTP-Negotiate-6.01nb15 
 - p5-IO-CaptureOutput-1.1105nb7 
 - p5-IO-HTML-1.004nb6
+- p5-IO-Socket-INET6-2.73nb5 ◎
+- p5-IO-Socket-SSL-2.099nb2
 - p5-IPC-System-Simple-1.30nb7 ◎
 - p5-Locale-Maketext-Lexicon-1.00nb12 ◎
 - p5-LWP-MediaTypes-6.05 
@@ -409,10 +411,13 @@ Please note that this list is currently under construction and is not complete.
 - p5-Module-Build-0.42340nb4 ◎
 - p5-Module-Build-Tiny-0.053nb1 
 - p5-Net-HTTP-6.24nb1
+- p5-Net-LibIDN-0.12nb18 ◎
+- p5-Net-SSLeay-2.00 △
 - p5-PadWalker-2.5nb6 ◎
 - p5-Pod-Coverage-0.23nb14 ◎
 - p5-Pod-Parser-1.67nb3 ◎
 - p5-SDL-2.548nb29     △
+- p5-Socket6-0.29nb8 △
 - p5-Sub-Identify-0.14nb10 ◎
 - p5-Sub-Uplevel-0.2800nb10 ◎
 - p5-SUPER-1.20190531nb7 ◎
