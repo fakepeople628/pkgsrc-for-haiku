@@ -1,0 +1,39 @@
+--- phsource/phonemes.orig	2024-12-12 13:28:01.000000000 +0000
++++ phsource/phonemes	2026-12-26 10:38:51.132907008 +0000
+@@ -1839,6 +1839,8 @@
+ phonemetable es base2
+ include ph_spanish
+ 
++phonemetable lfn es
++
+ phonemetable eu base2
+ include ph_basque
+ 
+@@ -1866,6 +1868,8 @@
+ phonemetable pt base2
+ include ph_pt_brazil
+ 
++phonemetable xex pt
++
+ phonemetable piqd base2
+ include ph_klingon
+ 
+@@ -1925,6 +1929,9 @@
+ phonemetable ia eo
+ include ph_interlingua
+ 
++phonemetable io eo
++include ph_ido
++
+ phonemetable jbo eo
+ include ph_lojban
+ 
+@@ -2027,6 +2034,8 @@
+ phonemetable hr sk
+ include ph_croatian
+ 
++phonemetable bs hr
++
+ phonemetable mk hr
+ include ph_macedonian
+ 
