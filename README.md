@@ -90,7 +90,7 @@ Please note that this list is currently under construction and is not complete.
 - enca-1.22           ◎
 - enchant2-2.8.22nb2 ◎
 - enet-1.3.18        ◎
-- espeak-ng-1.52.0nb8 △
+- espeak-ng-1.52.0nb8 ○
 - exiv2-0.28.9        △
 - expat-2.11.0       ◎
 - fastfetch-2.72.0nb3 ○
