@@ -11,8 +11,10 @@ LICENSE=	gnu-gpl-v3
 
 PLIST_VARS+=	flite
 
+.if ${OPSYS} == "Haiku"
 CMAKE_CONFIGURE_ARGS+=         -DFlite_INCLUDE_DIR:PATH=${PREFIX}/include
 CMAKE_CONFIGURE_ARGS+=         -DFlite_LIBRARY:FILEPATH=${PREFIX}/lib/libflite.a
+.endif
 
 .if ${OPSYS} == "Linux"
 CONFIGURE_ARGS+=	-no-flite
