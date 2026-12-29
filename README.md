@@ -610,16 +610,16 @@ Please note that this list is currently under construction and is not complete.
 - qt6-qtdeclarative-6.11.3nb4 △
 - qt6-qtimageformats-6.11.3nb4 △
 - qt6-qtlanguageserver-6.11.3nb4 ◎
-- qt6-qtlocation-6.11.3nb4
+- qt6-qtlocation-6.11.3nb4 ◎
 - qt6-qtmultimedia-6.11.3nb4　□
 - qt6-qtnetworkauth-6.11.3nb4
-- qt6-qtpositioning-6.11.3nb4
+- qt6-qtpositioning-6.11.3nb4 ◎
 - qt6-qtquick3d-6.11.3nb4 △
 - qt6-qtquicktimeline-6.11.3nb4 ◎
 - qt6-qtremoteobjects-6.11.3nb4
 - qt6-qtscxml-6.11.3nb4
 - qt6-qtsensors-6.11.3nb4 ◎
-- qt6-qtserialport-6.11.3nb4
+- qt6-qtserialport-6.11.3nb4 ◎
 - qt6-qtshadertools-6.11.3nb4 ◎
 - qt6-qtspeech-6.11.3nb4 ○
 - qt6-qtsvg-6.11.3nb4 △
