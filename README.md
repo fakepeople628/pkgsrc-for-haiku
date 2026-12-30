@@ -122,7 +122,7 @@ Please note that this list is currently under construction and is not complete.
 - gd-2.3.3nb22        ◎
 - gdbm-1.26           ◎
 - gdbm_compat-1.26   ◎
-- gdbus-codegen-2.90.2 ◎
+- gdbus-codegen-2.90.3 ◎
 - gdk-pixbuf2-2.44.8nb5 ○
 - getopt-1.1.6nb1     ◎
 - gettext-lib-1.0     ◎
@@ -136,9 +136,9 @@ Please note that this list is currently under construction and is not complete.
 - gklib-0.0.1         ◎
 - glade-3.40.0nb31    △
 - glew-2.3.1          △
-- glib2-2.90.2nb2        ○
-- glib2-introspection-2.90.2nb2 △
-- glib2-tools-2.90.2  ◎
+- glib2-2.90.3        ○
+- glib2-introspection-2.90.3 △
+- glib2-tools-2.90.3  ◎
 - glib-networking-2.90.1nb3 ○
 - glibmm-2.66.10nb4   △
 - glpk-5.0            ◎
@@ -371,7 +371,7 @@ Please note that this list is currently under construction and is not complete.
 - p5-Algorithm-Diff-1.2010nb4 ◎
 - p5-Alien-SDL-1.446nb36 ◎
 - p5-Archive-Extract-0.88nb3 ◎
-- p5-Archive-Zip-1.68nb6 ◎
+- p5-Archive-Zip-1.70 ◎
 - p5-CPAN-Meta-Requirements-2.145nb1 
 - p5-CPAN-Requirements-Dynamic-0.003 
 - p5-Capture-Tiny-0.50nb2
