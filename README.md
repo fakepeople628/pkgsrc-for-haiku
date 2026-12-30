@@ -497,7 +497,7 @@ Please note that this list is currently under construction and is not complete.
 - py314-dns-2.9.2  ◎
 - py314-docutils-0.23.1 ◎
 - py314-ecdsa-0.19.2  ◎
-- py314-electrum-4.9.0  △
+- py314-electrum-4.9.0nb1  △
 - py314-electrum_aionostr-0.1.0 
 - py314-electrum_ecc-0.0.7 
 - py314-expandvars-1.1.2 ◎
