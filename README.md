@@ -146,6 +146,7 @@ Please note that this list is currently under construction and is not complete.
 - glpk-5.0            ◎
 - glu-9.0.3           △
 - gmp-6.3.0           ◎
+- gn-0.0.0nb20261230
 - gnucobol-3.2nb9     ○
 - gnunet-0.21.1nb22   ○
 - gnunet-gtk-0.21.0nb29 ※Although the installation was successful, it does not work standalone due to compatibility between Haiku's HaiWay and pkgsrc version of Wayland. Can be activated via Broadway.
@@ -642,6 +643,8 @@ Please note that this list is currently under construction and is not complete.
 - scdoc-1.11.5　◎
 - serd-0.32.10        □
 - shared-mime-info-2.4nb13 □
+- simdutf-7.0.0 ◎
+- skia-129nb20261230
 - smalltalk-3.2.5nb55  ○
 - smpeg-0.4.5nb1      △
 - sonic-0.0.0.225 ◎
