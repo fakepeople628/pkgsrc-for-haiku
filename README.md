@@ -77,7 +77,7 @@ Please note that this list is currently under construction and is not complete.
 - coreutils-9.12nb2   △
 - curl-8.24.0         ◎
 - cwrappers-20220403  △
-- dav1d-1.5.4         ◎
+- dav1d-1.5.4         ○□
 - db4-4.8.30nb1       ◎
 - dbus-1.16.6nb2      ○
 - dbus-python-common-1.5.0nb2  ◎
