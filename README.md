@@ -36,7 +36,7 @@ Please note that this list is currently under construction and is not complete.
 - alsa-lib-1.2.16.1  △
 - amnesia-tdd-0.3.3nb9 △
 - ardour-8.10.0nb22   ※The installation was successful, but it does not work properly, so I am creating an additional patch.
-- argp-1.5.0nb2     □
+- argp-1.5.0nb2     ○□
 - asc-2.6.1.0nb47     △
 - asciidoc-10.2.1nb7  ◎
 - assimp-6.0.6        ◎
