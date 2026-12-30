@@ -38,6 +38,10 @@ PLIST_VARS+=	trace
 PLIST.trace=	yes
 .endif
 
+.if ${OPSYS} == "Haiku"
+MESON_ARGS+=    -Dincludedir=include
+.endif
+
 .if ${USE_CROSS_COMPILE:tl} == "yes" && ${OPSYS} == "NetBSD"
 MESON_CROSS_VARS+=	ipc_rmid_deferred_release
 MESON_CROSS.ipc_rmid_deferred_release=	false
