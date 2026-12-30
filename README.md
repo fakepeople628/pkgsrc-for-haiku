@@ -3,6 +3,8 @@ Below is a list of packages that I have successfully built and installed on Haik
 
 These patches for Haiku are distributed under the same license as the source code of the original package. This is intended to make it easier for the patches to be incorporated upstream.
 
+The patches currently uploaded to this repository are based on pkgsrc 2026Q4. Please be aware that, as a result, they may not be compatible with packages from pkgsrc 2026Q3 or pkgsrc-current.
+
 Please note that this list is currently under construction and is not complete.
 
 ### Status Legend
