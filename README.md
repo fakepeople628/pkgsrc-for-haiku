@@ -306,7 +306,7 @@ Please note that this list is currently under construction and is not complete.
 - libvpx-1.17.0       
 - libwebp-1.6.0nb3   
 - libxcb-1.17.0       △
-- libxkbcommon-1.13.3 △
+- libxkbcommon-1.13.3 ○□
 - libxkbfile-1.2.0    △
 - libxml2-2.15.4nb1     ◎
 - libxmp-4.7.0        
