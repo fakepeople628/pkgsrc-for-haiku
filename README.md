@@ -642,13 +642,13 @@ Please note that this list is currently under construction and is not complete.
 - scala-2.13.10　※Although it is configured to be unbuildable by default, it can be built using the same approach as that used for Kotlin builds.
 - scdoc-1.11.5　◎
 - serd-0.32.10        ○□
-- shared-mime-info-2.4nb13 □
+- shared-mime-info-2.4nb13 ○□
 - simdutf-7.0.0 ◎
 - skia-129nb20261230
 - smalltalk-3.2.5nb55  ○
 - smpeg-0.4.5nb1      △
 - sonic-0.0.0.225 ◎
-- sord-0.16.22nb5     □
+- sord-0.16.22nb5     ○□
 - soundtouch-2.3.1    ◎
 - spdlog-1.17.0       △
 - speech-dispatcher-0.12.1nb8    ○
