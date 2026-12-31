@@ -223,7 +223,7 @@ Please note that this list is currently under construction and is not complete.
 - libXinerama-1.1.6nb1 
 - libXmu-1.3.1        
 - libXpm-3.5.20       
-- libXrandr-1.5.5     △
+- libXrandr-1.5.5     ○□
 - libXrender-0.9.13   ○□
 - libXt-1.3.1
 - libXtst-1.2.6　◎
@@ -455,7 +455,7 @@ Please note that this list is currently under construction and is not complete.
 - physfs-3.2.0        
 - pinentry-1.3.3      △
 - pioneer-20220203    △
-- pixman-0.46.4       □
+- pixman-0.46.4       ○□
 - pkg_install-20260227 ◎
 - pkgchkxx-0.3.5  △
 - pkgconf-3.0.11      ◎
