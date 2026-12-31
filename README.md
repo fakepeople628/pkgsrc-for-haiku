@@ -656,7 +656,7 @@ Please note that this list is currently under construction and is not complete.
 - speexdsp-1.2.1         ◎
 - sqlite3-3.55.0     ◎
 - squeak-vm-4.10.2.2614nb41
-- sratom-0.6.22nb2    □
+- sratom-0.6.22nb2    ○□
 - suil-0.10.26nb8     ○□
 - suitesparse-7.14.1  △
 - swig-1.3.38nb4      ◎
