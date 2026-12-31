@@ -323,7 +323,7 @@ Please note that this list is currently under construction and is not complete.
 - lua52-5.2.4nb1      ◎
 - lua54-5.4.9         ◎
 - luatex-1.24.0nb5    △
-- lv2-1.18.10nb21     △
+- lv2-1.18.10nb21     ○□
 - lz4-1.11.1          ◎
 - lzip-1.26          ◎
 - lzo-2.10            ◎
