@@ -284,7 +284,7 @@ Please note that this list is currently under construction and is not complete.
 - libproxy-0.5.12nb9  ○
 - libsamplerate-0.2.2nb6
 - libsecret-0.20.5nb8 ○
-- libsigc++-2.10.8nb1 △
+- libsigc++-2.10.8nb1 ○□
 - libsigsegv-2.14 ◎
 - libsmf-1.3nb12      ◎
 - libsndfile-1.2.2nb3 
