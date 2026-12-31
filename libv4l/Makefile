@@ -25,6 +25,11 @@ MESON_ARGS+=	-Dv4l-utils=false
 
 .include "../../mk/bsd.prefs.mk"
 
+.if ${OPSYS} == "Haiku"
+MESON_ARGS+=    -Dincludedir=include
+MESON_ARGS+=    -Dlocaledir=share/locale
+.endif
+
 .if ${OPSYS} == "NetBSD" || ${OPSYS} == "DragonFly"
 NEWHEADER!=	${GREP} V4L2_SEL_TGT_CROP /usr/include/sys/videoio.h > /dev/null 2>&1 || echo "no"
 .endif
