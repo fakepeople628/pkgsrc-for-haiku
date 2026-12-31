@@ -245,7 +245,7 @@ Please note that this list is currently under construction and is not complete.
 - libde265-1.1.3nb5   △
 - libdeflate-1.27　◎
 - libduktape-2.7.0    
-- libepoxy-1.5.10nb2  △
+- libepoxy-1.5.10nb2  ○□
 - libevent-2.1.13     △
 - libexecinfo-1.1nb1  
 - libextractor-1.19nb7 △
