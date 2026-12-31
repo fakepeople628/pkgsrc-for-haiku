@@ -175,7 +175,7 @@ Please note that this list is currently under construction and is not complete.
 - gtk3+-3.24.52nb8    △
 - gtkmm-2.24.5nb34    ○□
 - gts-0.7.6nb12       ◎
-- gumbo-parser-0.14.1 ◎
+- gumbo-parser-0.14.1 ○□
 - harfbuzz-15.2.0nb2     ○
 - harfbuzz-icu-15.2.0nb2     ◎
 - help2man-1.49.3     ◎
