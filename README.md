@@ -369,7 +369,7 @@ Please note that this list is currently under construction and is not complete.
 - openjpeg-2.5.4      
 - openssl-3.6.5       
 - opusfile-0.12nb3    
-- orc-0.4.44          △□
+- orc-0.4.44          ○□
 - p11-kit-0.26.6
 - p5-Algorithm-Diff-1.2010nb4 ◎
 - p5-Alien-SDL-1.446nb36 ◎
