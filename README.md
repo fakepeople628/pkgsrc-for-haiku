@@ -209,7 +209,7 @@ Please note that this list is currently under construction and is not complete.
 - libICE-1.1.2        △
 - libSM-1.2.6         
 - libX11-1.8.14       △
-- libXScrnSaver-1.2.5nb1 
+- libXScrnSaver-1.2.5nb1 ○□
 - libXau-1.0.12       
 - libXaw-1.0.16       
 - libXcomposite-0.4.7 ○□
@@ -220,7 +220,7 @@ Please note that this list is currently under construction and is not complete.
 - libXfixes-6.0.2    ○□
 - libXft-2.3.9        
 - libXi-1.8.4        
-- libXinerama-1.1.6nb1 
+- libXinerama-1.1.6nb1 ○□
 - libXmu-1.3.1        
 - libXpm-3.5.20       
 - libXrandr-1.5.5     ○□
@@ -228,7 +228,7 @@ Please note that this list is currently under construction and is not complete.
 - libXt-1.3.1
 - libXtst-1.2.6　◎
 - libXv-1.0.13　◎
-- libXxf86vm-1.1.7nb1
+- libXxf86vm-1.1.7nb1 ○□
 - libao-1.2.2　◎
 - libaom-3.15.3       
 - libarchive-3.8.11  △
