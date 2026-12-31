@@ -136,7 +136,7 @@ Please note that this list is currently under construction and is not complete.
 - giflib-6.1.3        ◎
 - git-base-2.56.1nb1 ○
 - gklib-0.0.1         ◎
-- glade-3.40.0nb31    △
+- glade-3.40.0nb31    ○□
 - glew-2.3.1          △
 - glib2-2.90.3        ○
 - glib2-introspection-2.90.3 △
