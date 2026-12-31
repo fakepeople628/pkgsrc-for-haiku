@@ -443,8 +443,8 @@ Please note that this list is currently under construction and is not complete.
 - p5-gettext-1.07nb11
 - p5-inc-latest-0.500nb11 ◎
 - p5-libwww-6.83nb1   
-- pango-1.58.3nb2     △
-- pangomm-2.46.5nb5   □
+- pango-1.58.3nb2     ○□
+- pangomm-2.46.5nb5   ○□
 - patchelf-0.19.3nb2 ◎
 - pax-20210219
 - pcaudiolib-1.3nb8 ◎
