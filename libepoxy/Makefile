@@ -1,0 +1,49 @@
+# $NetBSD: Makefile,v 1.37 2026/11/25 14:42:13 wiz Exp $
+
+DISTNAME=	libepoxy-1.5.10
+PKGREVISION=	2
+CATEGORIES=	graphics
+MASTER_SITES=	${MASTER_SITE_GITHUB:=anholt/}
+GITHUB_TAG=	${PKGVERSION_NOREV}
+
+MAINTAINER=	pkgsrc-users@NetBSD.org
+HOMEPAGE=	https://github.com/anholt/libepoxy
+COMMENT=	Library for OpenGL function pointer management
+LICENSE=	mit
+
+USE_TOOLS+=		pkg-config
+PKGCONFIG_OVERRIDE+=	epoxy.pc.in
+PYTHON_FOR_BUILD_ONLY=	tool
+
+BUILDLINK_TRANSFORM.SunOS+=	rm:-D_XOPEN_SOURCE
+
+PLIST_VARS+=		egl
+
+.include "../../mk/bsd.prefs.mk"
+.if ${OPSYS} != "Darwin"
+.  include "../../mk/mesa.buildlink3.mk"
+.else
+MESON_ARGS+=	-Dglx=no
+.endif
+
+.if ${OPSYS} == "Haiku"
+MESON_ARGS+=	-Dincludedir=include
+MESON_ARGS+=	-Dtests=false
+.endif
+
+.if !empty(MESALIB_SUPPORTS_EGL:M[Yy][Ee][Ss])
+PLIST.egl=	yes
+MESON_ARGS+=	-Degl=yes
+.else
+MESON_ARGS+=	-Degl=no
+.endif
+
+.include "options.mk"
+
+TEST_ENV+=	LD_LIBRARY_PATH=${WRKSRC}/output/src
+
+.include "../../devel/meson/build.mk"
+.include "../../devel/xorg-util-macros/buildlink3.mk"
+.include "../../lang/python/batteries-included.mk"
+.include "../../lang/python/tool.mk"
+.include "../../mk/bsd.pkg.mk"
