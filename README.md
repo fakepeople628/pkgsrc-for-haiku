@@ -144,7 +144,7 @@ Please note that this list is currently under construction and is not complete.
 - glib-networking-2.90.1nb3 ○
 - glibmm-2.66.10nb4   △
 - glpk-5.0            ◎
-- glu-9.0.3           △
+- glu-9.0.3           ○□
 - gmp-6.3.0           ◎
 - gn-0.0.0nb20261230
 - gnucobol-3.2nb9     ○
