@@ -224,7 +224,7 @@ Please note that this list is currently under construction and is not complete.
 - libXmu-1.3.1        
 - libXpm-3.5.20       
 - libXrandr-1.5.5     △
-- libXrender-0.9.13   □
+- libXrender-0.9.13   ○□
 - libXt-1.3.1
 - libXtst-1.2.6　◎
 - libXv-1.0.13　◎
@@ -641,7 +641,7 @@ Please note that this list is currently under construction and is not complete.
 - rust-1.99.1nb2　※The version of Rust currently available in HaikuDepot is 1.94.1, whereas the version in pkgsrc is 1.98.1. Since pkgsrc does not provide a bootstrap environment for Haiku, it is not possible to build the pkgsrc version of Rust on Haiku as-is. I have prepared pre-built binaries for Rust version 1.97.1. For instructions, see https://discuss.haiku-os.org/t/pkgsrc-ports-for-haiku/20443/59.
 - scala-2.13.10　※Although it is configured to be unbuildable by default, it can be built using the same approach as that used for Kotlin builds.
 - scdoc-1.11.5　◎
-- serd-0.32.10        □
+- serd-0.32.10        ○□
 - shared-mime-info-2.4nb13 □
 - simdutf-7.0.0 ◎
 - skia-129nb20261230
