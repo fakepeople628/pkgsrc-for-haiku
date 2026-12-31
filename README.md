@@ -212,7 +212,7 @@ Please note that this list is currently under construction and is not complete.
 - libXScrnSaver-1.2.5nb1 
 - libXau-1.0.12       
 - libXaw-1.0.16       
-- libXcomposite-0.4.7 
+- libXcomposite-0.4.7 ○□
 - libXcursor-1.2.3    
 - libXdamage-1.1.7    ○□
 - libXdmcp-1.1.5      △
