@@ -142,7 +142,7 @@ Please note that this list is currently under construction and is not complete.
 - glib2-introspection-2.90.3 △
 - glib2-tools-2.90.3  ◎
 - glib-networking-2.90.1nb3 ○
-- glibmm-2.66.10nb4   △
+- glibmm-2.66.10nb4   ○□
 - glpk-5.0            ◎
 - glu-9.0.3           ○□
 - gmp-6.3.0           ◎
@@ -214,10 +214,10 @@ Please note that this list is currently under construction and is not complete.
 - libXaw-1.0.16       
 - libXcomposite-0.4.7 
 - libXcursor-1.2.3    
-- libXdamage-1.1.7    
+- libXdamage-1.1.7    ○□
 - libXdmcp-1.1.5      △
 - libXext-1.3.7      
-- libXfixes-6.0.2    △
+- libXfixes-6.0.2    ○□
 - libXft-2.3.9        
 - libXi-1.8.4        
 - libXinerama-1.1.6nb1 
