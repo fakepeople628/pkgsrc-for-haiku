@@ -1,7 +1,7 @@
-# $NetBSD: Makefile,v 1.193 2026/09/29 06:03:54 wiz Exp $
+# $NetBSD: Makefile,v 1.195 2026/12/18 13:30:46 wiz Exp $
 
 DISTNAME=	pulseaudio-17.0
-PKGREVISION=	9
+PKGREVISION=	11
 CATEGORIES=	audio
 MASTER_SITES=	https://freedesktop.org/software/pulseaudio/releases/
 EXTRACT_SUFX=	.tar.xz
@@ -39,7 +39,6 @@ MESON_ARGS+=		-Dtcpwrap=disabled
 MESON_ARGS+=		--localedir=${PKGLOCALEDIR}/locale
 MESON_ARGS+=		--localstatedir=${VARBASE}
 MESON_ARGS+=		--sysconfdir=${PKG_SYSCONFBASEDIR}
-MESON_ARGS+=		--datadir=share
 MESON_ARGS+=		-Dfftw=disabled
 MESON_ARGS+=		-Ddoxygen=false
 MESON_ARGS+=		-Dtests=false
@@ -53,6 +52,11 @@ REPLACE_BASH+=	shell-completion/bash/pulseaudio git-version-gen
 REPLACE_BASH+=	src/utils/pa-info
 
 .include "../../mk/bsd.prefs.mk"
+
+.if ${OPSYS} == "Haiku"
+MESON_ARGS+=    -Dincludedir=include
+MESON_ARGS+=    -Ddatadir=share
+.endif
 
 # broken test for TLS
 .if ((${OPSYS} == "NetBSD" && ${OPSYS_VERSION} < 060000) || \
