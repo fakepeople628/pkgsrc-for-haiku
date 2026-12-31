@@ -65,7 +65,7 @@ Please note that this list is currently under construction and is not complete.
 - bsdtar-3.8.11       △
 - bzip2-1.0.8         ◎
 - cairo-1.18.6nb4     ○□
-- cairomm-1.14.6nb5   □
+- cairomm-1.14.6nb5   ○□
 - capnproto-1.5.0    ◎
 - cataclysm-dda-sdl-0.F.2nb20 △
 - cglm-0.9.4          ○□
