@@ -314,7 +314,7 @@ Please note that this list is currently under construction and is not complete.
 - libxslt-1.1.45nb1      ◎
 - libyaml-0.2.5       
 - libzip-1.12.1nb2    △
-- lilv-0.28.0nb2      □
+- lilv-0.28.0nb2      ○□
 - litehtml-0.9nb2     △
 - lld-22.1.8nb1       
 - llvm-22.1.8nb1         ◎
