@@ -20,13 +20,13 @@ Please note that this list is currently under construction and is not complete.
 - CUnit-2.1.3nb1     ◎
 - ImageMagick-7.1.2.21nb12 ◎
 - LuaJIT2-2.1.1713773202nb1 ◎
-- MesaLib-21.3.9nb5   △
+- MesaLib-21.3.9nb5   ○
 - OpenJPH-0.33.0 ◎
 - SDL-1.2.15nb53     ○
 - SDL2-2.32.10nb9     ○
 - SDL2_gfx-1.0.4nb19  ◎
 - SDL2_image-2.6.3nb14 ◎
-- SDL2_mixer-2.8.2nb7 △
+- SDL2_mixer-2.8.2nb7 ◎
 - SDL2_ttf-2.24.0nb7  ◎
 - SDL_gfx-2.0.26nb1 ◎
 - SDL_image-1.2.12nb16 ◎
