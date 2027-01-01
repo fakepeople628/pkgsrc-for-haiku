@@ -606,8 +606,8 @@ Please note that this list is currently under construction and is not complete.
 - python27-2.7.18nb22　△
 - python314-3.14.11nb1   ○
 - qrencode-4.1.1      ◎
-- qt6-qt5compat-6.11.3nb4
-- qt6-qtbase-6.11.3nb3   △
+- qt6-qt5compat-6.11.3nb4　△
+- qt6-qtbase-6.11.3nb3   ○
 - qt6-qtcharts-6.11.3nb4
 - qt6-qtconnectivity-6.11.3nb4
 - qt6-qtdeclarative-6.11.3nb4 △
