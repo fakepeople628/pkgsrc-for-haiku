@@ -208,7 +208,7 @@ Please note that this list is currently under construction and is not complete.
 - lerc-4.3.1          ◎
 - libICE-1.1.2        △
 - libSM-1.2.6         
-- libX11-1.8.14       △
+- libX11-1.8.14       ◎
 - libXScrnSaver-1.2.5nb1 ○□
 - libXau-1.0.12       ◎
 - libXaw-1.0.16       ◎
@@ -236,23 +236,23 @@ Please note that this list is currently under construction and is not complete.
 - libassuan-3.0.2　△
 - libatomic_ops-7.10.0　◎
 - libavif-1.4.2nb5    ◎
-- libb2-0.98.1nb1     
+- libb2-0.98.1nb1     ◎
 - libbind-6.0nb1      △
 - libbluray-1.5.0nb1     ○□
-- libcares-1.34.9     
+- libcares-1.34.9     ◎
 - libcups-2.4.21nb2      △
 - libdaemon-0.14nb2　◎
 - libde265-1.1.3nb5   △
 - libdeflate-1.27　◎
-- libduktape-2.7.0    
+- libduktape-2.7.0    ◎
 - libepoxy-1.5.10nb2  ○□
 - libevent-2.1.13     △
-- libexecinfo-1.1nb1  
+- libexecinfo-1.1nb1  ◎
 - libextractor-1.19nb7 △
 - libfetch-2.40nb6    ◎
-- libffcall-2.5      
+- libffcall-2.5      ◎
 - libffi-3.8.3        ◎
-- libgcrypt-1.12.5    
+- libgcrypt-1.12.5    ◎
 - libgpg-error-1.62   △
 - libgsf-1.14.61nb2      ◎
 - libheif-1.23.7      △
