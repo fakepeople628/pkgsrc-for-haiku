@@ -210,22 +210,22 @@ Please note that this list is currently under construction and is not complete.
 - libSM-1.2.6         
 - libX11-1.8.14       △
 - libXScrnSaver-1.2.5nb1 ○□
-- libXau-1.0.12       
-- libXaw-1.0.16       
+- libXau-1.0.12       ◎
+- libXaw-1.0.16       ◎
 - libXcomposite-0.4.7 ○□
-- libXcursor-1.2.3    
+- libXcursor-1.2.3    ◎
 - libXdamage-1.1.7    ○□
 - libXdmcp-1.1.5      △
-- libXext-1.3.7      
+- libXext-1.3.7      ◎
 - libXfixes-6.0.2    ○□
-- libXft-2.3.9        
-- libXi-1.8.4        
+- libXft-2.3.9        ◎
+- libXi-1.8.4        ◎
 - libXinerama-1.1.6nb1 ○□
-- libXmu-1.3.1        
-- libXpm-3.5.20       
+- libXmu-1.3.1        ◎
+- libXpm-3.5.20       ◎
 - libXrandr-1.5.5     ○□
 - libXrender-0.9.13   ○□
-- libXt-1.3.1
+- libXt-1.3.1 ◎
 - libXtst-1.2.6　◎
 - libXv-1.0.13　◎
 - libXxf86vm-1.1.7nb1 ○□
