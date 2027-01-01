@@ -1,0 +1,24 @@
+--- src/gallium/targets/dri/meson.build.orig	2027-01-01 00:43:22.629145600 +0000
++++ src/gallium/targets/dri/meson.build	2027-01-01 00:45:12.411041792 +0000
+@@ -23,6 +23,12 @@
+ # Static targets are always enabled in autotools (unless you modify
+ # configure.ac)
+ 
++dep_haiku_network = null_dep
++
++if host_machine.system() == 'haiku'
++  dep_haiku_network = cc.find_library('network', required : true)
++endif
++
+ gallium_dri_c_args = []
+ gallium_dri_ld_args = []
+ gallium_dri_link_depends = []
+@@ -53,7 +59,7 @@
+     libswkmsdri,
+   ],
+   dependencies : [
+-    dep_selinux, dep_libdrm, dep_llvm, dep_thread, idep_xmlconfig, idep_mesautil,
++    dep_selinux, dep_libdrm, dep_llvm, dep_thread, dep_haiku_network, idep_xmlconfig, idep_mesautil,
+     driver_swrast, driver_r300, driver_r600, driver_radeonsi, driver_nouveau,
+     driver_kmsro, driver_v3d, driver_vc4, driver_freedreno, driver_etnaviv,
+     driver_tegra, driver_i915, driver_svga, driver_virgl,
