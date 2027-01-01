@@ -49,7 +49,7 @@ Please note that this list is currently under construction and is not complete.
 - autoconf-2.73       ◎
 - automake-1.20       ◎
 - avahi-0.8nb13　○
-- bash-5.3.20         △
+- bash-5.3.20         ○
 - binutils-2.47　◎
 - bison-3.8.2nb1      ◎
 - bitcoin-32.1nb3     ○
