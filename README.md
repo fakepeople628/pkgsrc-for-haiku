@@ -53,7 +53,7 @@ Please note that this list is currently under construction and is not complete.
 - binutils-2.47　◎
 - bison-3.8.2nb1      ◎
 - bitcoin-32.1nb3     ○
-- blas-3.12.1         △
+- blas-3.12.1         ◎
 - bmake-20240909      ◎
 - boehm-gc-8.2.12　◎
 - boost-headers-1.92.0 ◎
