@@ -1,0 +1,11 @@
+--- configure.orig	2027-01-01 04:12:43.404488192 +0000
++++ configure	2027-01-01 04:13:40.462946304 +0000
+@@ -11839,7 +11839,7 @@
+ echo "${ECHO_T}$have_gcc_fvisibility" >&6; }
+     CFLAGS="$save_CFLAGS"
+ 
+-    if test x$have_gcc_fvisibility = xyes; then
++    if test x$have_gcc_fvisibility = xyes && test "$host_os" != haiku; then
+         EXTRA_CFLAGS="$EXTRA_CFLAGS $visibility_CFLAGS"
+     fi
+ }
