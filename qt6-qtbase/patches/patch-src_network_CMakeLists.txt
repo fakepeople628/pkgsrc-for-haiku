@@ -1,0 +1,14 @@
+--- src/network/CMakeLists.txt.orig	2026-12-30 11:12:38.832831488 +0000
++++ src/network/CMakeLists.txt	2026-12-30 11:13:27.589037568 +0000
+@@ -80,6 +80,11 @@
+         "../corelib/global/qt_pch.h"
+ )
+ 
++qt_internal_extend_target(Network CONDITION CMAKE_SYSTEM_NAME STREQUAL "Haiku"
++    LIBRARIES
++        network
++)
++
+ ## Scopes:
+ #####################################################################
+ 

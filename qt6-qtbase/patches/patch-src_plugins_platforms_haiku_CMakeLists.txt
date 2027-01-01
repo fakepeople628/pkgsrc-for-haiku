@@ -1,0 +1,46 @@
+--- /dev/null	2026-12-22 10:47:10.315062000 +0000
++++ src/plugins/platforms/haiku/CMakeLists.txt	2026-12-31 06:41:05.629932032 +0000
+@@ -0,0 +1,43 @@
++# Copyright (C) 2026
++# SPDX-License-Identifier: BSD-3-Clause
++
++qt_internal_add_plugin(QHaikuIntegrationPlugin
++    OUTPUT_NAME qhaiku
++    PLUGIN_TYPE platforms
++    DEFAULT_IF "haiku" IN_LIST QT_QPA_PLATFORMS
++
++    SOURCES
++        main.cpp
++        main.h
++        qhaikuapplication.cpp
++        qhaikuapplication.h
++        qhaikubuffer.cpp
++        qhaikubuffer.h
++        qhaikuclipboard.cpp
++        qhaikuclipboard.h
++        qhaikucursor.cpp
++        qhaikucursor.h
++        qhaikuintegration.cpp
++        qhaikuintegration.h
++        qhaikukeymapper.cpp
++        qhaikukeymapper.h
++        qhaikurasterbackingstore.cpp
++        qhaikurasterbackingstore.h
++        qhaikurasterwindow.cpp
++        qhaikurasterwindow.h
++        qhaikuscreen.cpp
++        qhaikuscreen.h
++        qhaikuservices.cpp
++        qhaikuservices.h
++        qhaikuutils.cpp
++        qhaikuutils.h
++        qhaikuwindow.cpp
++        qhaikuwindow.h
++
++    LIBRARIES
++        Qt::Core
++        Qt::CorePrivate
++        Qt::Gui
++        Qt::GuiPrivate
++        be
++)

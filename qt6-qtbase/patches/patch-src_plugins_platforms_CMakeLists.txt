@@ -1,0 +1,11 @@
+--- src/plugins/platforms/CMakeLists.txt.orig	2026-12-31 06:23:51.070254592 +0000
++++ src/plugins/platforms/CMakeLists.txt	2026-12-31 06:24:25.779354112 +0000
+@@ -45,7 +45,7 @@
+     # add_subdirectory(bsdfb) # TODO: QTBUG-112768
+ endif()
+ if(HAIKU)
+-    # add_subdirectory(haiku) # TODO: QTBUG-112768
++    add_subdirectory(haiku)
+ endif()
+ if(WASM)
+      add_subdirectory(wasm)
