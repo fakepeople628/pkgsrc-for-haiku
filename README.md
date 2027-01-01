@@ -30,7 +30,7 @@ Please note that this list is currently under construction and is not complete.
 - SDL2_ttf-2.24.0nb7  ◎
 - SDL_gfx-2.0.26nb1 ◎
 - SDL_image-1.2.12nb16 ◎
-- SDL_mixer-1.2.12nb9 △
+- SDL_mixer-1.2.12nb9 ○
 - SDL_net-1.2.8nb2 ◎
 - SDL_Pango-0.1.2nb43 ◎
 - SDL_sound-1.0.3nb9  ◎
