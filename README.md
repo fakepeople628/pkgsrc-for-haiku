@@ -274,7 +274,7 @@ Please note that this list is currently under construction and is not complete.
 - libmikmod-3.3.17nb2    ◎
 - libmpeg2-0.5.1     
 - libmysofa-1.3.5     △
-- libnbcompat-20251029
+- libnbcompat-20251029 △
 - libnotify-0.8.4nb12    ○□
 - libogg-1.3.6       
 - libopus-1.6.1nb1    
