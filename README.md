@@ -205,7 +205,7 @@ Please note that this list is currently under construction and is not complete.
 - ladspa-1.17nb6      △
 - lame-4.0nb1         
 - lapack-3.12.1       
-- lcms2-2.19.1nb1     
+- lcms2-2.19.1nb1     ◎
 - lerc-4.3.1          ◎
 - libICE-1.1.2        △
 - libSM-1.2.6         
