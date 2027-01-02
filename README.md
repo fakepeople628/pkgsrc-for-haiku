@@ -289,7 +289,7 @@ Please note that this list is currently under construction and is not complete.
 - libsigsegv-2.14 ◎
 - libsmf-1.3nb12      ◎
 - libsndfile-1.2.2nb3 ◎
-- libsodium-1.0.22
+- libsodium-1.0.22 ◎
 - libsoup-2.74.3nb16 △
 - libtasn1-4.21.0     
 - libtheora-1.2.0nb1  
