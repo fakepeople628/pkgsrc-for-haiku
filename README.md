@@ -262,7 +262,7 @@ Please note that this list is currently under construction and is not complete.
 - libiconv-1.19       ◎
 - libidn-1.44         ◎
 - libidn2-2.3.8      ◎
-- libimagequant-2.18.0 
+- libimagequant-2.18.0 △
 - libjpeg-turbo-3.2.2 △
 - libjxl-0.13.0 ◎
 - libksba-1.9.1      ◎
