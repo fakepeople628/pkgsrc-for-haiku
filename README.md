@@ -67,6 +67,7 @@ Please note that this list is currently under construction and is not complete.
 - cairo-1.18.6nb4     ○□
 - cairomm-1.14.6nb5   ○□
 - capnproto-1.5.0    ◎
+- cargo-c-0.10.28 △
 - cataclysm-dda-sdl-0.F.2nb20 ○
 - cglm-0.9.4          ○□
 - check-0.15.2        ◎
@@ -188,13 +189,13 @@ Please note that this list is currently under construction and is not complete.
 - imake-1.0.11 ◎
 - imath-3.2.3 ◎
 - inih-63             ◎
-- intltool-0.51.0nb7  
-- iso-codes-4.16.0   
+- intltool-0.51.0nb7  ◎
+- iso-codes-4.16.0   ◎
 - itstool-2.0.7nb5
 - ivan-0.50nb11   ○
 - jack-1.9.22nb1      △
 - jansson-2.15.1      
-- jasper-4.2.9        
+- jasper-4.2.9        ◎
 - jbig2dec-0.20       
 - jbigkit-2.1nb1      
 - jose-14            ○□
@@ -258,9 +259,9 @@ Please note that this list is currently under construction and is not complete.
 - libheif-1.23.7      △
 - libhidapi-0.16.0 ◎
 - libhighway-1.4.0　◎
-- libiconv-1.19       
-- libidn-1.44         
-- libidn2-2.3.8      
+- libiconv-1.19       ◎
+- libidn-1.44         ◎
+- libidn2-2.3.8      ◎
 - libimagequant-2.18.0 
 - libjpeg-turbo-3.2.2
 - libjxl-0.13.0 ◎
@@ -268,18 +269,18 @@ Please note that this list is currently under construction and is not complete.
 - liblo-0.31nb1       △
 - liblqr-0.4.3nb6     ◎
 - liblrdf-0.6.1nb26   ◎
-- libltc-1.3.1        
-- libltdl-2.4.7       
+- libltc-1.3.1        ◎
+- libltdl-2.4.7       ◎
 - libmicrohttpd-1.0.3nb1 △
 - libmikmod-3.3.17nb2    ◎
-- libmpeg2-0.5.1     
+- libmpeg2-0.5.1     ◎
 - libmysofa-1.3.5     △
 - libnbcompat-20251029 △
 - libnotify-0.8.4nb12    ○□
-- libogg-1.3.6       
-- libopus-1.6.1nb1    
-- libopusenc-0.3      
-- libpaper-2.2.8
+- libogg-1.3.6       ◎
+- libopus-1.6.1nb1    ◎
+- libopusenc-0.3      ◎
+- libpaper-2.2.8 ◎
 - libpsl-0.23.3     ◎
 - libproxy-0.5.12nb9  ○
 - libsamplerate-0.2.2nb6
