@@ -82,7 +82,7 @@ Please note that this list is currently under construction and is not complete.
 - db4-4.8.30nb1       ◎
 - dbus-1.16.6nb2      ○
 - dbus-python-common-1.5.0nb2  ◎
-- devIL-1.7.8nb21  △
+- devIL-1.7.8nb21  ○
 - digest-20220214     ◎
 - docbook-xml-4.5    ◎
 - docbook-xsl-1.79.2nb7 ◎
@@ -203,12 +203,12 @@ Please note that this list is currently under construction and is not complete.
 - kotlin-2.2.0        ※By default, it is set so that it cannot be built on Haiku, but it can be installed. For instructions, see https://discuss.haiku-os.org/t/pkgsrc-ports-for-haiku/20443/42.
 - kpathsea-6.4.2      ◎
 - ladspa-1.17nb6      △
-- lame-4.0nb1         
+- lame-4.0nb1         ◎
 - lapack-3.12.1       
 - lcms2-2.19.1nb1     ◎
 - lerc-4.3.1          ◎
 - libICE-1.1.2        △
-- libSM-1.2.6         
+- libSM-1.2.6         ◎
 - libX11-1.8.14       ◎
 - libXScrnSaver-1.2.5nb1 ○□
 - libXau-1.0.12       ◎
@@ -263,7 +263,7 @@ Please note that this list is currently under construction and is not complete.
 - libidn-1.44         ◎
 - libidn2-2.3.8      ◎
 - libimagequant-2.18.0 
-- libjpeg-turbo-3.2.2
+- libjpeg-turbo-3.2.2 △
 - libjxl-0.13.0 ◎
 - libksba-1.9.1      ◎
 - liblo-0.31nb1       △
