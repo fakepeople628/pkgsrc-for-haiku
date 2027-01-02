@@ -94,7 +94,7 @@ Please note that this list is currently under construction and is not complete.
 - enchant2-2.8.22nb2 ◎
 - enet-1.3.18        ◎
 - espeak-ng-1.52.0nb8 ○
-- exiv2-0.28.9        △
+- exiv2-0.28.9        ○
 - expat-2.11.0       ◎
 - fastfetch-2.72.0nb3 ○
 - ffmpeg4-4.4.9nb2    △
@@ -151,7 +151,7 @@ Please note that this list is currently under construction and is not complete.
 - gnucobol-3.2nb9     ○
 - gnunet-0.21.1nb22   ○
 - gnunet-gtk-0.21.0nb29 ※Although the installation was successful, it does not work standalone due to compatibility between Haiku's HaiWay and pkgsrc version of Wayland. Can be activated via Broadway.
-- gnupg2-2.5.25    △
+- gnupg2-2.5.25    ○
 - gnutls-3.8.14    △
 - gobject-introspection-1.86.0nb8 △
 - googletest-1.18.0   ◎
