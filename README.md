@@ -204,7 +204,7 @@ Please note that this list is currently under construction and is not complete.
 - kpathsea-6.4.2      ◎
 - ladspa-1.17nb6      △
 - lame-4.0nb1         ◎
-- lapack-3.12.1       
+- lapack-3.12.1       ◎
 - lcms2-2.19.1nb1     ◎
 - lerc-4.3.1          ◎
 - libICE-1.1.2        △
@@ -283,14 +283,14 @@ Please note that this list is currently under construction and is not complete.
 - libpaper-2.2.8 ◎
 - libpsl-0.23.3     ◎
 - libproxy-0.5.12nb9  ○
-- libsamplerate-0.2.2nb6
+- libsamplerate-0.2.2nb6 ◎
 - libsecret-0.20.5nb8 ○
 - libsigc++-2.10.8nb1 ○□
 - libsigsegv-2.14 ◎
 - libsmf-1.3nb12      ◎
-- libsndfile-1.2.2nb3 
+- libsndfile-1.2.2nb3 ◎
 - libsodium-1.0.22
-- libsoup-2.74.3nb16
+- libsoup-2.74.3nb16 △
 - libtasn1-4.21.0     
 - libtheora-1.2.0nb1  
 - libtool-base-2.4.7nb1 
