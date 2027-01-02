@@ -152,7 +152,7 @@ Please note that this list is currently under construction and is not complete.
 - gnunet-0.21.1nb22   ○
 - gnunet-gtk-0.21.0nb29 ※Although the installation was successful, it does not work standalone due to compatibility between Haiku's HaiWay and pkgsrc version of Wayland. Can be activated via Broadway.
 - gnupg2-2.5.25    ○
-- gnutls-3.8.14    △
+- gnutls-3.8.14    ◎
 - gobject-introspection-1.86.0nb8 △
 - googletest-1.18.0   ◎
 - gperf-3.3           ◎
@@ -191,17 +191,17 @@ Please note that this list is currently under construction and is not complete.
 - inih-63             ◎
 - intltool-0.51.0nb7  ◎
 - iso-codes-4.16.0   ◎
-- itstool-2.0.7nb5
+- itstool-2.0.7nb5 ◎
 - ivan-0.50nb11   ○
 - jack-1.9.22nb1      △
-- jansson-2.15.1      
+- jansson-2.15.1      ◎
 - jasper-4.2.9        ◎
-- jbig2dec-0.20       
-- jbigkit-2.1nb1      
+- jbig2dec-0.20       ◎
+- jbigkit-2.1nb1      ◎
 - jose-14            ○□
 - json-c-0.18        △
 - kotlin-2.2.0        ※By default, it is set so that it cannot be built on Haiku, but it can be installed. For instructions, see https://discuss.haiku-os.org/t/pkgsrc-ports-for-haiku/20443/42.
-- kpathsea-6.4.2      
+- kpathsea-6.4.2      ◎
 - ladspa-1.17nb6      △
 - lame-4.0nb1         
 - lapack-3.12.1       
